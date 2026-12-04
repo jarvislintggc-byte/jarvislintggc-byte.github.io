@@ -305,6 +305,45 @@ a[data-apex-article][href]:focus-visible .apex-project-cover { filter: brightnes
   background: linear-gradient(transparent 34%, rgba(0, 0, 0, .93) 100%);
 }
 .apex-card-arrow { position: absolute; top: 12px; right: 16px; font-size: 24px; }
+@media (max-width: 809px) {
+  #section-3 a[data-apex-article] {
+    position: relative;
+    display: block;
+    flex: none;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 19 / 12;
+    box-sizing: border-box;
+  }
+  #section-3 a.apex-text-card {
+    display: flex;
+    gap: 6px;
+    padding: 14px 18px;
+  }
+  #section-3 a[data-apex-article] .framer-XLnnt {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+  }
+  #section-3 a[data-apex-article] :is(.apex-card-arrow, .framer-1fzgjtj-container) {
+    display: none !important;
+  }
+  #section-3 a[data-apex-article]::after {
+    content: "";
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+    width: 20px;
+    height: 20px;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 19L19 5M8 5h11v11' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    filter: drop-shadow(0 1px 2px #000);
+    pointer-events: none;
+  }
+}
+
 [data-apex-more] { width: 100%; display: grid; gap: 44px; }
 [data-apex-more] h3 { margin: 0 0 16px; color: #ffb800; font-size: 22px; }
 .apex-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
