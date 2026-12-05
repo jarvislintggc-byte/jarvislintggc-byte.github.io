@@ -45,7 +45,7 @@
 }
 .map-bottom{max-width:calc(100% - 60px);flex-wrap:wrap;bottom:175px;gap:6px}.map-bottom button{min-height:38px;padding:6px 10px}.map-message{max-width:calc(100% - 56px)}
 
-.data-attribution{position:absolute;right:12px;bottom:4px;z-index:8;max-width:55%;font-size:9px;color:#415c52;background:#f6f2e4cc;padding:3px 6px;border-radius:4px;text-align:right}.data-attribution:hover{text-decoration:underline}
+.data-attribution{position:absolute;right:12px;bottom:4px;z-index:8;max-width:55%;font-size:9px;color:#415c52;background:#f6f2e4cc;padding:3px 6px;border-radius:4px;text-align:right}.data-attribution{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}.data-attribution a:hover{text-decoration:underline}#external-map,.detail .external-map-action{font-weight:700;color:#173f38;text-decoration:underline}#external-map{font-size:12px}.detail .external-map-action{display:inline-block;padding:.45rem 0}
 
 /* Phoenix 3D workspace */
 .view-switch #view-3d {

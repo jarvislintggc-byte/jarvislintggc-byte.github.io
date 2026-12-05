@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'self'">
 <title>鳳凰城・創新地景｜Arizona Innovation Map</title>
 <meta name="description" content="探索大鳳凰城的半導體、商業與機構據點，在城市裡看見創新的位置。">
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=google-map-2">
 </head>
 <body>
 <a class="skip" href="#search">跳至據點搜尋</a>
@@ -41,8 +41,8 @@
 <section class="category-dock" aria-label="城市據點分類"><div class="layers" role="group" aria-label="據點圖層"><button data-layer="all" aria-pressed="true">全部</button><button data-layer="supply" aria-pressed="false">半導體</button><button data-layer="commerce" aria-pressed="false">商業</button><button data-layer="institutions" aria-pressed="false">機構</button></div></section>
 </main>
 </div>
-<a class="data-attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · 地形 USGS · 市界經簡化 · U.S. Census · 建築高度含估算</a>
+<div class="data-attribution"><a id="external-map" href="https://www.google.com/maps/search/?api=1&amp;query=Phoenix%2C+AZ" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟鳳凰城 ↗</a><span>圖資來源 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · 地形 USGS · 市界經簡化 · U.S. Census · 建築高度含估算</a></span></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript>請啟用 JavaScript 以使用互動地圖。</noscript>
-<script type="module" src="./boot.mjs"></script>
+<script type="module" src="./boot.mjs?v=google-map-2"></script>
 </body></html>
