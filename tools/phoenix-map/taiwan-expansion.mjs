@@ -181,7 +181,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "Cheng Uei Precision Foxlink Arizona",
       "companyId": "foxlink",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -112.105957,
         33.702473
@@ -231,7 +231,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "AIDC USA",
       "companyId": "aidc",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -111.848566,
         33.305214
@@ -254,7 +254,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "AIDC USA",
       "companyId": "aidc",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -111.950545,
         33.39968
@@ -278,7 +278,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "BC Logistics BC Dimerco",
       "companyId": "dimerco",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -111.988422,
         33.376652
@@ -297,19 +297,20 @@ export const taiwanExpansion = {
       "address": "2820 S 18th Pl, Suite 100, Phoenix, AZ 85034",
       "description": "公司官網所列的 Phoenix 貨運與物流分公司。",
       "sources": [
+        "https://properties.zoomprospector.com/arizona/property/2820-S-Eighteenth-Pl-Phoenix-Arizona/24D2EDF4-3BBC-49B5-A7C4-3BF6D1DAF1E3",
         "https://www.leader-mutual.com.tw/lmf/our_network/network-station-new_enus.php?id_q=PHX",
         "https://www.leader-mutual.com/lmf/our_newsroom/press-releases-details_enus.php?str=Mzg%3D"
       ],
       "aliases": "LMF",
       "companyId": "leader-mutual",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
-        -112.042393,
-        33.421009
+        -112.0445,
+        33.4218
       ],
       "evidence": "見資料來源及據點狀態。",
-      "geoTier": "geocoded",
-      "geoNote": "Esri 依街道門牌範圍推估，房號沿用據點來源。"
+      "geoTier": "approximate",
+      "geoNote": "商用不動產資料所列建物位置，Suite 100 依立盟分公司名錄。"
     },
     {
       "id": "tw:smart-health",
@@ -367,20 +368,23 @@ export const taiwanExpansion = {
       "segment": "",
       "status": "operating",
       "city": "Phoenix",
-      "address": "3400 E Sky Harbor Blvd, Phoenix, AZ 85034",
-      "description": "天港國際機場客運航線服務，兩家航空公司共用機場設施。辦公室門牌另待查。",
+      "address": "Terminal 4, Phoenix Sky Harbor International Airport, Phoenix, AZ 85034",
+      "description": "中華航空在鳳凰城天港國際機場第四航廈提供客運服務。",
       "sources": [
+        "https://www.skyharbor.com/flights/passenger-airlines",
+        "https://www.openstreetmap.org/way/303717286",
+        "https://mapcarta.com/W303717286",
         "https://www.skyharbor.com/media/cuodrv1y/airport-media-kit.pdf#page=6"
       ],
       "aliases": "華航",
       "companyId": "china-airlines",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
-        -112.008864,
-        33.435522
+        -111.99802,
+        33.43585
       ],
-      "geoTier": "geocoded",
-      "geoNote": "Esri 門牌地址點。共用建物所列房號或樓層沿用據點來源。",
+      "geoTier": "approximate",
+      "geoNote": "第四航廈建築位置；兩家航空公司共用航廈，櫃檯依機場當日指示。",
       "evidence": "見所列來源及個別狀態"
     },
     {
@@ -390,21 +394,24 @@ export const taiwanExpansion = {
       "segment": "",
       "status": "operating",
       "city": "Phoenix",
-      "address": "3400 E Sky Harbor Blvd, Phoenix, AZ 85034",
-      "description": "天港國際機場客運航線服務，兩家航空公司共用機場設施。",
+      "address": "Terminal 4, Phoenix Sky Harbor International Airport, Phoenix, AZ 85034",
+      "description": "星宇航空在鳳凰城天港國際機場第四航廈提供客運服務。",
       "sources": [
+        "https://www.skyharbor.com/flights/passenger-airlines",
+        "https://www.openstreetmap.org/way/303717286",
+        "https://mapcarta.com/W303717286",
         "https://www.skyharbor.com/about-phx/news-media/press-releases/starlux-airlines-launches-nonstop-service-between-taipei-and-phoenix/",
         "https://www.skyharbor.com/media/cuodrv1y/airport-media-kit.pdf#page=6"
       ],
       "aliases": "",
       "companyId": "starlux",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
-        -112.008864,
-        33.435522
+        -111.99802,
+        33.43585
       ],
-      "geoTier": "geocoded",
-      "geoNote": "Esri 門牌地址點。共用建物所列房號或樓層沿用據點來源。",
+      "geoTier": "approximate",
+      "geoNote": "第四航廈建築位置；兩家航空公司共用航廈，櫃檯依機場當日指示。",
       "evidence": "見所列來源及個別狀態"
     },
     {
@@ -421,7 +428,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "Johnson Health Tech 2nd Wind",
       "companyId": "johnson-health-tech",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -111.787779,
         33.378423
@@ -600,7 +607,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "Jetwell Infotech",
       "companyId": "jetwell",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -112.076466,
         33.683359
@@ -617,13 +624,14 @@ export const taiwanExpansion = {
       "status": "announced",
       "city": "Phoenix",
       "address": "",
-      "description": "附件記錄代表處申設案。地址、開業日期和美方程序待查。",
+      "description": "彰化銀行規劃在 Phoenix 設立代表處，尚待公布營業地址。",
       "sources": [
+        "https://www.bankchb.com/frontend/materialInformationDetail.jsp?id=539",
         "https://www.bankchb.com/frontend/newspaper.jsp"
       ],
       "aliases": "",
       "companyId": "chang-hwa-bank",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": null,
       "evidence": "附件線索，待獨立查證",
       "geoNote": "公司公告已獲台灣主管機關同意向美方申設；尚未查到現地開業和門牌公告。"
@@ -643,7 +651,7 @@ export const taiwanExpansion = {
       ],
       "aliases": "",
       "companyId": "da-li",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": [
         -112.107005,
         33.69898
@@ -660,13 +668,14 @@ export const taiwanExpansion = {
       "status": "unverified",
       "city": "",
       "address": "",
-      "description": "目前只有附件中提及，亞利桑那法人、營運及地址待查。",
+      "description": "集盛實業為台灣化纖製造商，亞利桑那州的實體據點仍待確認。",
       "sources": [
+        "https://www.zigsheng.com/en/contact-us/",
         "https://irplatform.tdcc.com.tw/ir/en/contact/detail/CFF17DA8-EFCE-4ECA-8E69-986ADE93337A"
       ],
       "aliases": "",
       "companyId": "zig-sheng",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "position": null,
       "evidence": "附件線索，待獨立查證",
       "geoNote": "已核對公司正式名稱；尚無可驗證的亞利桑那州實體據點佐證。"
@@ -928,53 +937,58 @@ export const taiwanExpansion = {
       "aliases": "台灣銀行"
     },
     "brand:0": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌地址點。共用建物所列房號或樓層沿用據點來源。",
       "position": [
         -111.874535,
         33.307323
       ],
-      "evidence": "門牌及營運依所列來源",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "companyId": "85c",
       "city": "Chandler",
       "aliases": "85度C 美食達人 Comestibles Master Gourmet Master",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-83974%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://www.85cbakerycafe.com/location/",
         "https://www.85cbakerycafe.com/about/"
-      ]
+      ],
+      "description": "85°C 在 Chandler 的烘焙門市，供應麵包、蛋糕與飲品。"
     },
     "brand:1": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌地址點。共用建物所列房號或樓層沿用據點來源。",
       "position": [
         -112.214963,
         33.638721
       ],
-      "evidence": "門牌及營運依所列來源",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "companyId": "85c",
       "city": "Glendale",
       "aliases": "85度C 美食達人 Comestibles Master Gourmet Master",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2404049%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://www.85cbakerycafe.com/location/",
         "https://www.85cbakerycafe.com/about/"
-      ]
+      ],
+      "description": "85°C 在 Glendale 的烘焙門市，位於 West Bell Road。"
     },
     "brand:14": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌地址點。共用建物所列房號或樓層沿用據點來源。",
       "position": [
         -111.92959,
         33.50377
       ],
-      "evidence": "門牌及營運依所列來源",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "companyId": "din-tai-fung",
       "address": "7014 E Camelback Rd, Suite 608, Scottsdale, AZ 85251",
       "city": "Scottsdale",
-      "description": "北美品牌官網所列 Scottsdale Fashion Square 營業門市。台灣公司持股未確認。",
+      "description": "位於 Scottsdale Fashion Square 的鼎泰豐，供應小籠包等餐點。",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2600673%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://dtf.com/en-us/locations"
       ]
     },
@@ -1011,11 +1025,15 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "見資料來源及據點狀態。",
+      "evidence": "Mesa 市議會地址紀錄及 2021 年歇業報導",
       "sources": [
+        "https://apps.mesaaz.gov/MeetingArchive/ArchiveDocuments/ClerkDetailedMinutes/October%2017%2C%202016%20RGL.pdf",
+        "https://www.phoenixnewtimes.com/food-drink/roundup-korea-mart-is-closed-jinya-ramen-is-here-and-a-ghost-truck-11549764/",
         "https://eastvalleytimes.com/place/korea-mart-mesa"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "曾位於 Three Fountains Plaza 的韓國食品超市，2021 年歇業。地圖保留原址。",
+      "status": "closed"
     },
     "anchor:7": {
       "address": "3446 W Camelback Rd, Suite 125, Phoenix, AZ 85017",
@@ -1026,11 +1044,13 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "沿用清單門牌定位，現行營運需另查。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-56172%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://phoenix.legistar.com/LegislationDetail.aspx?GUID=87D27B73-BA97-45AF-B9CA-355BDB67B7AD&ID=3139244"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "Phoenix 的亞洲食品超市，位於 West Camelback Road。"
     },
     "anchor:8": {
       "address": "3435 W Northern Ave, Phoenix, AZ 85051",
@@ -1041,11 +1061,13 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "見資料來源及據點狀態。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2404634%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2024/3-20-24%20formal%20agenda-final.pdf#page=54"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "Phoenix 北部的日本食品雜貨店，位於 West Northern Avenue。"
     },
     "anchor:9": {
       "address": "8935 N 43rd Ave, Phoenix, AZ 85051",
@@ -1056,12 +1078,14 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "見資料來源及據點狀態。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-23042%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://k-arizona.com/directory",
         "https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/1266#page=14"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "Phoenix 的韓國食品雜貨店，位於 North 43rd Avenue。"
     },
     "anchor:10": {
       "address": "138 S Dobson Rd, Suite 116, Mesa, AZ 85202",
@@ -1072,13 +1096,15 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "見資料來源及據點狀態。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2504252%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://www.haidilao-inc.com/us/serve/storeSearch",
         "https://mesa.legistar.com/LegislationDetail.aspx?ID=7759570&GUID=5F56A713-21C4-45B3-9F41-DEE354C8DEB9"
       ],
       "status": "open",
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "位於 Mesa 的海底撈火鍋餐廳，店面在 Mekong Plaza 擴建區。"
     },
     "brand:2": {
       "address": "10585 W McDowell Rd, Avondale, AZ 85392",
@@ -1089,11 +1115,13 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "見資料來源及據點狀態。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2602735%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://www.85cbakerycafe.com/location/"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "85°C 在 Avondale 的烘焙門市，服務鳳凰城都會區西側。"
     },
     "brand:25": {
       "address": "1955 W Guadalupe Rd, Suite 105, Mesa, AZ 85202",
@@ -1104,12 +1132,14 @@ export const taiwanExpansion = {
       ],
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點，房號沿用據點來源。",
-      "evidence": "見資料來源及據點狀態。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2500659%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://chubbyskewers.com/locations/mesa/"
       ],
       "status": "open",
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "Mesa 的中式串燒餐館，位於 West Guadalupe Road。"
     },
     "venue:0": {
       "address": "850 N 5th St, Phoenix, AZ 85004",
@@ -1174,9 +1204,12 @@ export const taiwanExpansion = {
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點。",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2601666%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://pos.chowbus.com/online-ordering/store/Hecholou_Phoenix/23003"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "鶴茶樓在 Phoenix 的茶飲門市，鄰近熊鶴家。",
+      "evidence": "郡府許可紀錄核對店名與門牌"
     },
     "brand:26": {
       "address": "4213 W Bell Rd, Phoenix, AZ, 85053",
@@ -1188,16 +1221,407 @@ export const taiwanExpansion = {
       "geoTier": "geocoded",
       "geoNote": "Esri 門牌點。",
       "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2501794%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置",
         "https://www.hellophxlife.com/food/the-so-good-kitchen-phoenix"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "Phoenix 的台式餐飲店，位於 West Bell Road，鄰近鶴茶樓。",
+      "evidence": "郡府許可紀錄核對店名與門牌"
     },
     "brand:24": {
       "geoNote": "品牌官方 Arizona 頁列既有 Tempe 校區附近門市；這筆新據點的獨立門牌尚未公布。",
       "sources": [
         "https://yifangteausa.com/arizona"
       ],
-      "asOf": "2026-12-05"
+      "asOf": "2026-12-06",
+      "description": "一芳在品牌官網預告的 Phoenix 新店，門牌與開店時間尚待公布。"
+    },
+    "anchor:0": {
+      "description": "Chandler 的國際食品超市，販售亞洲食材與日常雜貨。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.874288,
+        33.336171
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "2025 N Dobson Rd, Chandler, AZ 85224",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-04279%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "anchor:1": {
+      "description": "大華在 Chandler 的亞洲超市，提供生鮮、乾貨與調味料。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.874838,
+        33.307371
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1920 W Chandler Blvd, Chandler, AZ 85224",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-79891%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "anchor:2": {
+      "description": "Mesa 的亞洲商場，以 Mekong 超市為核心，館內也有餐飲與食品店。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.876062,
+        33.413355
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "66 S Dobson Rd, Mesa, AZ 85202",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-13498%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "anchor:3": {
+      "description": "Mesa 的韓系超市，館內另有烘焙與餐飲櫃位。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.872624,
+        33.413337
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1919 W Main St, Mesa, AZ 85201",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-68666%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "anchor:4": {
+      "description": "Mesa 的亞洲食品市場，所在商場也有韓式餐飲與烘焙店。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.872912,
+        33.394293
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1135 S Dobson Rd #104, Mesa, AZ 85202",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-52383%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "anchor:6": {
+      "description": "Tempe 的日本食品雜貨店，位於 West University Drive。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.960203,
+        33.421293
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1335 W University Dr #5, Tempe, AZ 85281",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-00914%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:3": {
+      "description": "鮮芋仙 Chandler 店，以芋圓、仙草等台式甜品為主。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.874,
+        33.307308
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1900 W Chandler Blvd, Suite 24, Chandler, AZ 85224",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://38846ce31044b2fa6577d6d8e22433a982705561.web.ordersave.com/page/arizona",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-83592%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:4": {
+      "description": "鮮芋仙 Mesa 店，在 South Dobson Road 供應台式甜品與茶飲。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.87481,
+        33.412167
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "138 S Dobson Rd, Suite 110, Mesa, AZ 85202",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://www.meetfresh-az.com/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2504645%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:5": {
+      "description": "Mesa 的老虎堂茶飲店，主打黑糖珍珠飲品。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.873807,
+        33.416676
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "67 N Dobson Rd, Suite 110, Mesa, AZ 85201",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://coverage-1bdfc67441d6015292e126683df576e9.web.ordersave.com/page/arizona",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2500636%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:6": {
+      "description": "幸福堂在 Mesa 的茶飲門市，販售台式珍珠飲品。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.873694,
+        33.430446
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "805 N Dobson Rd, Suite 116, Mesa, AZ 85201",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://whatnow.com/phoenix/restaurants/xing-fu-tang-to-boast-an-authentic-taste-of-taiwan-this-summer/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-86944%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:7": {
+      "description": "吃茶三千在 Chandler 的手搖茶門市，位於 West Chandler Boulevard。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.898471,
+        33.304806
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2602683%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:8": {
+      "description": "Chandler 的台式餐館，位於 North Alma School Road。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.860415,
+        33.336333
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "2050 N Alma School Rd, Suite 11, Chandler, AZ 85224",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://www.yescafechandleraz.com/contact",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-33695%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:9": {
+      "description": "位於 Chandler 的台式小火鍋與茶飲店。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.874172,
+        33.335676
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "2015 N Dobson Rd, Suite 2, Chandler, AZ 85224",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://www.poppotaz.com/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-90743%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:10": {
+      "description": "Chandler 的功夫麵門市，主打中式麵食。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.86136,
+        33.347898
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "2986 N Alma School Rd, Chandler, AZ 85224",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-24-02525%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:11": {
+      "description": "Tempe 的功夫麵門市，菜單包括擔擔麵與紅油餃子。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.907494,
+        33.406758
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1845 E Broadway Rd, Unit 127, Tempe, AZ 85282",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://kungfu-noodles.vercel.app/",
+        "https://www.phoenixramen.com/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-79231%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:12": {
+      "description": "鶴茶樓在 Tempe 的台式茶飲門市，位於 East Apache Boulevard。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.908138,
+        33.414048
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1811 E Apache Blvd, Unit 114, Tempe, AZ 85281",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://pos.chowbus.com/online-ordering/store/HECHALOU/22764",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2504623%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:15": {
+      "description": "位於 Phoenix 北部的台式餐飲店，提供台灣料理與茶飲。",
+      "asOf": "2026-12-06",
+      "position": [
+        -112.062303,
+        33.656013
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "822 E Union Hills Dr, Suite D16, Phoenix, AZ 85024",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://www.taiwanmamaphoenix.com/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2404311%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:16": {
+      "description": "Phoenix 北部的台式餐飲店，位於 North 19th Avenue。",
+      "asOf": "2026-12-06",
+      "position": [
+        -112.100148,
+        33.626943
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "15414 N 19th Ave, Suite O, Phoenix, AZ 85023",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://www.cactiflower.com/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2501974%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:17": {
+      "description": "位於 Phoenix 的台式餐館，以臭豆腐為特色。",
+      "asOf": "2026-12-06",
+      "position": [
+        -112.120115,
+        33.596217
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "2855 W Cactus Rd Ste 2, Phoenix, AZ 85029",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2503490%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:18": {
+      "description": "位於 Mesa 的台式個人鍋餐廳，在 Mekong Plaza 內。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.876062,
+        33.413355
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "66 S Dobson Rd Ste 148, Mesa, AZ 85202",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-77306%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:19": {
+      "description": "位於 Glendale 的台式個人鍋餐廳，在 West Bell Road。",
+      "asOf": "2026-12-06",
+      "position": [
+        -112.199724,
+        33.63723
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "6645 W Bell Rd #101-103, Glendale, AZ 85308",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD-24-02256%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:20": {
+      "description": "大苑子在 Phoenix 北部的茶飲店，提供台式手搖飲。",
+      "asOf": "2026-12-06",
+      "position": [
+        -112.100199,
+        33.698933
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "23450 N 19th Ave Ste 102, Phoenix, AZ 85027",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2405149%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:21": {
+      "description": "位於 Glendale 的餐飲店，主打珍珠茶飲與雞肉小食。",
+      "asOf": "2026-12-06",
+      "position": [
+        -112.166743,
+        33.596973
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "5026 W Cactus Rd #10, Glendale, AZ 85304",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2404569%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:22": {
+      "description": "Chandler 的亞洲餐館舊址。同址現由 Szechwan Garden 列為營業地址，81 Asian Bistro 是否遷址待確認。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.842527,
+        33.321231
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "address": "1018 N Arizona Ave, Chandler, AZ 85225",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "status": "former_site",
+      "sources": [
+        "https://www.szechwangardenaz.com/",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2503858%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
+    },
+    "brand:23": {
+      "description": "一芳位於亞利桑那州立大學 Tempe 校區附近的水果茶門市。",
+      "asOf": "2026-12-06",
+      "position": [
+        -111.925831,
+        33.42267
+      ],
+      "geoTier": "geocoded",
+      "geoNote": "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。",
+      "evidence": "郡府許可紀錄核對店名與門牌",
+      "sources": [
+        "https://yifangteausa.com/arizona",
+        "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Restaurant_(External)/FeatureServer/0/query?where=LicenseNumber%3D%27FD2501927%27&outFields=CompanyName%2CBusinessAddress%2CCity%2CZip%2CLicenseNumber&outSR=4326&f=pjson 郡府食品業許可與位置"
+      ]
     }
   }
 };

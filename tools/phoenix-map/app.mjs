@@ -67,8 +67,9 @@ function renderDetail(r,focus=false){
   const geoNote=!r.position?'沒有可用座標；不在地圖上推測位置。':r.geoTier==='office_only'?'僅代表辦公室位置，不能解讀為工廠或製造設施。':r.geoTier==='approximate'?'概略位置；不能解讀為設施的精確位置。':'沿用既有座標，精確位置仍待確認。';
   for(const [label,value] of [['地址',r.address||'尚未記錄'],...(r.position && r.geoTier === 'verified' ? [] : [['位置依據',r.geoNote||geoNote]]),['資料日期',r.asOf],['證據狀態',r.evidence||(r.tier==='verified'?'原資料標示已驗證':r.tier==='inference'?'推論，需與事實區分':'待確認')]]){dl.append(node('dt',label),node('dd',value));}
   root.append(dl);
-  if(r.geoTier==='outside'&&r.facilityCoordinates){
-    const [longitude,latitude]=r.facilityCoordinates;
+  const mapPoint=r.geoTier==='outside'?r.facilityCoordinates:r.layer==='commerce'?r.position:null;
+  if(mapPoint){
+    const [longitude,latitude]=mapPoint;
     const link=node('a','在外部地圖查看此據點 ↗');
     link.href=`https://www.openstreetmap.org/?mlat=${latitude}&mlon=${longitude}#map=16/${latitude}/${longitude}`;
     link.target='_blank';link.rel='noopener noreferrer';

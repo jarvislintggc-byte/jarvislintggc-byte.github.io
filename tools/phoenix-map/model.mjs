@@ -4,7 +4,7 @@ export const SEGMENTS = {
   components:'零組件', fab_engineering_facilities:'廠務與工程',
   components_modules_distribution:'零組件、模組與通路',specialized_logistics_hazmat:'特殊物流與危險品運輸'
 };
-export const STATUS = {opened:'已開設',operating:'營運中',facility:'設施據點',delayed:'延後／調整',announced:'已宣布',construction:'建設中',groundbreaking:'已動土',land_acquired_delayed:'已購地／進度延後',open:'營業中',temporarily_closed:'暫停營業',registered_only:'法人已成立，據點待查',unverified:'待查證'};
+export const STATUS = {closed:'已歇業',former_site:'歷史據點',opened:'已開設',operating:'營運中',facility:'設施據點',delayed:'延後／調整',announced:'已宣布',construction:'建設中',groundbreaking:'已動土',land_acquired_delayed:'已購地／進度延後',open:'營業中',temporarily_closed:'暫停營業',registered_only:'法人已成立，據點待查',unverified:'待查證'};
 export const segmentLabel=value=>SEGMENTS[value]||'其他產業';
 export const statusLabel=value=>STATUS[value]||'其他狀態';
 export function positionLabel(record){
