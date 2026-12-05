@@ -70,8 +70,8 @@ function renderDetail(r,focus=false){
   const mapPoint=r.geoTier==='outside'?r.facilityCoordinates:r.layer==='commerce'?r.position:null;
   if(mapPoint){
     const [longitude,latitude]=mapPoint;
-    const link=node('a','在外部地圖查看此據點 ↗');
-    link.href=`https://www.openstreetmap.org/?mlat=${latitude}&mlon=${longitude}#map=16/${latitude}/${longitude}`;
+    const link=node('a','在 Google 地圖查看此據點 ↗');
+    link.href=`https://www.google.com/maps/search/?api=1&query=${latitude}%2C${longitude}`;
     link.target='_blank';link.rel='noopener noreferrer';
     root.append(link);
   }
