@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e8d6b4">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'self'">
+<title>鳳凰城・創新地景｜Arizona Innovation Map</title>
+<meta name="description" content="探索大鳳凰城的半導體、商業與機構據點，在城市裡看見創新的位置。">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#search">跳至據點搜尋</a>
+<section id="mobile-notice" class="mobile-notice" hidden aria-labelledby="mobile-title">
+<div class="mobile-brand">◇ <span>ARIZONA INNOVATION MAP</span></div>
+<div class="notice-card"><span class="notice-kicker">服務公告 · 桌面版優先開放</span><div class="notice-art" aria-hidden="true">▥ ▤ ▥</div>
+<h1 id="mobile-title">手機版<br>暫未開放。</h1><p>鳳凰城 3D 城市地圖目前僅開放電腦版。</p>
+<p class="notice-detail">請使用桌上型電腦或筆記型電腦開啟本頁，體驗城市探索與據點搜尋。</p>
+<span class="notice-rule"></span><small>手機版開放時間，將另行公告。</small><a href="/?lang=zh-tw#ecosystem" target="_top">返回 Arizona Chip Journey ↗</a></div>
+</section>
+<div class="app" id="desktop-app" hidden>
+<header class="masthead">
+<a class="identity" href="/?lang=zh-tw#ecosystem" target="_top" aria-label="返回 Arizona Chip Journey"><span class="symbol" aria-hidden="true">◇</span><span><small>ARIZONA INNOVATION MAP</small><strong>鳳凰城・創新地景</strong></span></a>
+</header>
+<p class="access-announcement"><strong>公告</strong>目前僅開放電腦版，手機版暫未開放。</p>
+<main>
+<section class="map-region" aria-label="大鳳凰城互動地圖">
+<div id="map" tabindex="0" role="region" aria-label="互動地圖，方向鍵移動，按加減縮放；所有據點也可從清單選擇"></div>
+<div id="map-message" class="map-message" role="status">正在準備城市與據點…</div>
+<div id="map-error" class="error-panel" hidden><span class="eyebrow">探索可以繼續</span><h2>地圖暫時無法載入</h2><p>你仍可搜尋據點、閱讀介紹與查看來源。</p><button id="retry">重新載入地圖</button></div>
+</section>
+<aside id="explorer-panel" class="sidebar" aria-label="據點探索清單">
+<div id="panel-resize" class="panel-resize" role="separator" tabindex="0" aria-orientation="vertical" aria-label="調整據點面板寬度" aria-controls="explorer-panel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+<div class="sidebar-toolbar"><span class="eyebrow">城市探索 ／ 創新生態</span><div><button id="back-list" aria-label="返回清單" title="返回清單" hidden><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5-4 4 4 4M4 9h10a5 5 0 0 1 0 10h-3"/></svg></button><button id="panel-close" aria-label="收合資訊卡" title="收合資訊卡">×</button></div></div>
+<div class="sidebar-search"><div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜尋公司、校園或地址" aria-label="搜尋公司、校園或地址" autocomplete="off"></div><span id="count" aria-label="全部據點總數">—</span></div>
+<div class="filters"><label>產業細分<select id="segment"><option value="all">所有產業</option></select></label><label>據點狀態<select id="status"><option value="all">所有狀態</option></select></label></div>
+<div class="result-meta"><span id="result-label" aria-live="polite">讀取資料中</span><button id="clear-filters">清除篩選</button></div>
+<div id="list" class="results" aria-label="搜尋結果"></div>
+<section id="detail" class="detail" aria-label="據點詳細資料" hidden><div id="detail-content"></div></section>
+<footer class="sidebar-foot"><span id="data-date"></span><span>獨立研究 · 資料持續更新</span><p id="provenance-note"></p></footer>
+</aside>
+<section class="category-dock" aria-label="城市據點分類"><div class="layers" role="group" aria-label="據點圖層"><button data-layer="all" aria-pressed="true">全部</button><button data-layer="supply" aria-pressed="false">半導體</button><button data-layer="commerce" aria-pressed="false">商業</button><button data-layer="institutions" aria-pressed="false">機構</button></div></section>
+</main>
+</div>
+<a class="data-attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · 地形 USGS · 市界經簡化 · U.S. Census · 建築高度含估算</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>請啟用 JavaScript 以使用互動地圖。</noscript>
+<script type="module" src="./boot.mjs"></script>
+</body></html>
