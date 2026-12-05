@@ -1465,7 +1465,7 @@ a[data-apex-article].apex-tilt-photo {
       details.insertBefore(readingBlock, legacyAction);
     }
     const previousAction = layout.querySelector(':scope > .apex-project-action');
-    const adjusting = ['arizona-chip-journey', 'arizona-innovation-map', 'ecosystem-study'].includes(article.id);
+    const adjusting = ['arizona-chip-journey', 'ecosystem-study'].includes(article.id);
     if (!adjusting && !article.resource) {
       previousAction?.remove();
       return;
@@ -1488,8 +1488,8 @@ a[data-apex-article].apex-tilt-photo {
     const action = document.createElement('a');
     action.className = 'apex-project-action';
     action.dataset.article = article.id;
-    action.textContent = label('Live Project');
-    action.href = article.resource;
+    action.textContent = article.id === 'arizona-innovation-map' ? local('開啟地圖 · 逐步更新中', 'Open map · Updated in stages', '地図を開く · 順次更新中') : label('Live Project');
+    action.href = article.id === 'arizona-innovation-map' ? '/tools/phoenix-map/' : article.resource;
     action.target = '_blank';
     action.rel = 'noopener noreferrer';
     const arrow = document.createElement('span');
