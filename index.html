@@ -306,6 +306,9 @@ a[data-apex-article][href]:focus-visible .apex-project-cover { filter: brightnes
 }
 .apex-card-arrow { position: absolute; top: 12px; right: 16px; font-size: 24px; }
 @media (max-width: 809px) {
+  #section-3 .apex-card-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
   #section-3 a[data-apex-article] {
     position: relative;
     display: block;
@@ -313,13 +316,19 @@ a[data-apex-article][href]:focus-visible .apex-project-cover { filter: brightnes
     width: 100% !important;
     height: auto !important;
     min-height: 0 !important;
-    aspect-ratio: 19 / 12;
+    aspect-ratio: 28 / 19 !important;
     box-sizing: border-box;
+    overflow: hidden;
   }
   #section-3 a.apex-text-card {
     display: flex;
     gap: 6px;
     padding: 14px 18px;
+  }
+  /* Keep the artwork wrapper out of layout so Framer cannot size the card from its square artwork. */
+  #section-3 a[data-apex-article] > :has(> .framer-XLnnt) {
+    position: absolute !important;
+    inset: 0;
   }
   #section-3 a[data-apex-article] > :has(> .framer-XLnnt),
   #section-3 a[data-apex-article] .framer-XLnnt {
