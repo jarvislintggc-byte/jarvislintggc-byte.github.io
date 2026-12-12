@@ -2,7 +2,7 @@ import {normalizeSeed,applyExpansion,ExplorerState,segmentLabel,statusLabel,posi
 import {taiwanExpansion} from './taiwan-expansion.mjs';
 import {PhoenixScene} from './local-scene.mjs';
 import {campusDistanceKm} from './model.mjs';
-import {renderCampus} from './campus.mjs';
+import {renderCampus} from './campus.mjs?v=detail-actions-1';
 const $=id=>document.getElementById(id);
 let state,scene,lastTrigger,listView;
 let sceneGeneration=0;
@@ -46,14 +46,7 @@ function renderList(){
   if(!visible.length)fragment.append(node('p','沒有符合的據點。試試其他關鍵字，或清除篩選。','empty'));
   $('list').replaceChildren(fragment);scene?.setRecords(visible);scene?.select(state.selectedId);
 }
-const externalMap=$('external-map');
-const cityMapUrl=externalMap.href;
-function resetExternalMap(){
-  externalMap.href=cityMapUrl;
-  externalMap.textContent='在 Google 地圖開啟鳳凰城 ↗';
-}
 function hideDetail(focus=true){
-  resetExternalMap();
   const returning=!$('detail').hidden;
   $('detail').hidden=true;$('back-list').hidden=true;
   if(returning){
@@ -69,22 +62,11 @@ function renderDetail(r,focus=false){
   if(r.segment)root.append(node('span',segmentLabel(r.segment),'badge'));
   if(r.status)root.append(node('span',statusLabel(r.status),'badge'));
   root.append(node('p',r.description||'此據點的詳細介紹尚待補充。','description'));
-  if(r.id==='co:tsmc')renderCampus(root,node,exploreCampus);
+  if(r.id==='co:tsmc')renderCampus(root,node);
   const dl=node('dl');
   const geoNote=!r.position?'沒有可用座標；不在地圖上推測位置。':r.geoTier==='office_only'?'僅代表辦公室位置，不能解讀為工廠或製造設施。':r.geoTier==='approximate'?'概略位置；不能解讀為設施的精確位置。':'沿用既有座標，精確位置仍待確認。';
   for(const [label,value] of [['地址',r.address||'尚未記錄'],...(r.position && r.geoTier === 'verified' ? [] : [['位置依據',r.geoNote||geoNote]]),['資料日期',r.asOf],['證據狀態',r.evidence||(r.tier==='verified'?'原資料標示已驗證':r.tier==='inference'?'推論，需與事實區分':'待確認')]]){dl.append(node('dt',label),node('dd',value));}
   root.append(dl);
-  const mapPoint=r.geoTier==='outside'?r.facilityCoordinates:r.position;
-  resetExternalMap();
-  if(mapPoint){
-    const [longitude,latitude]=mapPoint;
-    const link=node('a','在 Google 地圖查看此據點 ↗','external-map-action');
-    link.href=`https://www.google.com/maps/search/?api=1&query=${latitude}%2C${longitude}`;
-    link.target='_blank';link.rel='noopener noreferrer';
-    externalMap.href=link.href;
-    externalMap.textContent=link.textContent;
-    root.querySelector('h2').after(link);
-  }
   root.append(node('h3','資料來源'));
   if(r.sources.length){const list=node('ul');for(const s of r.sources){const li=node('li'),a=node('a',s.label+' ↗');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);list.append(li);}root.append(list);}
   else root.append(node('p','原始資料未附可開啟的來源連結。','description'));
@@ -98,14 +80,6 @@ function select(id,manual=false){
   if($('detail').hidden)listView=scene?.getView();
   setExplorer(true);
   document.body.classList.add('exploring');scene?.select(id);scene?.flyTo(r);renderDetail(r,manual);
-}
-function exploreCampus(layer){
-  $('search').value='';
-  $('segment').value='all';
-  $('status').value='all';
-  document.querySelectorAll('[data-layer]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.layer===layer)));
-  filter({layer,segment:'all',status:'all',query:'',nearCampus:true});
-  $(layer==='supply'?'segment':'search').focus();
 }
 function filter(next){
   if(next.layer && next.nearCampus===undefined)next={...next,nearCampus:false};

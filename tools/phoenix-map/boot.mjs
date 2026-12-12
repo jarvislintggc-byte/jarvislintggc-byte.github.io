@@ -3,7 +3,7 @@ import {launchExperience} from './device.mjs';
 const started=launchExperience({userAgent:navigator.userAgent,mobileHint:navigator.userAgentData?.mobile,
   coarsePointer:matchMedia('(pointer: coarse)').matches,width:screen.width||innerWidth},{
   app:document.getElementById('desktop-app'),notice:document.getElementById('mobile-notice'),
-  loadDesktop:()=>import('./app.mjs?v=google-map-2')});
+  loadDesktop:()=>import('./app.mjs?v=detail-actions-1')});
 started?.catch(()=>{
     document.getElementById('map-message').textContent='城市模型載入失敗，請重新整理頁面。';
     document.getElementById('map-error').hidden=false;

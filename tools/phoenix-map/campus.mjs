@@ -18,7 +18,7 @@ const groundbreaking = ['台積電第五廠公告', 'https://pr.tsmc.com/chinese
 const nist = ['美國商務部 7 月公告', 'https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor'];
 const report = ['TSTEA 投資歷程整理', 'https://tsteatw.org/tsmc-arizona-expansion/'];
 
-export function renderCampus(root, node, explore) {
+export function renderCampus(root, node) {
   function section(title, rows, sources, open) {
     const details = node('details', undefined, 'campus-section');
     details.open = open;
@@ -34,13 +34,6 @@ export function renderCampus(root, node, explore) {
     root.append(details);
   }
   root.append(node('h3', '園區進度'), node('small', '更新至 2026 年 12 月 5 日 · 地圖標記代表園區'));
-  const actions = node('div', undefined, 'campus-actions');
-  for (const [label, layer] of [['查看周邊產業能力','supply'], ['查看周邊大學校園','institutions']]) {
-    const button = node('button', label);
-    button.addEventListener('click', () => explore(layer));
-    actions.append(button);
-  }
-  root.append(actions);
   section('各廠進度與量產目標', phases, [campus, groundbreaking], true);
   section('歷年宣布投資額（累計）', investment, [report, nist, groundbreaking], false);
 }
