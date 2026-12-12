@@ -1,8 +1,8 @@
-import {normalizeSeed,applyExpansion,ExplorerState,segmentLabel,statusLabel,positionLabel,LAYERS,COLORS} from './model.mjs';
-import {taiwanExpansion} from './taiwan-expansion.mjs';
-import {PhoenixScene} from './local-scene.mjs';
-import {campusDistanceKm} from './model.mjs';
-import {renderCampus} from './campus.mjs?v=detail-actions-1';
+import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,positionLabel,LAYERS,COLORS} from './model.mjs?v=islands-5';
+import {taiwanExpansion} from './taiwan-expansion.mjs?v=islands-5';
+import {PhoenixScene} from './local-scene.mjs?v=islands-5';
+import {campusDistanceKm} from './model.mjs?v=islands-5';
+import {renderCampus} from './campus.mjs?v=islands-5';
 const $=id=>document.getElementById(id);
 let state,scene,lastTrigger,listView;
 let sceneGeneration=0;
@@ -59,6 +59,7 @@ function hideDetail(focus=true){
 }
 function renderDetail(r,focus=false){
   const root=$('detail-content');root.replaceChildren();root.append(node('h2',r.name));
+  if(r.city==='Casa Grande')root.append(node('p',positionLabel(r),'description'));
   if(r.segment)root.append(node('span',segmentLabel(r.segment),'badge'));
   if(r.status)root.append(node('span',statusLabel(r.status),'badge'));
   root.append(node('p',r.description||'此據點的詳細介紹尚待補充。','description'));
@@ -84,7 +85,11 @@ function select(id,manual=false){
 function filter(next){
   if(next.layer && next.nearCampus===undefined)next={...next,nearCampus:false};
   const previous=state.filters.layer;
+  const wasCasa=isCasaQuery(state.filters.query);
   state.setFilters(next);hideDetail(false);setExplorer(true);renderList();
+  const nowCasa=isCasaQuery(state.filters.query);
+  if(nowCasa && !wasCasa)scene?.showCasaGrande();
+  if(wasCasa && !nowCasa && scene?.inCasaGrande)scene.home();
   if(previous!==state.filters.layer){
     const layers=Object.keys(LAYERS);
     reveal($('list'),layers.indexOf(state.filters.layer)>layers.indexOf(previous)?16:-16);

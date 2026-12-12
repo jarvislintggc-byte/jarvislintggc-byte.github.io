@@ -1,5 +1,10 @@
 import {ORIGIN,CITIES,MOUNTAINS,AIRPORT} from './city-data.mjs';
 const KM_LAT=111.195,KM_LON=111.195*Math.cos(ORIGIN[1]*Math.PI/180);
+// Display-only translation. DEM sampling and distance calculations use survey coordinates.
+export const CASA_SHIFT = 22;
+export function displayZ(z) {
+  return z > 48 ? z - CASA_SHIFT : z;
+}
 export function project(position){
   if(!Array.isArray(position)||position.length<2)return null;
   const [lon,lat]=position;
@@ -37,14 +42,30 @@ export function generateBuildings(attempts=22000){
   }
   return rows;
 }
-export function clusterMarkers(markers,width,height,selectedId=null){
-  const groups=[],solo=[];
-  for(const p of markers){
-    if(!Number.isFinite(p.x)||!Number.isFinite(p.y)||p.x<18||p.x>width-18||p.y<18||p.y>height-18)continue;
-    if(p.id===selectedId){solo.push({x:p.x,y:p.y,ids:[p.id]});continue;}
-    let group=groups.find(g=>Math.hypot(g.x/g.ids.length-p.x,g.y/g.ids.length-p.y)<34);
-    if(!group){group={x:0,y:0,ids:[]};groups.push(group);}
-    group.x+=p.x;group.y+=p.y;group.ids.push(p.id);
+
+// Positions are in screen pixels. Keep the geographic anchor untouched.
+export function placePins(records, width, height, diameter, selectedId) {
+  const spacing = diameter + 3;
+  const placed = [];
+  const visible = records.filter(({x,y}) => x>=0 && y>=0 && x<=width && y<=height);
+  visible.sort((a,b) => Number(b.id===selectedId)-Number(a.id===selectedId));
+  for (const record of visible) {
+    const margin = spacing / 2;
+    const startX = Math.max(margin, Math.min(width-margin, record.x));
+    const startY = Math.max(margin, Math.min(height-margin, record.y));
+    // Probe concentric rings from the closest available slot outwards.
+    search: for (let ring=0; ring<=visible.length; ring++) {
+      const slots = Math.max(1,ring*6);
+      for (let i=0; i<slots; i++) {
+        const angle = i*2*Math.PI/slots + ring*.43;
+        const x = startX + ring*spacing*Math.cos(angle);
+        const y = startY + ring*spacing*Math.sin(angle);
+        if (x<margin || x>width-margin || y<margin || y>height-margin) continue;
+        if (placed.some(pin=>(pin.x-x)**2+(pin.y-y)**2 < spacing**2-.01)) continue;
+        placed.push({record,x,y});
+        break search;
+      }
+    }
   }
-  return groups.map(g=>({...g,x:g.x/g.ids.length,y:g.y/g.ids.length})).concat(solo);
+  return placed;
 }

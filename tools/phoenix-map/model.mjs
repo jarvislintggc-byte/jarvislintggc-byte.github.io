@@ -8,12 +8,16 @@ export const STATUS = {closed:'已歇業',former_site:'歷史據點',opened:'已
 export const segmentLabel=value=>SEGMENTS[value]||'其他產業';
 export const statusLabel=value=>STATUS[value]||'其他狀態';
 export function positionLabel(record){
+  if(record.city==='Casa Grande'){
+    if(!record.position)return 'Casa Grande · 僅定位至城市';
+    return record.geoTier==='parcel'?'Casa Grande · 地籍中心':'Casa Grande · 廠址';
+  }
   if(!record.position)return record.geoTier==='outside'?'超出地圖範圍':'尚未定位';
   if(record.geoTier==='geocoded')return '門牌定位';
   return {verified:'',office_only:'僅辦公室位置',approximate:'概略位置',unconfirmed:'位置待確認'}[record.geoTier]??'位置待確認';
 }
 export const LAYERS = {all:'全部據點',supply:'半導體',commerce:'商業',institutions:'機構與校園'};
-export const COLORS = {supply:'#e5b77b',commerce:'#9dc3b2',institutions:'#9dbbdc'};
+export const COLORS = {supply:'#315e55',commerce:'#9dc3b2',institutions:'#9dbbdc'};
 export function validPosition(lat,lng) {
   return typeof lat==='number'&&typeof lng==='number'&&Number.isFinite(lat)&&Number.isFinite(lng)&&Math.abs(lat)<=90&&Math.abs(lng)<=180;
 }
@@ -60,10 +64,14 @@ export function campusDistanceKm(origin, point) {
   const a = halfAngle(point[1]-origin[1]) + Math.cos(origin[1]*rad)*Math.cos(point[1]*rad)*halfAngle(point[0]-origin[0]);
   return 12742 * Math.asin(Math.sqrt(Math.min(1, a)));
 }
+export function isCasaQuery(query){
+  return ['casa grande','卡薩格蘭德'].includes(searchable(query));
+}
 export function filterRecords(rows,{query='',layer='all',status='all',segment='all',nearCampus=false}={}) {
   const q=searchable(query);
+  const cityOnly=isCasaQuery(q);
   const filtered = rows.filter(r=>(layer==='all'||r.layer===layer)&&(status==='all'||r.status===status)&&
-    (segment==='all'||r.segment===segment)&&(!q||searchable(`${r.name} ${r.city} ${r.address} ${r.description} ${r.aliases||''}`).includes(q)));
+    (segment==='all'||r.segment===segment)&&(cityOnly ? r.city==='Casa Grande' : !q||searchable(`${r.name} ${r.city} ${r.address} ${r.description} ${r.aliases||''}`).includes(q)));
   if (!nearCampus) return filtered;
   const campus = rows.find(r=>r.id==='co:tsmc');
   if (!campus?.position) return [];

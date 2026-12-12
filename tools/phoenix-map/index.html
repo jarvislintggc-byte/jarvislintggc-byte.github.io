@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'self'">
 <title>鳳凰城・創新地景｜Arizona Innovation Map</title>
 <meta name="description" content="探索大鳳凰城的半導體、商業與機構據點，在城市裡看見創新的位置。">
-<link rel="stylesheet" href="./style.css?v=detail-actions-1">
+<link rel="stylesheet" href="./style.css?v=islands-5">
 </head>
 <body>
 <a class="skip" href="#search">跳至據點搜尋</a>
@@ -24,7 +24,8 @@
 <p class="access-announcement"><strong>公告</strong>目前僅開放電腦版，手機版暫未開放。</p>
 <main>
 <section class="map-region" aria-label="大鳳凰城互動地圖">
-<div id="map" tabindex="0" role="region" aria-label="互動地圖，方向鍵移動，按加減縮放；所有據點也可從清單選擇"></div>
+<div id="map" aria-describedby="pan-hint" tabindex="0" role="region" aria-label="互動地圖，方向鍵移動，按加減縮放；所有據點也可從清單選擇"></div>
+<div class="pan-hint" id="pan-hint"><kbd>Ctrl</kbd> ＋ 滑鼠左鍵拖曳可移動地圖</div>
 <div id="map-message" class="map-message" role="status">正在準備城市與據點…</div>
 <div id="map-error" class="error-panel" hidden><span class="eyebrow">探索可以繼續</span><h2>地圖暫時無法載入</h2><p>你仍可搜尋據點、閱讀介紹與查看來源。</p><button id="retry">重新載入地圖</button></div>
 </section>
@@ -41,8 +42,8 @@
 <section class="category-dock" aria-label="城市據點分類"><div class="layers" role="group" aria-label="據點圖層"><button data-layer="all" aria-pressed="true">全部</button><button data-layer="supply" aria-pressed="false">半導體</button><button data-layer="commerce" aria-pressed="false">商業</button><button data-layer="institutions" aria-pressed="false">機構</button></div></section>
 </main>
 </div>
-<div class="data-attribution"><span>圖資來源 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · 地形 USGS · 市界經簡化 · U.S. Census · 建築高度含估算</a></span></div>
+<div class="data-attribution"><span>圖資來源 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · 地形 USGS、Mapzen · 市界與道路 U.S. Census（簡化） · 建築高度含估算 · Casa Grande 北移示意</a></span></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript>請啟用 JavaScript 以使用互動地圖。</noscript>
-<script type="module" src="./boot.mjs?v=detail-actions-1"></script>
+<script type="module" src="./boot.mjs?v=islands-5"></script>
 </body></html>

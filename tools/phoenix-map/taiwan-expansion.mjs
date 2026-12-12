@@ -722,7 +722,7 @@ export const taiwanExpansion = {
       "asOf": "2026-12-05",
       "position": null,
       "evidence": "見所列來源及個別狀態",
-      "geoTier": "outside",
+      "geoTier": "city",
       "geoNote": "Chemtrade 公開資料仍列早期合資硫酸案暫緩；現有 KPPC 化學品園區地號屬另一筆專案。"
     },
     {
@@ -771,11 +771,11 @@ export const taiwanExpansion = {
   "updates": {
     "co:chang-chun": {
       "asOf": "2026-12-05",
-      "position": null,
-      "geoTier": "outside",
-      "geoNote": "Casa Grande 位於現有地形南界以南，資料保留在清單。",
+
+      "geoTier": "geocoded",
+      "geoNote": "Casa Grande 廠址，依既有廠區座標標示。",
       "companyId": "chang-chun",
-      "facilityCoordinates": [
+      "position": [
         -111.795996,
         32.895976
       ],
@@ -787,9 +787,9 @@ export const taiwanExpansion = {
     },
     "co:kppc": {
       "asOf": "2026-12-05",
-      "position": null,
-      "geoTier": "outside",
-      "geoNote": "Casa Grande 市政府文件確認地號；座標為 Pinal 郡地籍中心點，位於 3D 地圖南界外。",
+
+      "geoTier": "parcel",
+      "geoNote": "Casa Grande 市政府文件確認地號；座標為 Pinal 郡地籍中心點。",
       "companyId": "kanto-ppc",
       "address": "Ash Ave & Burris Rd, Casa Grande, AZ 85193（地號 503-48-0170）",
       "aliases": "Kanto-PPC 關東鑫林",
@@ -798,16 +798,16 @@ export const taiwanExpansion = {
         "https://www.azcommerce.com/news-events/news/2025/12/kanto-ppc-groundbreaking/"
       ],
       "evidence": "官方確認已動土，未將預計投產視為量產",
-      "facilityCoordinates": [
+      "position": [
         -111.785498,
         32.873103
       ]
     },
     "co:lcy": {
       "asOf": "2026-12-05",
-      "position": null,
-      "geoTier": "outside",
-      "geoNote": "公告所列工業地號的郡地籍中心點；位於 3D 地圖南界外。",
+
+      "geoTier": "parcel",
+      "geoNote": "公告所列工業地號的郡地籍中心點。",
       "companyId": "lcy",
       "sources": [
         "https://pinal.novusagenda.com/AgendaPublic/AttachmentViewer.ashx?AttachmentID=32690&ItemID=21293#page=1",
@@ -815,7 +815,7 @@ export const taiwanExpansion = {
       ],
       "evidence": "聯邦生產授權；動工及投產待查",
       "address": "825 S Commerce Dr, Casa Grande, AZ（地號 503-48-1260）",
-      "facilityCoordinates": [
+      "position": [
         -111.789119,
         32.870826
       ]
@@ -823,7 +823,7 @@ export const taiwanExpansion = {
     "co:jing-he": {
       "asOf": "2026-12-05",
       "position": null,
-      "geoTier": "outside",
+      "geoTier": "city",
       "geoNote": "經手仲介確認 20 英畝土地位於 Peters Rd 與 Burris Rd 西南側；該路口周邊有多筆工業土地，尚未取得可驗證的地號。",
       "companyId": "jing-he",
       "sources": [
@@ -836,7 +836,7 @@ export const taiwanExpansion = {
     "co:topco": {
       "asOf": "2026-12-05",
       "position": null,
-      "geoTier": "outside",
+      "geoTier": "city",
       "geoNote": "Casa Grande 市府文件列有 KPPC 申請地西側的 Topco 所有土地；精確地號與計畫用地的權屬仍待交叉確認。",
       "name": "Topco 崇越（Casa Grande 計畫）",
       "companyId": "topco",
