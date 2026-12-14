@@ -1,12 +1,14 @@
-import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,positionLabel,LAYERS,COLORS} from './model.mjs?v=islands-5';
-import {taiwanExpansion} from './taiwan-expansion.mjs?v=islands-5';
-import {PhoenixScene} from './local-scene.mjs?v=islands-5';
-import {campusDistanceKm} from './model.mjs?v=islands-5';
-import {renderCampus} from './campus.mjs?v=islands-5';
+import {copy} from './map-copy.mjs';
+import {t,local} from './language.mjs';
+import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,positionLabel,LAYERS,COLORS} from './model.mjs?v=languages-1';
+import {taiwanExpansion} from './taiwan-expansion.mjs?v=languages-1';
+import {PhoenixScene} from './local-scene.mjs?v=languages-1';
+import {campusDistanceKm} from './model.mjs?v=languages-1';
+import {renderCampus} from './campus.mjs?v=languages-1';
 const $=id=>document.getElementById(id);
 let state,scene,lastTrigger,listView;
 let sceneGeneration=0;
-const node=(tag,text,className)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(className)el.className=className;return el;};
+const node=(tag,text,className)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=t(text);if(className)el.className=className;return el;};
 const reducedMotion=matchMedia('(prefers-reduced-motion:reduce)');
 function reveal(element,offset){
   element.getAnimations().filter(animation=>animation.id==='explorer-reveal').forEach(animation=>animation.cancel());
@@ -21,7 +23,7 @@ function setExplorer(open,focus=false){
   const opening=open&&$('explorer-panel').hidden;
   $('explorer-panel').hidden=!open;
   if(opening)reveal($('explorer-panel'),16);
-  document.querySelector('.layers').setAttribute('aria-label',open?'據點圖層':'據點圖層，選取即可開啟探索面板');
+  document.querySelector('.layers').setAttribute('aria-label',t(open?'據點圖層':'據點圖層，選取即可開啟探索面板'));
   scene?.resize();
   if(open)updateResizeValue();
   if(focus)(open?$('search'):document.querySelector('[data-layer][aria-pressed=true]')).focus();
@@ -30,17 +32,18 @@ function renderList(){
   const visible=state.visible;
   const origin=state.filters.nearCampus && state.records.find(r=>r.id==='co:tsmc')?.position;
   $('count').textContent=String(state.records.length).padStart(2,'0');
-  $('result-label').textContent=`${visible.length} 個結果 · ${visible.filter(r=>!r.position).length} 個尚未定位`;
+  const n=visible.length, pending=visible.filter(r=>!r.position).length;
+  $('result-label').textContent=local(`${n} 個結果 · ${pending} 個尚未定位`,`${n} results · ${pending} unmapped`,`${n}件中${pending}件は位置未確定`);
   if(origin)$('result-label').textContent=`圖內 ${visible.length} 處 · 依距台積電園區遠近排列`;
   const fragment=document.createDocumentFragment();
   for(const r of visible){
-    const b=node('button',undefined,'result');b.dataset.id=r.id;b.setAttribute('aria-label',`查看 ${r.name}`);
+    const b=node('button',undefined,'result');b.dataset.id=r.id;b.setAttribute('aria-label',local('查看 ','View ','詳細：')+t(r.name));
     const dot=node('span',undefined,'dot');dot.style.background=COLORS[r.layer];dot.setAttribute('aria-hidden','true');
     const content=node('span');content.append(node('strong',r.name));
     const category = r.segment ? segmentLabel(r.segment) : LAYERS[r.layer];
     const location = positionLabel(r);
     const distance=origin ? `直線約 ${campusDistanceKm(origin,r.position).toFixed(1)} 公里` : '';
-    content.append(node('small', [category, location, distance].filter(Boolean).join(' · ')));
+    content.append(node('small', [category, location, distance].filter(Boolean).map(t).join(' · ')));
     b.append(dot,content,node('span','↗','arrow'));b.addEventListener('click',()=>{lastTrigger=b;select(r.id,true);});fragment.append(b);
   }
   if(!visible.length)fragment.append(node('p','沒有符合的據點。試試其他關鍵字，或清除篩選。','empty'));
@@ -97,7 +100,7 @@ function filter(next){
 }
 function onStatus(s){
   if(s.ready)s.message='拖曳旋轉 · 滾輪縮放 · 點選據點探索';
-  if(s.message)$('map-message').textContent=s.message;
+  if(s.message)$('map-message').textContent=t(s.message);
   if(s.ready)$('map-error').hidden=true;
   if(s.fatal){$('map-error').hidden=false;}
 }
@@ -112,12 +115,38 @@ async function readJson(url){const response=await fetch(url,{signal:AbortSignal.
 async function init(){
   try{
     const data=await readJson('./data.json');state=new ExplorerState(applyExpansion(normalizeSeed(data.seed),taiwanExpansion));
-    $('data-date').textContent=`資料日期 ${data.seed.meta?.data_date||'未記錄'}`;
-    $('provenance-note').textContent=data.provenance.integrity==='verified'?'沿用既有地圖版本；未重新核實個別據點。':'開發預覽：使用本機備份資料，尚待與正式版本核對。';
-    const segments=[...new Set(state.records.map(r=>r.segment).filter(Boolean))];
-    for(const value of segments){const o=node('option',segmentLabel(value));o.value=value;$('segment').append(o);}
-    for(const value of [...new Set(state.records.map(r=>r.status).filter(Boolean))]){const o=node('option',statusLabel(value));o.value=value;$('status').append(o);}
-    renderList();
+    for(const row of state.records){
+      const names=copy[row.name];
+      if(names)row.aliases=[row.aliases,names.en,names.ja].filter(Boolean).join(' ');
+    }
+    function refreshLanguage(){
+      $('data-date').textContent=t('資料日期')+' '+(data.seed.meta?.data_date||t('未記錄'));
+      $('provenance-note').textContent=t(data.provenance.integrity==='verified'?'沿用既有地圖版本；未重新核實個別據點。':'開發預覽：使用本機備份資料，尚待與正式版本核對。');
+      for(const [field,label] of [['segment',segmentLabel],['status',statusLabel]]){
+        const select=$(field), previous=select.value;
+        select.replaceChildren(select.options[0]);
+        for(const value of new Set(state.records.map(r=>r[field]).filter(Boolean))){
+          select.append(new Option(t(label(value)),value));
+        }
+        select.value=previous;
+      }
+      const scroll=$('list').scrollTop;
+      renderList();
+      $('list').scrollTop=scroll;
+      scene?.translateLabels();
+      if(state.selectedId && !$('detail').hidden){
+        const expanded=[...$('detail').querySelectorAll('details')].map(d=>d.open);
+        const top=$('detail').scrollTop;
+        renderDetail(state.records.find(r=>r.id===state.selectedId));
+        $('detail').querySelectorAll('details').forEach((d,i)=>d.open=expanded[i]);
+        $('detail').scrollTop=top;
+      }
+      if(scene?.markerLayer && $('map-error').hidden)$('map-message').textContent=t('拖曳旋轉 · 滾輪縮放 · 點選據點探索');
+      updateResizeValue();
+    }
+    document.addEventListener('maplanguage',refreshLanguage);
+    refreshLanguage();
+
   }catch{$('list').replaceChildren(node('p','據點資料無法載入，請重新整理。','empty'));$('result-label').textContent='資料尚未載入';$('map-message').textContent='據點資料載入失敗';return;}
   $('search').addEventListener('input',e=>filter({query:e.target.value}));
   document.querySelectorAll('[data-layer]').forEach(b=>b.addEventListener('click',()=>{
@@ -145,7 +174,7 @@ function updateResizeValue() {
   const width = explorerPanel.getBoundingClientRect().width;
   const value = Math.round((width - min) / (max - min) * 100);
   resizeEdge.setAttribute('aria-valuenow', String(Math.min(100, Math.max(0, value))));
-  resizeEdge.setAttribute('aria-valuetext', `寬度 ${Math.round(width)} 像素`);
+  resizeEdge.setAttribute('aria-valuetext', local(`寬度 ${Math.round(width)} 像素`,`Width ${Math.round(width)} pixels`,`幅 ${Math.round(width)} ピクセル`));
 }
 
 function resizePanel(width) {

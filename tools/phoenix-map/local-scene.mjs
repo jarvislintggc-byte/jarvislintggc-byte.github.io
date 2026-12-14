@@ -1,3 +1,4 @@
+import {t,local} from './language.mjs';
 import * as THREE from './vendor/three.module.js';
 import {OrbitControls} from './vendor/addons/controls/OrbitControls.js';
 import {buildRealCity} from './real-city.mjs?v=islands-5';
@@ -50,12 +51,13 @@ export class PhoenixScene {
       const b=document.createElement('button');b.className='city-label';const name=city.id==='phoenix'?'鳳凰城':city.name;b.textContent=name;b.setAttribute('aria-label',`前往${name}`);
       const small=document.createElement('small');small.textContent=city.id==='phoenix'?'PHOENIX':city.en;b.append(small);
       b.addEventListener('click',()=>{this.interrupt();this.flyToPosition(city.position,city.id==='phoenix'?8:12);});
-      this.cityLayer.append(b);this.labels.push({element:b,position:project(city.position),height:.025});
+      this.cityLayer.append(b);this.labels.push({element:b,name,position:project(city.position),height:.025});
     }
     for(const land of [...MOUNTAINS,AIRPORT]){
       const e=document.createElement('span');e.className='terrain-label';e.textContent=land.name;this.cityLayer.append(e);
-      this.labels.push({element:e,position:project(land.position),height:.035});
+      this.labels.push({element:e,name:land.name,position:project(land.position),height:.035});
     }
+    this.translateLabels();
     const change=()=>{this.needsRender=true;};controls.addEventListener('change',change);this.cleanup.push(()=>controls.removeEventListener('change',change));
     const start=()=>this.interrupt();controls.addEventListener('start',start);this.cleanup.push(()=>controls.removeEventListener('start',start));
     const context=e=>e.preventDefault();renderer.domElement.addEventListener('contextmenu',context);this.cleanup.push(()=>renderer.domElement.removeEventListener('contextmenu',context));
@@ -107,6 +109,14 @@ export class PhoenixScene {
     const {x,z}=this.controls.target;
     return z>50-CASA_SHIFT && (x<34 || z>34);
   }
+  translateLabels(){
+    for(const {element,name} of this.labels){
+      element.firstChild.nodeValue=t(name);
+      if(element.tagName==='BUTTON')element.setAttribute('aria-label',local('前往','Go to ','移動：')+t(name));
+    }
+    this.renderer?.domElement.setAttribute('aria-label',t('以真實地理資料建立的鳳凰城三維模型'));
+    this.needsRender=true;
+  }
   updateLabels(){
     const labelBoxes = [];
     const pinBoxes = [];
@@ -140,10 +150,10 @@ export class PhoenixScene {
         button=document.createElement('button');
         button.className='site-pin';
         button.dataset.id=id;
-        button.setAttribute('aria-label','地圖據點：'+row.name);
+        button.setAttribute('aria-label',local('地圖據點：','Map site: ','地図上の拠点：')+t(row.name));
         button.style.setProperty('--pin',pinColors[row.layer]);
         const label=document.createElement('span');
-        label.textContent=row.name;
+        label.textContent=t(row.name);
         button.append(label);
         button.addEventListener('click',()=>{this.interrupt();this.onPick(id);});
         this.markerLayer.append(button);
