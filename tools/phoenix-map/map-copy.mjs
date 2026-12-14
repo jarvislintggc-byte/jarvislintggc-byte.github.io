@@ -4,28 +4,28 @@ export const copy = {
     "ja": "Ash Ave & Burris Rd、Casa Grande、AZ 85193 (場所コード 503-48-0170)"
   },
   "官方確認已動土，未將預計投產視為量產": {
-    "en": "The official confirmed that ground has been broken, and the expected start of production is not considered mass production.",
-    "ja": "同関係者は、起工は完了しており、予定されている生産開始は量産とはみなされていないことを認めた。"
+    "en": "Groundbreaking confirmed by the company. Production status remains unverified.",
+    "ja": "着工は会社が公表。生産開始は未確認。"
   },
   "Casa Grande 市政府文件確認地號；座標為 Pinal 郡地籍中心點。": {
-    "en": "Casa Grande city government document confirms the location number; the coordinates are the cadastral center point of Pinal County.",
-    "ja": "カサ グランデ市政府の文書で所在地番号が確認されています。座標はピナル郡の地籍中心点です。"
+    "en": "Casa Grande city records confirm the parcel number. The map uses the parcel centroid from Pinal County records.",
+    "ja": "カサグランデ市の資料で地番を確認。ピナル郡の地籍データに基づき、区画の中心点を表示しています。"
   },
   "公司官方:美國亞利桑那廠動土與服務 TSMC、Intel、Micron (2025-12)": {
-    "en": "Company official: Arizona plant groundbreaking and services for TSMC, Intel, Micron (2025-12)",
-    "ja": "会社関係者: アリゾナ工場の着工とTSMC、インテル、マイクロン向けサービス (2025-12)"
+    "en": "Company website: Arizona plant groundbreaking and services for TSMC, Intel, Micron (2025-12)",
+    "ja": "同社公式サイト: アリゾナ工場の着工とTSMC、インテル、マイクロン向けサービス (2025-12)"
   },
   "公司官方:2003 年成立、董事長與公司網站 (查核 2026-07)": {
-    "en": "Company official: Established in 2003, Chairman and company website (checked 2026-07)",
-    "ja": "会社関係者：2003年設立、会長および会社ホームページ（2026-07確認）"
+    "en": "Company website: Established in 2003, Chairman and company website (checked 2026-07)",
+    "ja": "同社公式サイト：2003年設立、会長および会社ホームページ（2026-07確認）"
   },
   "GPEC:產品用途含先進封裝與在地化定位 (2025-12)": {
     "en": "GPEC: Product usage includes advanced packaging and localization (2025-12)",
     "ja": "GPEC: 製品の使用には高度なパッケージ化とローカリゼーションが含まれます (2025-12)"
   },
   "Casa Grande Dispatch:市議會 7:0 通過有條件使用許可 (2026-02)": {
-    "en": "Casa Grande Dispatch: City Council approves conditional use permit (2026-02) 7:0",
-    "ja": "カサ・グランデ派遣: 市議会が条件付き使用許可を承認 (2026-02) 7:0"
+    "en": "Casa Grande Dispatch reported a 7–0 city council vote approving the conditional use permit. (2026-02)",
+    "ja": "Casa Grande Dispatchによると、市議会は7対0で条件付き使用許可を承認。 (2026-02)"
   },
   "產業媒體:先前分區許可受阻與危險品運輸爭議 (2026-01)": {
     "en": "Industry Media: Previous zoning permit obstruction and dangerous goods transportation controversy (2026-01)",
@@ -36,8 +36,8 @@ export const copy = {
     "ja": "LCY"
   },
   "2021 宣布(史上最大海外投資)、購地過審,原定 2024 量產。拖到 2025/9,總經理劉文龍公開說:成本比台灣高三倍、等美國晶片政策,目標年底動工、2028 完工——時程公開滑了四年。動工了沒?公開資料查不到(2026-07-13 查核)。註:公司 2019 年被 KKR 私有化,資本決策是 PE 邏輯。2026/1 尚在出售榮科持股籌資;同園區 KPPC 2025/12 已風光動土,LCY 零動靜(2026-07 查核)。": {
-    "en": "Announced in 2021 (the largest overseas investment in history), the land purchase was approved, and mass production was originally scheduled for 2024. It was postponed to 2025/9. General Manager Liu Wenlong publicly said: The cost is three times higher than that of Taiwan. In line with the US chip policy, the target is to start construction by the end of the year and complete it in 2028 - the schedule has been publicly slipped for four years. Has construction started? No public information can be found (checked on 2026-07-13). Note: The company was privatized by KKR in 2019, and capital decisions are based on PE logic. In 2026/1, Rongke's shares were still being sold to raise funds; KPPC in the same park had already started in 2025/12, and there was no news about LCY (2026-07 review).",
-    "ja": "2021年に発表（史上最大の海外投資）、土地購入が承認され、量産開始は当初2024年予定だったが、2025/9に延期された。総経理の劉文龍氏は公に「コストは台湾の3倍だ」と述べた。米国の半導体政策に沿って、目標は年末までに建設を開始し、2028年に完成することだが、そのスケジュールは公には4年間も延期されてきた。建設は始まっていますか？公開情報は見つかりませんでした（2026-07-13確認）。注：同社は2019年にKKRによって民営化されており、資本決定はPEの論理に基づいている。 2026/1 時点でも、Rongke の株は資金調達のために売却されていました。同じ公園での KPPC はすでに 2025/12 年に開始されており、LCY に関するニュースはありませんでした (2026-07 年のレビュー)。"
+    "en": "In 2021, LCY announced its largest overseas investment to date and secured approval to buy land. Production was originally scheduled for 2024. In September 2025, general manager 劉文龍 cited costs three times those in Taiwan and uncertainty over U.S. chip policy. The revised targets were to start construction by year-end and finish in 2028. KKR took LCY private in 2019. In January 2026, LCY was still raising funds by selling shares in 榮科. KPPC broke ground in the same park in December 2025. A review on July 13, 2026 found no public confirmation that LCY had begun construction.",
+    "ja": "LCYは2021年に同社最大の海外投資計画を発表し、用地取得の承認を得た。当初の量産開始予定は2024年。2025年9月、劉文龍総経理はコストが台湾の3倍に上り、米国の半導体政策を見極めていると説明。目標を年内着工、2028年完成とした。LCYは2019年にKKRの買収で非上場化し、2026年1月時点でも榮科株の売却で資金を調達していた。同じ工業団地のKPPCは2025年12月に着工したが、2026年7月13日の調査ではLCYの着工を示す公表資料は確認できなかった。"
   },
   "TSMC Arizona 台積電亞利桑那": {
     "en": "TSMC Arizona",
@@ -64,28 +64,28 @@ export const copy = {
     "ja": "フェニックスの高純度半導体化学工場、同社は2024年10月の開設を確認。"
   },
   "門牌及營運依所列來源": {
-    "en": "House numbers and operations are based on the sources listed",
-    "ja": "住居番号と運営はリストされた情報源に基づいています"
+    "en": "Address and operating status are based on the listed sources.",
+    "ja": "住所と営業状況は記載の出典に基づきます。"
   },
   "Esri 門牌地址點。共用建物所列房號或樓層沿用據點來源。": {
-    "en": "Esri house address point. The room number or floor listed in the shared building follows the base source.",
-    "ja": "Esri ハウスのアドレス ポイント。共用棟に記載されている部屋番号や階数は基本情報源に準じます。"
+    "en": "Location based on an Esri address point. Suite or floor details come from the site listing.",
+    "ja": "Esriの住所ポイントを使用。部屋番号や階数は拠点の掲載情報に基づきます。"
   },
   "公司官方:鳳凰城首座美國製造廠開幕、一期約 US$100M (2024-10)": {
-    "en": "Company official: The first U.S. manufacturing plant opens in Phoenix, with approximately US$100M for the first phase (2024-10)",
-    "ja": "会社関係者：米国初の製造工場がフェニックスに開設、第一段階（2024～10年）に約1億米ドルを投じる"
+    "en": "Company announcement of its first U.S. plant opening in Phoenix, with about US$100 million invested in Phase 1 (2024-10)",
+    "ja": "同社発表。フェニックスに米国初の工場を開設。第1期の投資額は約1億米ドル (2024-10)"
   },
   "公司官方:1972 年成立、Arizona 地址、電話與就業規模 (查核 2026-07)": {
-    "en": "Company official: Founded in 1972, Arizona address, phone number and employment size (checked 2026-07)",
-    "ja": "会社関係者: 1972 年に設立、アリゾナ州の住所、電話番号、従業員規模 (2026 年 7 月に確認)"
+    "en": "Company website: Founded in 1972, Arizona address, phone number and employment size (checked 2026-07)",
+    "ja": "同社公式サイト: 1972 年に設立、アリゾナ州の住所、電話番号、従業員規模 (2026 年 7 月に確認)"
   },
   "亞利桑那州招商局:首座美國廠、產品與就業規模 (2024-10)": {
-    "en": "Arizona Investment Promotion Agency: First U.S. Factory, Products and Employment (2024-10)",
+    "en": "Arizona Commerce Authority: First U.S. Factory, Products and Employment (2024-10)",
     "ja": "アリゾナ投資促進庁: 米国初の工場、製品、雇用 (2024-10)"
   },
   "公司官方新聞室:收錄 Casa Grande 40 英畝購地擴張 (2026-01)": {
     "en": "Official Company Newsroom: Included in Casa Grande’s 40-acre land acquisition for expansion (2026-01)",
-    "ja": "公式企業ニュースルーム: カサ グランデの拡張のための 40 エーカーの土地取得に含まれる (2026-01)"
+    "ja": "公式企業ニュースルーム: カサグランデの拡張のための 40 エーカーの土地取得に含まれる (2026-01)"
   },
   "地產交易:約 US$9.2M 購地、規劃氫氟酸製造 (2026-01)": {
     "en": "Real Estate Transaction: Approximately US$9.2M Land Purchase, Planning for Hydrofluoric Acid Manufacturing (2026-01)",
@@ -93,15 +93,15 @@ export const copy = {
   },
   "在地產業媒體:Casa Grande 第二據點定位 (2026-02)": {
     "en": "Local industry media: Casa Grande second stronghold positioning (2026-02)",
-    "ja": "地元業界メディア: カサ グランデの第二の拠点の位置付け (2026-02)"
+    "ja": "地元業界メディア: カサグランデの第二の拠点の位置付け (2026-02)"
   },
   "Chang Chun 長春集團": {
     "en": "Chang Chun",
     "ja": "Chang Chun"
   },
   "Casa Grande 電子級化學品廠已投入營運,官方列示廠房約 54 萬平方英尺。2022 年動土時公告投資 US$300M、創造逾 200 個職位,生產電子級過氧化氫、TMAH 顯影液、溶劑與電鍍液。": {
-    "en": "The Casa Grande electronics-grade chemicals plant is now operational, with officials listing approximately 540,000 square feet of space. When it breaks ground in 2022, it will announce an investment of US$300M, create more than 200 jobs, and produce electronic-grade hydrogen peroxide, TMAH developers, solvents, and electroplating solutions.",
-    "ja": "カサ・グランデのエレクトロニクスグレードの化学工場は現在稼働しており、当局は約54万平方フィートのスペースをリストしている。 2022 年に着工すると、3 億米ドルの投資を発表し、200 人以上の雇用を創出し、電子グレードの過酸化水素、TMAH 現像剤、溶剤、電気めっき溶液を生産する予定です。"
+    "en": "Chang Chun operates a 540,000-square-foot electronic-grade chemicals plant in Casa Grande. At the 2022 groundbreaking, it announced a US$300 million investment and plans for over 200 jobs. Products include electronic-grade hydrogen peroxide, TMAH developers, solvents and electroplating solutions.",
+    "ja": "長春グループはカサグランデで約54万平方フィートの電子材料用化学品工場を操業。2022年の起工式で3億米ドルの投資と200人超の雇用計画を発表した。電子グレードの過酸化水素、TMAH現像液、溶剤、めっき液を生産している。"
   },
   "公司與聯邦外貿區資料確認廠址": {
     "en": "Company and Federal Foreign Trade Zone information confirm factory address",
@@ -109,19 +109,19 @@ export const copy = {
   },
   "Casa Grande 廠址，依既有廠區座標標示。": {
     "en": "The Casa Grande factory site is marked according to the coordinates of the existing factory area.",
-    "ja": "カサ グランデの工場用地は、既存の工場エリアの座標に従ってマークされています。"
+    "ja": "カサグランデの工場用地は、既存の工場エリアの座標に従ってマークされています。"
   },
   "公司官方:Casa Grande 廠營運、54 萬平方英尺與產品範圍 (查核 2026-07)": {
-    "en": "Company Official: Casa Grande Factory Operations, 540,000 Square Feet and Product Range (Checked 2026-07)",
-    "ja": "会社公式: カサ グランデ工場運営、540,000 平方フィートおよび製品範囲 (2026 年 7 月に確認)"
+    "en": "Company website: Casa Grande Factory Operations, 540,000 Square Feet and Product Range (Checked 2026-07)",
+    "ja": "会社公式: カサグランデ工場運営、540,000 平方フィートおよび製品範囲 (2026 年 7 月に確認)"
   },
   "亞利桑那州招商局:US$300M、200+職位與產品內容 (2022-10)": {
-    "en": "Arizona Investment Promotion Agency: US$300M, 200+ jobs and product content (2022-10)",
-    "ja": "アリゾナ投資促進庁: 3 億米ドル、200 以上の雇用と製品コンテンツ (2022-10)"
+    "en": "Arizona Commerce Authority report on the US$300 million investment, over 200 jobs and planned products (2022-10)",
+    "ja": "アリゾナ州商務庁による3億米ドルの投資、200人超の雇用、製品の概要 (2022-10)"
   },
   "Casa Grande 市政府:開發協議、土地、投資與就業門檻 (2024-10)": {
     "en": "Casa Grande Municipality: Development Agreement, Land, Investment and Employment Thresholds (2024-10)",
-    "ja": "カサ・グランデ市: 開発協定、土地、投資、雇用の基準 (2024-10)"
+    "ja": "カサグランデ市: 開発協定、土地、投資、雇用の基準 (2024-10)"
   },
   "總承包商專案頁:動工、分期交付與廠房規模 (查核 2026-07)": {
     "en": "General Contractor Project Page: Construction Commencement, Phased Delivery and Factory Scale (Check 2026-07)",
@@ -132,24 +132,24 @@ export const copy = {
     "ja": "業界メディア: アリゾナ州のサプライヤーの工場建設削減の背景 (2024-03)"
   },
   "2025/12/19 於 Casa Grande Sonoran Valley Industrial Park 動土。一期投資逾 US$120M,預計 2027 年底投產;完整園區至 2035 年預估約 US$500M、約 200 個職位,產品涵蓋晶圓清洗、蝕刻、CMP、微影與先進封裝用超純及功能性化學品。": {
-    "en": "Groundbreaking at Casa Grande Sonoran Valley Industrial Park on 12/19/2025. The investment in the first phase exceeds US$120M and is expected to be put into operation by the end of 2027; the complete park is expected to cost approximately US$500M and create approximately 200 jobs by 2035. Its products cover ultrapure and functional chemicals for wafer cleaning, etching, CMP, lithography and advanced packaging.",
-    "ja": "2025 年 12 月 19 日にカサ グランデ ソノラン バレー工業団地で起工式。第 1 段階への投資は 1 億 2,000 万米ドルを超え、2027 年末までに稼働する予定です。公園の完成には、2035 年までに約 5 億米ドルの費用がかかり、約 200 人の雇用が創出されると予想されています。その製品は、ウェーハ洗浄、エッチング、CMP、リソグラフィー、高度なパッケージング用の超高純度化学薬品と機能性化学薬品をカバーしています。"
+    "en": "KPPC broke ground at Sonoran Valley Industrial Park in Casa Grande on December 19, 2025. First-phase investment exceeds US$120 million, with production targeted for late 2027. By 2035, the full project is expected to involve about US$500 million in investment and create around 200 jobs. Planned products include ultrapure and specialty chemicals for wafer cleaning, etching, CMP, lithography and advanced packaging.",
+    "ja": "KPPCは2025年12月19日、カサグランデのソノランバレー工業団地で起工式を開催。第1期の投資額は1億2,000万米ドル超で、2027年末の生産開始を目指す。2035年までに全体で約5億米ドルの投資と約200人の雇用を見込む。ウェハー洗浄、エッチング、CMP、露光、先端パッケージング向けの超高純度薬品や機能性化学品を生産する計画。"
   },
   "825 S Commerce Dr, Casa Grande, AZ（地號 503-48-1260）": {
     "en": "825 S Commerce Dr, Casa Grande, AZ (503-48-1260)",
     "ja": "825 S Commerce Dr、カサグランデ、アリゾナ州 (503-48-1260)"
   },
   "聯邦生產授權；動工及投產待查": {
-    "en": "Federal production authorization; start of construction and production pending",
-    "ja": "連邦製造認可。建設および生産の開始は保留中"
+    "en": "Federal production authorization granted. Construction and production starts remain unconfirmed.",
+    "ja": "連邦政府の生産許可は取得済み。着工と生産開始は未確認。"
   },
   "公告所列工業地號的郡地籍中心點。": {
-    "en": "The county cadastral center point of the industrial site number listed in the announcement.",
-    "ja": "発表に記載されている工業用地番号の郡地籍中心点。"
+    "en": "County parcel centroid for the industrial lot identified in the announcement.",
+    "ja": "公表された工業用地の地番に基づき、郡の地籍データ上の区画中心点を表示。"
   },
   "劉文龍:年底動工、2028 完工;成本三倍、等晶片政策 (2025-09)": {
-    "en": "Liu Wenlong: Construction will start at the end of the year and be completed in 2028; triple the cost and wait for the chip policy (2025-09)",
-    "ja": "劉文龍氏: 建設は年末に開始され、2028年に完成する予定です。コストを 3 倍にし、チップ政策を待つ (2025-09)"
+    "en": "Management targeted a year-end start and completion in 2028, citing triple the cost in Taiwan and uncertainty over U.S. chip policy. (2025-09)",
+    "ja": "劉文龍総経理はコストが台湾の3倍に上ると説明。米国の半導体政策を見極めながら年内着工、2028年完成を目指す。 (2025-09)"
   },
   "P&Z 核准 33.7 英畝 (2022-10)": {
     "en": "P&Z approved 33.7 acres (2022-10)",
@@ -160,7 +160,7 @@ export const copy = {
     "ja": "550万ドルの土地購入（2021-12）"
   },
   "劉文龍:仍在籌備中 (2025-01)": {
-    "en": "Liu Wenlong: Still in preparation (2025-01)",
+    "en": "Liu Wen-long: Still in preparation (2025-01)",
     "ja": "劉文龍: まだ準備中 (2025-01)"
   },
   "記者會:US$100M、2024 量產原計畫 (2021-11)": {
@@ -172,8 +172,8 @@ export const copy = {
     "ja": "資金調達のためにRongke株を売却する。記事は、アリゾナ工場が2028年に完成する予定であると繰り返し述べたが、建設開始(2026-01)については触れなかった。"
   },
   "公司官方:全球員工數與公司概況 (查核 2026-07)": {
-    "en": "Company official: Global headcount and company profile (check 2026-07)",
-    "ja": "会社関係者: 世界の従業員数と会社概要 (2026-07 を確認)"
+    "en": "Company website: Global headcount and company profile (check 2026-07)",
+    "ja": "同社公式サイト: 世界の従業員数と会社概要 (2026-07 を確認)"
   },
   "公司官方沿革:1965 年成立 (查核 2026-07)": {
     "en": "Official history of the company: Established in 1965 (checked 2026-07)",
@@ -184,8 +184,8 @@ export const copy = {
     "ja": "Topco（カサグランデ計画）"
   },
   "購地後沒建廠,但也沒走:2024/1 董事長公開說缺工程師、考慮遷德州或墨西哥;2025/3 改在 AZ 設小型石英檢驗室;2025/8 受訪把 Casa Grande 那 4 萬坪改口叫『服務基地』;2026/3 法說會說 AZ 據點跟著大客戶先進製程藍圖走,同步擴達拉斯、Boise。建廠計畫實質轉向,檢驗與服務機能加碼——人才閘沒趕走它,是改了它的玩法(2026-07 查核)。": {
-    "en": "After purchasing the land, they did not build a factory, but they did not leave either: in 2024/1, the chairman publicly said that he was short of engineers and was considering moving to Texas or Mexico; in 2025/3, a small quartz laboratory was set up in AZ; in 2025/8, the interviewee changed the name of the 40,000-square-meter Casa Grande to a \"service base\"; in 2026/3, Fa Shuhui said that the AZ base would follow the advanced process blueprint of large customers and expand simultaneously in Dallas and Boise. The essence of the factory construction plan has changed, and the inspection and service functions have been increased - the talent gate has not driven it away, but has changed its gameplay (2026-07 review).",
-    "ja": "土地を購入した後、彼らは工場を建設しませんでしたが、撤退もしませんでした。2024/1 年、会長はエンジニアが不足しており、テキサスかメキシコへの移転を検討していると公に述べました。 2025/3 にアリゾナ州に小さな石英研究所が設立されました。 2025年8月、インタビュー対象者は4万平方メートルのカサ・グランデの名前を「サービス基地」に変更した。 2026/3にFa Shuhui氏は、アリゾナ州の拠点は大規模顧客の高度なプロセスの青写真に従い、ダラスとボイシで同時に拡張すると述べた。工場建設計画の本質は変わり、検査とサービス機能が強化されました。人材ゲートはそれを追い払ったのではなく、ゲームプレイを変えました（2026-07レビュー）。"
+    "en": "Topco acquired land in Casa Grande but has yet to build a plant. In January 2024, its chairman said an engineering shortage had prompted the company to consider Texas or Mexico. In March 2025, it shifted toward a small quartz testing lab in Arizona. By August, the company described the 40,000-ping site as a service center. At its March 2026 investor briefing, Topco said Arizona services would follow a key customer’s advanced process roadmap as it expanded in Dallas and Boise. The focus has shifted to testing and services, according to the July 2026 review.",
+    "ja": "Topcoはカサグランデで用地を取得したが、工場は未建設。2024年1月、会長は技術者不足からテキサス州やメキシコへの移転を検討していると述べた。2025年3月にはアリゾナ州で小規模な石英検査室を設ける方針に転じ、8月には約4万坪の用地をサービス拠点と説明。2026年3月の投資家向け説明会では、主要顧客の先端プロセス計画に合わせて同州でサービスを展開し、ダラスとボイシでも拡張するとした。2026年7月時点では検査とサービスに重点が移っている。"
   },
   "原資料的點代表鳳凰城據點，已另列": {
     "en": "The points in the original data represent Phoenix strongholds, which have been listed separately.",
@@ -193,39 +193,39 @@ export const copy = {
   },
   "Casa Grande 市府文件列有 KPPC 申請地西側的 Topco 所有土地；精確地號與計畫用地的權屬仍待交叉確認。": {
     "en": "Casa Grande city documents list Topco-owned land to the west of the KPPC application site; the exact site number and ownership of the planned land are still to be cross-confirmed.",
-    "ja": "カサ・グランデ市の文書には、KPPC申請地の西側にあるトプコ所有の土地がリストされている。計画されている土地の正確な敷地番号と所有権はまだ相互確認されていない。"
+    "ja": "カサグランデ市の文書には、KPPC申請地の西側にあるトプコ所有の土地がリストされている。計画されている土地の正確な敷地番号と所有権はまだ相互確認されていない。"
   },
   "郭智輝:缺工程師,考慮遷德州或墨西哥 (2024-01)。註:轉述來源,原始外電未取得。": {
-    "en": "Guo Zhihui: Short of engineers, consider moving to Texas or Mexico (2024-01). Note: The source of the narration, the original foreign news has not been obtained.",
-    "ja": "Guo Zhihui: エンジニアが不足しています。テキサスまたはメキシコへの移転を検討してください (2024-01)。注：ナレーションの出典、元の海外ニュースは入手できておりません。"
+    "en": "In January 2024, the chairman cited an engineering shortage and a possible move to Texas or Mexico. The original wire report was unavailable.",
+    "ja": "2024年1月、郭智輝氏は技術者不足でテキサス州やメキシコへの移転を検討していると説明。二次報道に基づき、海外通信社の原文は未確認。"
   },
   "郭智輝接任經濟部長,辭任集團職務 (2024-04)": {
-    "en": "Guo Zhihui takes over as Minister of Economic Affairs and resigns from the group (2024-04)",
-    "ja": "郭志輝が経済部長に就任しグループを辞任 (2024-04)"
+    "en": "The group chairman stepped down to become Taiwan’s minister of economic affairs. (2024-04)",
+    "ja": "郭智輝氏が経済部長就任に伴いグループの役職を辞任。 (2024-04)"
   },
   "崇越第一時間跟進亞利桑那 (背景,2024-04)": {
-    "en": "Chongyue followed up Arizona immediately (Background, 2024-04)",
-    "ja": "Chongyue はすぐにアリゾナをフォローアップした (背景、2024-04)"
+    "en": "Background on Topco’s early move into Arizona (2024-04)",
+    "ja": "Topcoのアリゾナ州進出の経緯（2024年4月）"
   },
   "重啟加大美國投資;亞利桑那設小型石英檢驗室,預計 2025 Q1 完工 (2025-03)。註:原引 UDN 同事件連結已 404,以自由財經替代。": {
-    "en": "Restart and increase investment in the United States; a small quartz testing laboratory is set up in Arizona, which is expected to be completed in 2025 Q1 (2025-03). Note: The original UDN link to the same event has been 404, replaced by Free Finance.",
-    "ja": "米国への投資を再開し、増加させる。小規模な石英試験研究所がアリゾナ州に設立され、2025年第1四半期（2025-03年）に完成する予定です。注: 同じイベントへの元の UDN リンクは 404 で、Free Finance に置き換えられました。"
+    "en": "March 2025 coverage of renewed U.S. investment and a small Arizona quartz testing lab slated for completion in Q1 2025. Liberty Finance replaces an unavailable UDN link.",
+    "ja": "2025年3月報道。米国投資を再び拡大し、アリゾナ州の小規模な石英検査室は2025年第1四半期の完成を予定。UDNの元記事がリンク切れのため自由財経を参照。"
   },
   "工商時報專訪:Casa Grande 購地 4 萬坪改稱『服務基地』 (2025-08)。註:群益轉載,原始工商時報連結未取得。": {
-    "en": "Exclusive interview with Business Times: Casa Grande purchased 40,000 square meters of land and renamed it a \"service base\" (2025-08). Note: Qunyi reprinted, the original Industrial and Commercial Times link has not been obtained.",
-    "ja": "ビジネス・タイムズとの独占インタビュー：カサ・グランデは40,000平方メートルの土地を購入し、それを「サービス基地」と改名した（2025-08）。注: Qunyi は転載しましたが、オリジナルの Industrial and Commercial Times のリンクは取得されていません。"
+    "en": "In an August 2025 Commercial Times interview, Topco described its 40,000-ping site in Casa Grande as a service center. The original link was unavailable, so the citation uses a reprint by Capital Securities.",
+    "ja": "2025年8月の工商時報のインタビューで、Topcoはカサグランデに取得した4万坪の用地をサービス拠点と説明。原文のリンクが入手できず、群益証券の転載記事を参照。"
   },
   "法說會:AZ 據點配合大客戶先進製程藍圖,同步擴達拉斯、Boise (2026-03)": {
-    "en": "Fashu Conference: AZ base cooperates with major customers’ advanced process blueprints to simultaneously expand Dallas and Boise (2026-03)",
-    "ja": "Fashu Conference: アリゾナ州ベースが主要顧客の高度なプロセス設計図と協力し、ダラスとボイシを同時に拡張 (2026-03)"
+    "en": "Investor briefing on Arizona services for a key customer’s advanced processes and expansion in Dallas and Boise (2026-03)",
+    "ja": "投資家向け説明会で主要顧客の先端プロセスに対応するアリゾナ拠点とダラス・ボイシでの拡張を説明 (2026-03)"
   },
   "公司官方:1990 年成立與公司概況 (查核 2026-07)": {
-    "en": "Company official: Founded in 1990 and company profile (checked 2026-07)",
-    "ja": "会社関係者：1990年設立と会社概要（2026-07確認）"
+    "en": "Company website: Founded in 1990 and company profile (checked 2026-07)",
+    "ja": "同社公式サイト：1990年設立と会社概要（2026-07確認）"
   },
   "公司官方:現任董事長潘重良 (查核 2026-07)": {
-    "en": "Company official: Current Chairman Pan Chongliang (verified 2026-07)",
-    "ja": "会社関係者: 現会長 潘崇良 (2026-07 確認)"
+    "en": "Company profile listing chairman 潘重良 (2026-07)",
+    "ja": "同社公式サイト掲載の現会長、潘重良氏 (2026-07)"
   },
   "UIS 漢唐": {
     "en": "UIS",
@@ -233,15 +233,15 @@ export const copy = {
   },
   "漢唐美國公司 2020 年在鳳凰城成立,參與 TSMC Fab 21 廠務與無塵室工程。2026/6 公開資訊顯示 P2 工程完成率逾 50%,第一季美國營收占比升至 56%;2026/3 另以約 US$41.1M 購入 Deer Valley 約 28 英畝土地,規劃 48 萬平方英尺廠辦。股票代號 2404 為漢唐,不是聖暉。": {
     "en": "UIS USA was established in Phoenix in 2020 and participates in TSMC Fab 21 MEP and cleanroom work. Public reporting in June 2026 put P2 completion above 50% and the U.S. share of first-quarter revenue at 56%. In March 2026, UIS also acquired about 28 acres in Deer Valley for roughly US$41.1M, with a 480,000-square-foot office-and-industrial project planned. Taiwan ticker 2404 is UIS, not Acter.",
-    "ja": "Hantang America Companyは2020年にフェニックスに設立され、TSMC Fab 21工場業務およびクリーンルームプロジェクトに参加しました。 2026/6 年の公開情報によると、P2 プロジェクトの完了率は 50% を超え、第 1 四半期の米国収益の割合は 56% に上昇しました。 2026年3月にディアバレーの約28エーカーの土地を約4110万米ドルで購入し、48万平方フィートの工場を計画した。証券コード2404は盛輝ではなく漢唐です。"
+    "ja": "UIS USAは2020年にフェニックスで設立され、TSMC Fab 21の設備・クリーンルーム工事に参画。2026年6月の公表情報によると、第2期工事の進捗率は50%を超え、第1四半期の米国売上比率は56%に上昇した。同年3月にはディアバレーで約28エーカーの土地を約4,110万米ドルで取得し、48万平方フィートの工場兼事務所を計画。台湾の証券コード2404はUISを指し、Acterとは別企業。"
   },
   "沿用原資料": {
-    "en": "Use original data",
-    "ja": "オリジナルデータを使用する"
+    "en": "Original coordinates retained",
+    "ja": "元データの座標を使用"
   },
   "美國子公司官方:母公司 1982 年成立、2020 年進入 Phoenix 並參與 Fab 21 無塵室工程 (查核 2026-07)": {
     "en": "U.S. subsidiary official: The parent company was established in 1982, entered Phoenix in 2020, and participated in the Fab 21 clean room project (check 2026-07)",
-    "ja": "米国子会社関係者: 親会社は1982年に設立され、2020年にフェニックスに参入し、Fab 21クリーンルームプロジェクトに参加しました(2026-07を確認)"
+    "ja": "米国子同社公式サイト: 親会社は1982年に設立され、2020年にフェニックスに参入し、Fab 21クリーンルームプロジェクトに参加しました(2026-07を確認)"
   },
   "美國子公司官方:Phoenix 地址與電話 (查核 2026-07)": {
     "en": "Official US subsidiary: Phoenix address and phone number (check 2026-07)",
@@ -252,8 +252,8 @@ export const copy = {
     "ja": "親会社の投資家エリア: 2404、財務報告書、重要な情報、および 2026 年の法定会議の入り口 (2026-07 を確認)"
   },
   "法說會報導:P2 進度、2026 Q1 美國營收占比與 P3 狀態 (2026-06)": {
-    "en": "Fashuhui report: P2 progress, 2026 Q1 US revenue share and P3 status (2026-06)",
-    "ja": "Fashuhui レポート: P2 の進捗状況、2026 年第 1 四半期の米国収益シェアおよび P3 の状況 (2026-06)"
+    "en": "Investor briefing coverage of Phase 2 progress, Q1 2026 U.S. revenue share and Phase 3 status (2026-06)",
+    "ja": "投資家向け説明会報道。第2期の進捗、2026年第1四半期の米国売上比率、第3期の状況 (2026-06)"
   },
   "鳳凰城在地新聞:Deer Valley 約 28 英畝、US$41.055M 土地交易 (2026-04)": {
     "en": "Local Phoenix News: Approximately 28 Acres, US$41.055M Land Deal in Deer Valley (2026-04)",
@@ -268,44 +268,44 @@ export const copy = {
     "ja": "Marketech"
   },
   "帆宣美國子公司 MICU 於 2018 年成立,承接高科技廠務工程。2026 年 P2 廠務工程已進入營收認列期,美國子公司於 2025 Q4 轉虧為盈;公開報導並將美國廠 P2–P3 列為 2026 年主要營收來源之一。": {
-    "en": "Marketech's U.S. subsidiary, MICU, was established in 2018 and supports high-tech facility engineering. Arizona P2 work entered revenue recognition in 2026, and the U.S. subsidiary turned profitable in the fourth quarter of 2025; public reporting also identified U.S. P2-P3 projects as important 2026 revenue contributors.",
-    "ja": "Fanxuan の米国子会社 MICU は、ハイテク工場プロジェクトを行うために 2018 年に設立されました。 2026 年に P2 ファクトリーエンジニアリングは収益認識期間に入り、米国子会社は 2025 年第 4 四半期に損失から利益に転じました。公開レポートでは、2026 年の主な収入源の 1 つとして米国の工場 P2 ～ P3 が挙げられています。"
+    "en": "Marketech established MICU in 2018 to provide engineering services for high-tech facilities. The U.S. subsidiary returned to profitability in Q4 2025 and began recognizing revenue from Phase 2 in 2026. Reports identify U.S. Phases 2 and 3 as key revenue sources for 2026.",
+    "ja": "Marketechは2018年に米国子会社MICUを設立し、ハイテク工場の設備工事を手がけている。MICUは2025年第4四半期に黒字転換し、2026年から第2期設備工事の売上計上を開始。報道では米国工場の第2期・第3期工事が2026年の主要な収益源の一つとされる。"
   },
   "沿用既有定位；GPEC 舊址、原地址與新租賃案仍需比對": {
-    "en": "Keep the existing positioning; GPEC’s old address, original address and new lease case still need to be compared",
-    "ja": "既存の配置を維持します。 GPEC の古い住所、元の住所、および新しいリースケースを比較する必要がある"
+    "en": "Existing coordinates retained pending a comparison of the previous GPEC listing, original address and new lease.",
+    "ja": "GPEC旧名簿の住所、元の住所、新たな賃貸契約の照合が済むまで既存の座標を使用。"
   },
   "GPEC 舊址名錄": {
     "en": "GPEC old site directory",
     "ja": "GPEC 旧サイト ディレクトリ"
   },
   "公司官方:MIC 業務範圍與 MICU 美國子公司 2018 年成立 (查核 2026-07)": {
-    "en": "Company official: MIC business scope and MICU US subsidiary established in 2018 (check 2026-07)",
-    "ja": "会社関係者: MIC の事業範囲と 2018 年に設立された MICU 米国子会社 (2026-07 を確認)"
+    "en": "Company website: MIC business scope and MICU US subsidiary established in 2018 (check 2026-07)",
+    "ja": "同社公式サイト: MIC の事業範囲と 2018 年に設立された MICU 米国子会社 (2026-07 を確認)"
   },
   "公司官方:美國據點列示 (查核 2026-07)": {
-    "en": "Company official: List of U.S. locations (checked 2026-07)",
-    "ja": "会社関係者: 米国拠点のリスト (2026 年 7 月に確認)"
+    "en": "Company website: List of U.S. locations (checked 2026-07)",
+    "ja": "同社公式サイト: 米国拠点のリスト (2026 年 7 月に確認)"
   },
   "財經媒體:美國廠 P2–P3 列為 2026 營收來源 (2026-07)": {
     "en": "Financial media: US factories P2–P3 listed as 2026 revenue sources (2026-07)",
     "ja": "金融メディア: 米国の工場 P2 ～ P3 が 2026 年の収益源としてリストされる (2026-07)"
   },
   "法說會報導:P2 工程自 2026 年起認列、成本與時程改善 (2026-05)": {
-    "en": "Law Society Report: P2 project recognition, cost and schedule improvement from 2026 (2026-05)",
-    "ja": "法学会レポート: P2 プロジェクトの認識、2026 年からのコストとスケジュールの改善 (2026-05)"
+    "en": "Investor briefing coverage of Phase 2 revenue recognition from 2026 and improvements in costs and scheduling (2026-05)",
+    "ja": "投資家向け説明会報道。2026年からの第2期工事の売上計上とコスト・工期の改善 (2026-05)"
   },
   "財經媒體:P2 進入認列期、美國子公司 2025 Q4 轉盈 (2026-05)": {
-    "en": "Financial media: P2 enters the recognition period, and the US subsidiary turns profitable in 2025 Q4 (2026-05)",
-    "ja": "金融メディア: P2 が認識期間に入り、米国子会社は 2025 年第 4 四半期 (2026 ～ 2005 年) に黒字化"
+    "en": "Financial reporting on Phase 2 revenue recognition and the U.S. subsidiary’s return to profit in Q4 2025 (2026-05)",
+    "ja": "経済報道。第2期工事の売上計上と米国子会社の2025年第4四半期の黒字転換 (2026-05)"
   },
   "Rayzher 銳澤": {
     "en": "Rayzher",
     "ja": "Rayzher"
   },
   "氣體整合工程;已公開表示設立美國子公司;為聖暉集團(Acter,股票代號5536)子公司,與 UIS/漢唐(股票代號2404)非同一集團Phoenix 據點 2025/8 開幕(ACA),現擴編現場團隊(工商時報 2026-06)。": {
-    "en": "A gas-integration contractor and subsidiary of Acter Group (Taiwan ticker 5536), not the same group as UIS (ticker 2404). Its Phoenix location opened in August 2025 according to the Arizona Commerce Authority, and recent reporting described continued expansion of its field team.",
-    "ja": "ガス統合プロジェクト;米国子会社の設立を公表しました。 Shenghui Group (Acter、証券コード 5536) の子会社であり、UIS/Hantang (証券コード 2404) と同じグループではありません。フェニックスの本拠地は 2025/8 年に開設され (ACA)、現在オンサイト チームを拡大しています (Business Times 2026-06)。"
+    "en": "Rayzher integrates gas systems and has established a U.S. subsidiary. It belongs to Acter (5536), a separate group from UIS (2404). The Arizona Commerce Authority reported that the Phoenix office opened in August 2025. In June 2026, the Commercial Times reported that Rayzher was expanding its field team.",
+    "ja": "ガス供給システムの統合を手がけるRayzherは米国子会社の設立を公表。Acter（5536）の傘下で、UIS（2404）とは別のグループに属する。アリゾナ州商務庁によると、フェニックス拠点は2025年8月に開設。2026年6月の工商時報は現場要員の増員を報じた。"
   },
   "ACA 官方貼文:Rayzher 首個美國據點於鳳凰城開幕 (2025-08)": {
     "en": "ACA official post: Rayzher’s first US location opens in Phoenix (2025-08)",
@@ -316,68 +316,68 @@ export const copy = {
     "ja": "米国の顧客からの注文に応え、海外の専門建設チームを積極的に拡大しました（2026-06）"
   },
   "公司官方:Phoenix 美國辦公室地址 (查核 2026-07)": {
-    "en": "Company official: Phoenix US office address (check 2026-07)",
-    "ja": "会社関係者: フェニックス米国オフィスの住所 (2026-07 を確認)"
+    "en": "Company website: Phoenix US office address (check 2026-07)",
+    "ja": "同社公式サイト: フェニックス米国オフィスの住所 (2026-07 を確認)"
   },
   "公司官方:2007 年成立與現任董事長 (查核 2026-07)": {
-    "en": "Company official: Established in 2007 and current chairman (checked 2026-07)",
-    "ja": "会社関係者：2007年設立、現会長（2026-07確認）"
+    "en": "Company website: Established in 2007 and current chairman (checked 2026-07)",
+    "ja": "同社公式サイト：2007年設立、現会長（2026-07確認）"
   },
   "CTCI 中鼎工程": {
     "en": "CTCI",
     "ja": "CTCI"
   },
   "中鼎於 2021 年在鳳凰城設立美國第二據點,以 Advanced Technology Facilities Business Operations 專攻半導體與科技廠 EPC,同年取得亞利桑那晶圓廠統包工程。2026 年官方簡報仍將亞利桑那半導體建廠列為實績,並揭露亞利桑那再生水專案商機。": {
-    "en": "Zhongding established its second U.S. base in Phoenix in 2021, specializing in semiconductor and technology factory EPC as Advanced Technology Facilities Business Operations. In the same year, it obtained the Arizona wafer fab turnkey project. The official briefing in 2026 still listed the construction of the Arizona semiconductor factory as an achievement and revealed the business opportunities of the Arizona reclaimed water project.",
-    "ja": "中定は2021年にフェニックスに2番目の米国拠点を設立し、先端技術施設事業事業として半導体およびテクノロジー工場のEPCに特化している。同年、アリゾナ州のウェーハファブターンキープロジェクトを買収した。 2026年の公式会見では依然としてアリゾナ半導体工場の建設が成果として挙げられ、アリゾナ再生水プロジェクトのビジネスチャンスが明らかになった。"
+    "en": "CTCI opened its second U.S. office in Phoenix in 2021. Its Advanced Technology Facilities Business Operations team handles engineering, procurement and construction for semiconductor and technology plants. That year, CTCI won a turnkey contract for an Arizona fab. A 2026 company presentation cited this project and identified potential reclaimed water projects in Arizona.",
+    "ja": "CTCIは2021年、米国で2番目の拠点をフェニックスに開設。先端技術施設部門が半導体・ハイテク工場の設計、調達、施工を担う。同年、アリゾナ州の半導体工場建設を一括受注。2026年の会社説明資料でも同工事を実績に挙げ、同州の再生水事業の可能性に言及した。"
   },
   "公司公告確認設點": {
-    "en": "Company announcement confirms setting point",
-    "ja": "社内アナウンスで設定ポイントを確認"
+    "en": "Company announcement confirms the office opening.",
+    "ja": "会社発表で拠点の開設を確認。"
   },
   "中鼎證實 Phoenix 辦公室曾開設。公開登記轉載所見 N Central Ave 門牌同時是註冊代理人所在地址，實際辦公門牌仍待確認。": {
-    "en": "Zhongding confirmed that the Phoenix office had been opened. The N Central Ave house number seen in the public registration reprint is also the address of the registered agent, and the actual office number has yet to be confirmed.",
-    "ja": "中定氏はフェニックス事務所が開設されたことを確認した。公的登記の再版に見られるN Central Aveの家番号は登録代理人の住所でもあり、実際の事務所番号はまだ確認されていません。"
+    "en": "CTCI confirmed the Phoenix office opening. The North Central Avenue address belongs to a registered agent. The actual office address remains unconfirmed.",
+    "ja": "CTCIはフェニックス拠点の開設を公表。North Central Avenueの住所は登録代理人のもので、実際の事務所所在地は未確認。"
   },
   "公司官方:取得亞利桑那晶圓廠統包與供應鏈建廠工程 (2022-01)": {
-    "en": "Company official: Obtained Arizona wafer fab turnkey and supply chain construction project (2022-01)",
-    "ja": "会社関係者：アリゾナ州ウェーハファブターンキーおよびサプライチェーン構築プロジェクトを獲得（2022-01）"
+    "en": "Company website: Obtained Arizona wafer fab turnkey and supply chain construction project (2022-01)",
+    "ja": "同社公式サイト：アリゾナ州ウェーハファブターンキーおよびサプライチェーン構築プロジェクトを獲得（2022-01）"
   },
   "公司官方實績:美國晶圓廠 A&E、GC、CM 與無塵室工程 (查核 2026-07)": {
     "en": "Company's official performance: US wafer fab A&E, GC, CM and clean room engineering (check 2026-07)",
     "ja": "会社の公式実績: 米国のウェーハファブ A&E、GC、CM およびクリーン ルーム エンジニアリング (2026-07 を確認)"
   },
   "公司官方法說簡報:亞利桑那半導體工程與再生水商機 (2026-05)": {
-    "en": "Company Official Legal Brief: Arizona Semiconductor Engineering and Reclaimed Water Business Opportunities (2026-05)",
-    "ja": "会社公式法的概要: アリゾナ州の半導体エンジニアリングと再生水のビジネスチャンス (2026-05)"
+    "en": "Company investor presentation on Arizona fab construction and reclaimed water opportunities (2026-05)",
+    "ja": "同社の投資家向け説明資料。アリゾナ州での半導体工場建設と再生水事業の可能性 (2026-05)"
   },
   "公司官方:董事長 Michael Yang (查核 2026-07)": {
-    "en": "Company official: Chairman Michael Yang (verified 2026-07)",
-    "ja": "会社関係者: マイケル・ヤン会長 (2026-07 確認)"
+    "en": "Company website: Chairman Michael Yang (verified 2026-07)",
+    "ja": "同社公式サイト: マイケル・ヤン会長 (2026-07 確認)"
   },
   "公司官方:1979 年成立與約 8,000 名員工 (查核 2026-07)": {
-    "en": "Company official: Founded in 1979 and approximately 8,000 employees (verified 2026-07)",
-    "ja": "会社関係者: 1979 年に設立され、従業員数は約 8,000 名 (2026-07 に確認)"
+    "en": "Company website: Founded in 1979 and approximately 8,000 employees (verified 2026-07)",
+    "ja": "同社公式サイト: 1979 年に設立され、従業員数は約 8,000 名 (2026-07 に確認)"
   },
   "Jing He Science Arizona 京和科技": {
     "en": "Jing He Science Arizona",
     "ja": "Jing He Science Arizona"
   },
   "台灣桃園總部、雲林設廠,主力電子級特殊氣體(CO2/N2O/HCl/晶圓清洗液)。2022 董事會通過赴美投資,設子公司 Jing He Science Arizona Inc.,購地 Casa Grande。公司原訂 2024 完工量產,查核當下(2026-07)公開資料查無動工或建照送件紀錄,原時程未見後續證實。": {
-    "en": "Headquartered in Taoyuan, Taiwan, and set up factory in Yunlin, focusing on electronic grade special gases (CO2/N2O/HCl/wafer cleaning fluid). In 2022, the board of directors approved investing in the United States, setting up a subsidiary, Jing He Science Arizona Inc., and purchasing the land of Casa Grande. The company originally planned to complete mass production in 2024. According to the current public information (2026-07), there is no record of construction commencement or construction permit submission, and the original timetable has not been subsequently confirmed.",
-    "ja": "台湾の桃園に本社を置き、雲林に工場を設立し、電子グレードの特殊ガス（CO2/N2O/HCl/ウェハ洗浄液）に注力しています。 2022年、取締役会は米国への投資、子会社Jing He Science Arizona Inc.の設立、カサ・グランデの土地購入を承認した。同社は当初、2024年に量産を完了する予定だった。現在の公開情報（2026年から2007年）によると、建設開始や建設許可申請の記録はなく、当初のスケジュールはその後確認されていない。"
+    "en": "Based in Taoyuan with a plant in Yunlin, Jing He supplies electronic-grade specialty gases (CO₂, N₂O and HCl) and wafer cleaning solutions. In 2022, its board approved a U.S. investment. The company set up Jing He Science Arizona Inc. and acquired land in Casa Grande. The original target was completion and volume production in 2024. A July 2026 review found no public record of a construction start or building permit application.",
+    "ja": "台湾の桃園に本社、雲林に工場を置き、電子グレードの特殊ガス（CO₂、N₂O、HCl）やウェハー洗浄液を供給。2022年に取締役会が米国投資を承認し、Jing He Science Arizona Inc.を設立してカサグランデに用地を取得した。当初は2024年の完成・量産開始を予定していたが、2026年7月の調査では着工や建築許可申請の記録を確認できなかった。"
   },
   "Barnes Farms 工業區，Peters Rd 與 Burris Rd 西南側, Casa Grande, AZ": {
     "en": "Barnes Farms Industrial Area, southwest of Peters Rd and Burris Rd, Casa Grande, AZ",
-    "ja": "バーンズ・ファームズ工業地帯、ピーターズ・ロードとブリス・ロードの南西、カサ・グランデ、アリゾナ州"
+    "ja": "バーンズ・ファームズ工業地帯、ピーターズ・ロードとブリス・ロードの南西、カサグランデ、アリゾナ州"
   },
   "公司公告投資及子公司；投產待查": {
-    "en": "The company announces investments and subsidiaries; production is pending.",
-    "ja": "会社は投資と子会社を発表します。生産は保留中です。"
+    "en": "Investment and subsidiary announced. Production status unconfirmed.",
+    "ja": "投資と子会社の設立を発表。生産開始は未確認。"
   },
   "經手仲介確認 20 英畝土地位於 Peters Rd 與 Burris Rd 西南側；該路口周邊有多筆工業土地，尚未取得可驗證的地號。": {
-    "en": "The agent confirmed that the 20-acre land is located on the southwest side of Peters Rd and Burris Rd; there are many industrial lands around the intersection, but a verifiable land designation has not yet been obtained.",
-    "ja": "代理人は、20エーカーの土地がピーターズ・ロードとブリス・ロードの南西側に位置していることを確認した。交差点の周囲には多くの工業用地がありますが、検証可能な土地の指定はまだ取得されていません。"
+    "en": "The broker confirmed that the 20-acre site lies southwest of Peters Road and Burris Road. Several industrial parcels are nearby, and the exact parcel number remains unverified.",
+    "ja": "仲介業者によると、20エーカーの用地はPeters RoadとBurris Roadの交差点の南西にある。付近には複数の工業用地があり、地番は未確認。"
   },
   "開發進度追蹤:仍在初期規劃階段,未送建照 (2022-03)": {
     "en": "Development progress tracking: still in the early planning stage, no construction permit has been sent (2022-03)",
@@ -388,8 +388,8 @@ export const copy = {
     "ja": "YAHO System Technology"
   },
   "矽科宏晟科技（6725）為半導體晶圓廠化學品供應系統（CDS）廠。美國子公司 Cica-Huntek Chemical Technology USA Corp. 於 2026 年 5 月以約 US$8.0M–8.06M 購入北鳳凰城 1654 W. Knudsen Drive 的 25,880 平方呎工業建物，並於 2026-07-16 宣布廠辦落成啟用。現有倉儲機能，後續規劃增建無塵室做在地組裝。查無亞利桑那州公司登記原始檔；媒體所載 US$123M 增資查無第二來源，賣方名稱在兩家地產媒體間亦有出入。": {
-    "en": "Cica-Huntek Chemical Technology (ticker 6725) builds chemical-delivery systems for semiconductor fabs. Its U.S. subsidiary acquired a 25,880-square-foot industrial building at 1654 W. Knudsen Drive in north Phoenix for about US$8.0M–8.06M in May 2026 and announced the completed opening on July 16, 2026. The site currently supports warehousing, with a cleanroom planned for local assembly. The original Arizona corporate filing was not obtained; a reported US$123M capital increase lacks a second source, and two real-estate reports disagree on the seller's name.",
-    "ja": "Silicone Honsheng Technology (6725) は、半導体ウェーハ工場向けの化学品供給システム (CDS) メーカーです。米国子会社 Cica-Huntek Chemical Technology USA Corp. は、2026 年 5 月にノース フェニックスの W. クヌッセン ドライブ 1654 番地にある 25,880 平方フィートの工業用建物を約 800 万～806 万米ドルで購入し、2026 年 7 月 16 日に工場が完成したと発表しました。既存の倉庫機能をクリーンルーム内に併設し、現場で組立てを行う予定です。アリゾナ州の会社登録書類の原本は見つかりませんでした。メディアで言及された1億2,300万米ドルの増資は二次情報源からは見つかりませんでした。また、売主の名前も2つの不動産メディア間で一致しませんでした。"
+    "en": "Cica-Huntek Chemical Technology (6725) supplies chemical delivery systems for semiconductor fabs. In May 2026, Cica-Huntek Chemical Technology USA Corp. bought a 25,880-square-foot industrial building at 1654 W. Knudsen Drive in north Phoenix for US$8.0–8.06 million. It announced the opening on July 16, 2026. The site provides warehousing, with a cleanroom planned for local assembly. The original Arizona registration was unavailable. A reported US$123 million capital increase lacks independent confirmation, and two real estate reports give different seller names.",
+    "ja": "Cica-Huntek Chemical Technology（6725）は半導体工場向け薬液供給システムを手がける。米国子会社は2026年5月、フェニックス北部の1654 W. Knudsen Driveにある延床面積25,880平方フィートの産業用建物を約800万～806万米ドルで取得し、同年7月16日に開設を発表した。現在は倉庫として利用し、今後は現地組み立て用のクリーンルームを増設する計画。州の法人登記原本は未確認。報道された1億2,300万米ドルの増資は別の情報源で裏付けられず、不動産専門メディア2社の間で売主名も異なる。"
   },
   "中央社：鳳凰城廠辦落成啟用、約 US$8M 投入與倉儲／無塵室規劃 (2026-07)": {
     "en": "Central News Agency: Phoenix factory office completed and opened, approximately US$8M investment and warehousing/clean room planning (2026-07)",
@@ -408,20 +408,20 @@ export const copy = {
     "ja": "会社公式サイト：半導体薬品供給システム事業と竹北本社（2026-07）"
   },
   "U.S. Census Geocoder：門牌座標定位 (2026-07)": {
-    "en": "U.S. Census Geocoder: House plate coordinate positioning (2026-07)",
-    "ja": "米国国勢調査ジオコーダー: 家屋プレートの座標位置 (2026-07)"
+    "en": "U.S. Census Geocoder address match (2026-07)",
+    "ja": "米国国勢調査局のジオコーダーによる住所照合 (2026-07)"
   },
   "Gudeng 家登精密": {
     "en": "Gudeng",
     "ja": "Gudeng"
   },
   "Glendale 製造廠於 2026 年 10 月開幕，從事半導體及航太零組件製造。既有倉儲地址若與工廠不同，另待核實。": {
-    "en": "The Glendale manufacturing facility, opening in October 2026, will manufacture semiconductor and aerospace components. If the existing warehouse address is different from the factory, it needs to be verified.",
-    "ja": "グレンデールの製造施設は2026年10月に開設され、半導体および航空宇宙部品を製造する予定です。既存の倉庫の住所が工場と異なる場合は、確認する必要があります。"
+    "en": "The Glendale plant opened in October 2026 to manufacture semiconductor and aerospace components. Whether the plant shares the listed warehouse address remains unconfirmed.",
+    "ja": "グレンデール工場は2026年10月に開設され、半導体・航空宇宙向け部品を製造。既存の倉庫と工場が同じ住所かどうかは未確認。"
   },
   "台灣台中總部;SEMI 會員名錄列半導體廠務系統設計施工、廠務整合、氣體/化學管路、12吋機台安裝。美國子公司 YAHO System Technology Inc. 持有 3 張 AZ 承包商執照,惟 BuildZoom 頁面自行標註「License Not Verified」,AZ 州官方執照查詢站查核當下無法獨立核實現況。Glendale/Phoenix 兩地正同步招聘 IT Specialist、HR Generalist(需中文)及多個廠務職位,對接台灣 IT team。業主指出朋友於此任職(口述,2026-07-15)。": {
-    "en": "Headquartered in Taichung, Taiwan. The SEMI directory lists semiconductor-facility design and construction, facility integration, gas and chemical piping, and 12-inch tool installation. BuildZoom lists three Arizona contractor licenses but labels them 'License Not Verified,' and this research could not independently confirm their status through the state lookup. Recruiting activity in Glendale and Phoenix covers IT, bilingual HR, and multiple facility roles. Jarvis separately stated that a friend works there on July 15, 2026; that oral statement does not verify the address or licenses.",
-    "ja": "本社は台湾の台中。 SEMIのメンバーリストには、半導体工場システムの設計と構築、工場統合、ガス/化学パイプライン、12インチ機械の設置が含まれています。米国子会社のYAHO System Technology Inc.は3つのアリゾナ州請負業者ライセンスを保有しているが、BuildZoomのページでは「ライセンス未確認」と自己マークされており、アリゾナ州の公式ライセンス照会局は現時点で独自にステータスを確認できない。グレンデール/フェニックスでは、台湾の IT チームと連携するために、IT スペシャリスト、HR ジェネラリスト (中国語必須)、および複数の工場でのポジションを同時に募集しています。オーナーは、友人がここで働いていると指摘しました（口述、2026-07-15）。"
+    "en": "Based in Taichung, YAHO designs and integrates fab facilities, installs gas and chemical piping and sets up 300 mm wafer processing tools, according to SEMI. BuildZoom lists three Arizona contractor licenses for YAHO System Technology Inc. as unverified. The state lookup did not independently confirm their status. Hiring in Glendale and Phoenix includes facilities staff, a Chinese-speaking HR generalist and an IT specialist working with the Taiwan team. A July 15, 2026 personal account mentioned a friend working there.",
+    "ja": "台中に本社を置くYAHOは、SEMI会員名簿によると半導体工場の設備設計・施工・統合、ガス・薬液配管、300mmウェハー用装置の据え付けを手がける。BuildZoomに掲載された米国子会社のアリゾナ州請負業者免許3件は未検証と表示され、州の検索サイトでも有効性を確認できなかった。グレンデールとフェニックスでは台湾チームと連携するIT担当者、中国語対応の人事担当者、設備技術者を募集。2026年7月15日には友人が同社に勤務しているとの口頭情報もあった。"
   },
   "SEMI 會員名錄:廠務系統設計施工、氣體化學管路、機台安裝 (查核 2026-07-15)": {
     "en": "SEMI member directory: plant system design and construction, gas chemical pipelines, machine installation (check 2026-07-15)",
@@ -448,32 +448,32 @@ export const copy = {
     "ja": "企業の公式 ESG 情報: 1998 年に設立、従業員数 697 人 (2026 年 7 月に検証)"
   },
   "公司官方:董事長兼執行長邱銘乾 (查核 2026-07)": {
-    "en": "Company official: Chairman and CEO Qiu Mingqian (verified 2026-07)",
-    "ja": "会社関係者: 邱明前会長兼最高経営責任者 (2026-07 認証)"
+    "en": "Company profile listing chairman and CEO 邱銘乾 (2026-07)",
+    "ja": "同社公式サイト掲載の会長兼CEO、邱銘乾氏 (2026-07)"
   },
   "今周刊：家登與德鑫控股合署及二十多人團隊 (2026-01)": {
-    "en": "Today's Weekly: Jiadeng, Dexin Holdings and a team of more than 20 people (2026-01)",
-    "ja": "今日の週刊: Jiadeng、Dexin Holdings、および 20 人以上のチーム (2026-01)"
+    "en": "Business Today reported that Gudeng shares an office with Dexin Holdings and has a team of over 20. (2026-01)",
+    "ja": "今周刊によると、Gudengは德鑫控股と事務所を共用し、チームは20人超。 (2026-01)"
   },
   "Taipei Times：共同營運亞利桑那倉庫、暫緩美國建廠 (2025-12)": {
-    "en": "Taipei Times: Jointly operate Arizona warehouse, suspend US factory construction (2025-12)",
-    "ja": "台北タイムズ：アリゾナ倉庫を共同運営、米国工場建設を中止（2025-12）"
+    "en": "Taipei Times reported a jointly operated Arizona warehouse and a U.S. plant plan on hold. (2025-12)",
+    "ja": "Taipei Timesはアリゾナ州での倉庫の共同運営と米国工場建設計画の一時保留を報道。 (2025-12)"
   },
   "Mega Union 兆聯實業": {
     "en": "Mega Union",
     "ja": "Mega Union"
   },
   "兆聯實業（6944）是高科技廠超純水與廢水回收系統統包商。美國子公司 MUAQUA Engineering Inc. 由官網列為 Arizona／USA Operations Office，並持亞利桑那州 ROC 承包商執照 359172；海關紀錄顯示其持續自台灣母公司進口管件設備。公司正在評估亞利桑那洗膜廠，董事會亦通過美國子公司自地委建預算 19.5 億元，但該報導查無明指亞利桑那選址，土地購置或動工紀錄亦查無。": {
-    "en": "Mega Union Technology (ticker 6944) delivers ultrapure-water and wastewater-recycling systems for high-technology facilities. Its U.S. subsidiary, MUAQUA Engineering Inc., is listed by the company as its Arizona and U.S. operations office, holds Arizona ROC contractor license 359172, and continues to import components from Taiwan. The company has evaluated an Arizona membrane-cleaning plant and approved a NT$1.95B self-build budget for its U.S. subsidiary, but the cited report did not identify an Arizona site, and no public land purchase or groundbreaking record was found.",
-    "ja": "Zhaolian Industrial (6944) は、ハイテクプラント向けの超純水および廃水リサイクル システムのターンキー請負業者です。米国子会社の MUAQUA Engineering Inc. は、公式 Web サイトにアリゾナ/USA オペレーション オフィスとして記載されており、アリゾナ ROC 請負業者ライセンス 359172 を保有しています。税関記録によると、同社は台湾の親会社から配管継手機器を輸入し続けている。同社はアリゾナ州のフィルム洗浄工場を評価しており、取締役会は米国子会社の現地建設予算19億5000万元も承認した。しかし、報告書はアリゾナ州の用地選定について具体的に言及しておらず、土地購入や建設の記録もない。"
+    "en": "Mega Union (6944) builds ultrapure water and wastewater recycling systems for high-tech plants. Its U.S. subsidiary, MUAQUA Engineering Inc., is listed as its Arizona operations office and holds Arizona contractor license 359172. Customs records show regular equipment imports from its Taiwanese parent. Mega Union is considering a membrane cleaning facility in Arizona. Its board approved NT$1.95 billion for construction on land owned by the U.S. subsidiary. The report did not specify Arizona, and no public record of land acquisition or groundbreaking was found for the proposed plant.",
+    "ja": "Mega Union（6944）はハイテク工場の超純水・排水回収システムを一括受注する。米国子会社MUAQUA Engineering Inc.は同社サイトにアリゾナ州の米国事業所として掲載され、州の請負業者免許359172を保有。通関記録では台湾の親会社から継続的に配管部材や設備を輸入している。同州で膜洗浄工場の設置を検討中。取締役会は米国子会社の自社用地での建設予算19億5,000万台湾ドルを承認したが、報道でアリゾナ州とは明示されておらず、用地取得や着工の記録も確認できなかった。"
   },
   "兆聯官網：MUAQUA Arizona／USA Operations Office (2026-07)": {
     "en": "MUAQUA official website: MUAQUA Arizona／USA Operations Office (2026-07)",
     "ja": "MUAQUA公式サイト：MUAQUA Arizona／USA Operations Office (2026-07)"
   },
   "公司官方:董事長兼執行長 Jim Lin (查核 2026-07)": {
-    "en": "Company official: Chairman and CEO Jim Lin (verified 2026-07)",
-    "ja": "会社関係者: 会長兼 CEO ジム・リン (2026 年 7 月検証)"
+    "en": "Company website: Chairman and CEO Jim Lin (verified 2026-07)",
+    "ja": "同社公式サイト: 会長兼 CEO ジム・リン (2026 年 7 月検証)"
   },
   "公司官方簡報:2004 年成立與 2025 年底集團員工數 (2026-04)": {
     "en": "Company official briefing: Founded in 2004 and number of group employees at the end of 2025 (2026-04)",
@@ -488,8 +488,8 @@ export const copy = {
     "ja": "税関記録: フェニックスの配送先住所と台湾親会社の輸入関係 (2026-02)"
   },
   "經濟日報：美國子公司自地委建預算 19.5 億元；文中查無明指亞利桑那 (2026-06)": {
-    "en": "Economic Daily: U.S. subsidiary’s local construction budget is 1.95 billion yuan; no explicit reference to Arizona found in the article (2026-06)",
-    "ja": "経済日報：米国子会社の現地建設予算は19億5000万元。記事（2026-06）にはアリゾナへの明示的な言及は見当たらない"
+    "en": "Economic Daily News reported a construction budget of NT$1.95 billion for the U.S. subsidiary. The article did not specify Arizona. (2026-06)",
+    "ja": "経済日報によると、米国子会社の建設予算は19億5,000万台湾ドル。記事にアリゾナ州との明記はない。 (2026-06)"
   },
   "Yankey Engineering 洋基工程": {
     "en": "Yankey Engineering",
@@ -497,15 +497,15 @@ export const copy = {
   },
   "洋基工程（6691）為無塵室與機電統包工程商。Yankey Engineering USA Inc. 已於 2025-06-06 在亞利桑那州設立，公司報導稱美國子公司正籌組團隊並取得相關證照，長線瞄準台積電與美光擴產訂單；查無已取得美國工程訂單或實體工地運作的公開證據。現況定位為已設立公司、團隊與證照建置中。": {
     "en": "Yankey Engineering (ticker 6691) is a cleanroom and MEP contractor. Yankey Engineering USA Inc. was formed in Arizona on June 6, 2025, and company reporting says the U.S. subsidiary is assembling a team and obtaining licenses while targeting future TSMC and Micron expansion work. No public evidence of a U.S. engineering award or active jobsite was found. The current classification is an established entity with operations still being built out.",
-    "ja": "Yankee Engineering (6691) は、クリーン ルームと機械および電気のターンキー プロジェクト プロバイダーです。 Yankey Engineering USA Inc. は、2025 年 6 月 6 日にアリゾナ州に設立されました。同社は、米国子会社がTSMCとマイクロンからの長期的な拡張注文を目指してチームを組織し、関連ライセンスを取得していると報告した。米国の技術命令や物理的な建設現場の運営に関する公的証拠はない。現状は会社もチームもライセンスも設立され、設立途中です。"
+    "ja": "Yankey Engineering（6691）はクリーンルームや機械・電気設備の工事を一括受注する。2025年6月6日にアリゾナ州でYankey Engineering USA Inc.を設立。報道によると、TSMCやMicronの増設案件の受注を目指し、人員確保と免許取得を進めている。米国での受注や現場での施工を裏付ける公開情報は確認できなかった。"
   },
   "AZ 公司登記鏡像：設立日期、Active 狀態與 Phoenix 地址 (2025-06)": {
-    "en": "AZ Company Registration Image: Establishment Date, Active Status and Phoenix Address (2025-06)",
-    "ja": "AZ 会社登録画像: 設立日、活動状況、フェニックス住所 (2025-06)"
+    "en": "Copy of Arizona registration showing incorporation date, active status and Phoenix address (2025-06)",
+    "ja": "アリゾナ州法人登記の転載。設立日、登記状態（Active）、フェニックスの住所を掲載 (2025-06)"
   },
   "洋基工程官網：公司背景與無塵室／機電統包業務 (2026-07)": {
-    "en": "Yankee Engineering official website: Company background and clean room/mechanical and electrical turnkey business (2026-07)",
-    "ja": "Yankee Engineering 公式ウェブサイト: 会社背景とクリーンルーム/機械および電気ターンキー ビジネス (2026-07)"
+    "en": "Yankey Engineering company profile and turnkey cleanroom and building systems services (2026-07)",
+    "ja": "Yankey Engineering公式サイトの会社概要とクリーンルーム・機電設備の一括施工事業 (2026-07)"
   },
   "公司官方基本資料:1980 年成立與董事長 Jack Liu (查核 2026-07)": {
     "en": "Official basic information of the company: Founded in 1980 and Chairman Jack Liu (checked 2026-07)",
@@ -520,20 +520,20 @@ export const copy = {
     "ja": "ASE Technology"
   },
   "日月光投控（3711）為全球大型半導體封測代工集團。2026-06-24 股東會上，營運長吳田玉表示旗下矽品的亞利桑那投資將配合台積電與美系客戶需求持續推進，但實際投資項目、產能規模與合作模式仍在評估，尚未定案。查無鳳凰城都會區封測廠址、土地取得或動工資訊；Tempe 辦公室僅有第三方目錄佐證且與官網不一致，因此以評估中 watchlist 顯示。": {
-    "en": "ASE Technology Holding (ticker 3711) is a major global outsourced semiconductor assembly and test group. At its June 24, 2026 shareholders' meeting, management said SPIL's Arizona investment would continue to advance with TSMC and U.S. customer demand, while the actual project, capacity, and operating model remained under evaluation. No metro-Phoenix packaging site, land acquisition, or groundbreaking record was found. The Tempe office is supported only by third-party directories and conflicts with the official location page, so this record remains an announced watchlist item.",
-    "ja": "ASE Investment Holdings (3711) は、世界の大規模な半導体パッケージングおよびテスト ファウンドリ グループです。 2026年6月24日の株主総会で、最高執行責任者のウー・ティアンユー氏は、シリコン製品へのアリゾナへの投資はTSMCと米国の顧客のニーズに合わせて今後も進むだろうと述べた。ただし、実際の投資プロジェクト、生産能力規模、協力モデルなどはまだ評価中であり、まだ最終決定されていない。フェニックス都市圏の包装・試験工場の位置、土地取得、建設に関する情報はない。 Tempe オフィスはサードパーティのディレクトリ サポートのみを備えており、公式 Web サイトと矛盾しているため、評価中のウォッチリストに表示されます。"
+    "en": "ASE Technology Holding (3711) provides semiconductor packaging and testing services worldwide. At the June 24, 2026 shareholders’ meeting, the COO said SPIL was pursuing a possible Arizona investment in response to demand from TSMC and U.S. customers. The scope, capacity and partnership arrangements remain undecided. No public record of a Greater Phoenix plant site, land acquisition or groundbreaking was found. A third-party listing for a Tempe office conflicts with the company’s directory. The project remains on the watchlist.",
+    "ja": "ASE Technology Holding（3711）は半導体の組み立て・検査を受託する世界的大手。2026年6月24日の株主総会で、呉田玉COOはTSMCや米国顧客の需要に応じて子会社SPILのアリゾナ州への投資を検討していると説明。事業内容、生産能力、提携形態は未定。フェニックス都市圏での工場用地、土地取得、着工の情報は確認できなかった。テンピの事務所は第三者の名簿にのみ記載され、公式情報と一致しないため、引き続き検討中の案件として掲載している。"
   },
   "壹蘋：亞利桑那布局持續推進但投資項目與規模仍在評估 (2026-06)": {
     "en": "Yiping: The Arizona layout continues to advance, but investment projects and scale are still being evaluated (2026-06)",
     "ja": "Yiping: アリゾナ州のレイアウトは進化を続けていますが、投資プロジェクトと規模はまだ評価中です (2026-06)"
   },
   "ETtoday：矽品亞利桑那投資未定案與 Amkor 混淆排除 (2026-06)": {
-    "en": "ETtoday: Silicon Products Arizona investment not finalized and Amkor confusion ruled out (2026-06)",
-    "ja": "ETtoday: シリコン・プロダクツ・アリゾナへの投資は最終決定せず、Amkorの混乱は排除された (2026-06)"
+    "en": "ETtoday reported that SPIL’s Arizona plans remain undecided and clarified the distinction from Amkor’s project. (2026-06)",
+    "ja": "ETtodayはSPILのアリゾナ投資が未決定であることを報じ、Amkorの計画との混同を訂正。 (2026-06)"
   },
   "矽品官方據點頁：美國僅列 San Jose，查無亞利桑那 (2026-07)": {
-    "en": "Silicon Products official base page: Only San Jose is listed in the United States, but Arizona is not found (2026-07)",
-    "ja": "Silicon Products 公式ベースページ: 米国ではサンノゼのみがリストされていますが、アリゾナは見つかりません (2026-07)"
+    "en": "SPIL’s U.S. directory lists only San Jose. No Arizona site is listed. (2026-07)",
+    "ja": "SPIL公式サイトの米国拠点はサンノゼのみ。アリゾナ州の記載なし。 (2026-07)"
   },
   "公司官方永續報告:投控 2018 年成立與董事長 Jason Chang (2024)": {
     "en": "The company's official sustainability report: Investment Control was established in 2018 and Chairman Jason Chang (2024)",
@@ -544,8 +544,8 @@ export const copy = {
     "ja": "サードパーティ ビジネス ディレクトリ: Tempe 住所。現状未確認(2026-07)"
   },
   "U.S. Census Geocoder：第三方門牌座標定位 (2026-07)": {
-    "en": "U.S. Census Geocoder: Third-party house plate coordinate positioning (2026-07)",
-    "ja": "米国国勢調査ジオコーダー: サードパーティの住宅プレート座標位置 (2026-07)"
+    "en": "U.S. Census Geocoder match for a third-party address (2026-07)",
+    "ja": "第三者が掲載した住所を米国国勢調査局のジオコーダーで照合 (2026-07)"
   },
   "Allied Supreme 上品綜合工業": {
     "en": "Allied Supreme",
@@ -553,7 +553,7 @@ export const copy = {
   },
   "上品綜合工業（4770）供應半導體高純度化學品輸送系統所需的 PFA／PTFE 內襯設備、閥件與管路。官網載明 2019 年在美國設立 Aston Fluorotech Corp.，並列 Queen Creek 的 Arizona Office；報關資料顯示其持續自台灣母公司進口相關設備。查無該據點在亞利桑那設製造廠或擴建的公開消息，現有證據支持辦公室與進口／銷售機能。": {
     "en": "Allied Supreme (ticker 4770) supplies PFA/PTFE-lined equipment, valves, and piping for high-purity semiconductor chemical-delivery systems. Its official history says Aston Fluorotech Corp. was established in the United States in 2019, and the company lists an Arizona office in Queen Creek. Customs records show continued imports from the Taiwanese parent. No public evidence of Arizona manufacturing or an expansion project was found; the supported footprint is an office and import/sales operation.",
-    "ja": "Shanpin General Industry (4770) は、半導体高純度化学薬品供給システムに必要な PFA/PTFE ライニング装置、バルブ、パイプラインを供給しています。公式ウェブサイトには、アストン・フルオロテック社がクイーン・クリークのアリゾナ事務所と並行して2019年に米国に設立されたと記載されている。税関申告情報によると、同社は台湾の親会社から関連機器を輸入し続けている。アリゾナ州におけるこの拠点の設立または拡張に関する公開情報はなく、既存の証拠はオフィスおよび輸入/販売機能を裏付けています。"
+    "ja": "Allied Supreme（4770）は半導体向け高純度薬液供給システム用のPFA・PTFEライニング機器、バルブ、配管を供給。公式サイトによると2019年に米国でAston Fluorotech Corp.を設立し、クイーンクリークにアリゾナ事務所を置く。通関記録では台湾の親会社から継続的に設備を輸入。州内での工場設立や拡張の公表情報は確認できず、現時点で裏付けがあるのは事務所と輸入・販売機能。"
   },
   "公司官網：Aston Fluorotech Arizona Office 與 Queen Creek 地址 (2026-07)": {
     "en": "Company official website: Aston Fluorotech Arizona Office and Queen Creek address (2026-07)",
@@ -564,16 +564,16 @@ export const copy = {
     "ja": "会社公式サイト沿革：2019年米国法人設立（2026-07）"
   },
   "公司官方:1981 年成立 (查核 2026-07)": {
-    "en": "Company official: Established in 1981 (verified 2026-07)",
-    "ja": "会社関係者：1981年設立（2026-07確認）"
+    "en": "Company website: Established in 1981 (verified 2026-07)",
+    "ja": "同社公式サイト：1981年設立（2026-07確認）"
   },
   "公司官方投資人簡報:1981 年成立與集團 762 名員工 (2024)": {
     "en": "Company official investor presentation: Founded in 1981 and Group of 762 employees (2024)",
     "ja": "同社の公式投資家向けプレゼンテーション: 1981 年に設立され、従業員数 762 名のグループ (2024 年)"
   },
   "富邦證券轉投資頁：上品持有 AFTC 100% (2026-07)": {
-    "en": "Fubon Securities reinvestment page: Shangpin holds 100% of AFTC (2026-07)",
-    "ja": "富邦証券の再投資ページ: Shangpin が AFTC の 100% を保有 (2026-07)"
+    "en": "Fubon Securities lists AFTC as wholly owned by Allied Supreme. (2026-07)",
+    "ja": "富邦証券の出資先情報によると、AFTCはAllied Supremeの完全子会社。 (2026-07)"
   },
   "報關資料：自台灣母公司進口 PFA 內襯閥件／管件 (2025-02)": {
     "en": "Customs declaration information: Import of PFA lined valves/pipe fittings from Taiwan parent company (2025-02)",
@@ -584,8 +584,8 @@ export const copy = {
     "ja": "Wan Hai Lines"
   },
   "台灣貨櫃航運公司（股票代號 2615）。屬航運物流機能，與台積電設廠供應鏈無直接關聯，列入本清單作為 Arizona 物流服務據點。萬海官方 2026 美國辦公室名錄列 Scottsdale 的 Wan Hai Lines (USA) Ltd. 地址與電話；FMC 文件所載 Long Beach 為公司主要營業地，不否定 Arizona 分支辦公室存在。": {
-    "en": "Taiwan Container Shipping Company (stock code 2615). It is a shipping logistics function and is not directly related to the TSMC factory supply chain. It is included in this list as an Arizona logistics service base. Wan Hai's official 2026 U.S. office directory lists the address and phone number of Wan Hai Lines (USA) Ltd. in Scottsdale; Long Beach is listed in FMC documents as the company's principal place of business, which does not deny the existence of an Arizona branch office.",
-    "ja": "台湾コンテナ海運会社（証券コード 2615）。これは出荷物流機能であり、TSMC工場のサプライチェーンとは直接関係ありません。アリゾナ州の物流サービス拠点としてこのリストに含まれています。 Wan Hai の 2026 年の公式米国オフィスディレクトリには、スコッツデールにある Wan Hai Lines (USA) Ltd. の住所と電話番号が記載されています。ロングビーチは同社の主要な事業所としてFMC文書に記載されており、アリゾナ支社の存在を否定するものではない。"
+    "en": "Wan Hai Lines (2615) is a Taiwanese container shipping company. This listing covers Arizona logistics services. No direct link to TSMC’s fab construction supply chain has been established. The company’s 2026 U.S. directory lists an address and phone number for Wan Hai Lines (USA) Ltd. in Scottsdale. Federal Maritime Commission filings list Long Beach as its principal place of business, which is consistent with maintaining a branch in Arizona.",
+    "ja": "台湾のコンテナ海運会社Wan Hai Lines（2615）をアリゾナ州の物流拠点として掲載。TSMCの工場建設との直接の関係は確認されていない。同社の2026年版米国事業所一覧には、スコッツデールのWan Hai Lines (USA) Ltd.の住所と電話番号がある。米連邦海事委員会の文書で主たる事業所がロングビーチとされていることは、アリゾナ支店の存在と矛盾しない。"
   },
   "商會名錄:Scottsdale 地址 (查核 2026-07-15)": {
     "en": "Chamber of Commerce Directory:Scottsdale Address (Checked 2026-07-15)",
@@ -608,12 +608,12 @@ export const copy = {
     "ja": "チャンドラーズ国際食品スーパーマーケットでは、アジアの食材や日用食料品を販売しています。"
   },
   "郡府許可紀錄核對店名與門牌": {
-    "en": "Check store name and house number with county licensing records",
-    "ja": "郡のライセンス記録で店名と家番号を確認する"
+    "en": "Store name and address checked against county permit records.",
+    "ja": "郡の営業許可記録で店名と住所を照合。"
   },
   "Maricopa 郡食品業許可所列位置；共用門牌的店家可能落在同一棟建物。": {
-    "en": "Locations listed on Maricopa County Food Business Permit; businesses sharing a door number may be in the same building.",
-    "ja": "マリコパ郡食品営業許可証に記載されている場所。ドア番号を共有するビジネスが同じ建物内にある場合があります。"
+    "en": "Location from Maricopa County food permits. Businesses sharing an address may occupy the same building.",
+    "ja": "マリコパ郡の食品営業許可に記載された住所を使用。同じ住所の店舗は同一建物内にある場合があります。"
   },
   "郡府食品業許可與位置": {
     "en": "County Food Business Licensing and Location",
@@ -624,8 +624,8 @@ export const copy = {
     "ja": "99 Ranch Market"
   },
   "大華在 Chandler 的亞洲超市，提供生鮮、乾貨與調味料。": {
-    "en": "Dahua's Asian supermarket in Chandler offers fresh, dry goods and seasonings.",
-    "ja": "チャンドラーにある Dahua's アジア系スーパーマーケットでは、生鮮品、乾物、調味料を販売しています。"
+    "en": "99 Ranch Market in Chandler sells fresh produce, dried goods and seasonings.",
+    "ja": "チャンドラーの99 Ranch Marketでは生鮮食品、乾物、調味料を扱う。"
   },
   "Mesa 的亞洲商場，以 Mekong 超市為核心，館內也有餐飲與食品店。": {
     "en": "Mesa's Asian mall, with Mekong Supermarket as its core, also has restaurants and food stores.",
@@ -652,8 +652,8 @@ export const copy = {
     "ja": "メサ市議会の住所記録と2021年の閉会報告書"
   },
   "Esri 門牌點，房號沿用據點來源。": {
-    "en": "Esri house number point, room number follows the base source.",
-    "ja": "Esri の家番号ポイント、部屋番号は基本ソースに従います。"
+    "en": "Esri address point with the suite number from the site listing.",
+    "ja": "Esriの住所ポイントを使用。部屋番号は拠点の掲載情報に基づきます。"
   },
   "Fujiya Market (日)": {
     "en": "Fujiya Market (Japan)",
@@ -696,64 +696,64 @@ export const copy = {
     "ja": "85°C Bakery Cafe（Chandler）"
   },
   "85°C 在 Chandler 的烘焙門市，供應麵包、蛋糕與飲品。": {
-    "en": "85°C Bread, cakes and drinks are served at Chandler's bakery store.",
-    "ja": "85°C Chandler's ベーカリー ストアではパン、ケーキ、ドリンクを提供しています。"
+    "en": "85°C Bakery Cafe in Chandler serves bread, cakes and drinks.",
+    "ja": "85°C Bakery Cafeのチャンドラー店ではパン、ケーキ、ドリンクを提供。"
   },
   "85°C Bakery Cafe (Glendale 店)": {
     "en": "85°C Bakery Cafe (Glendale)",
     "ja": "85°C Bakery Cafe（Glendale）"
   },
   "85°C 在 Glendale 的烘焙門市，位於 West Bell Road。": {
-    "en": "85°C at Glendale’s bakery outlet on West Bell Road.",
-    "ja": "ウェストベルロードにあるグレンデールのベーカリーアウトレットでは85℃。"
+    "en": "The Glendale branch of 85°C Bakery Cafe is on West Bell Road.",
+    "ja": "グレンデールのWest Bell Roadにある85°C Bakery Cafe。"
   },
   "85°C Bakery Cafe (Avondale 店)": {
     "en": "85°C Bakery Cafe (Avondale)",
     "ja": "85°C Bakery Cafe（Avondale）"
   },
   "85°C 在 Avondale 的烘焙門市，服務鳳凰城都會區西側。": {
-    "en": "85°C bakery store in Avondale serving the west side of the Phoenix metro area.",
-    "ja": "フェニックス大都市圏の西側に位置するエイボンデールの 85°C ベーカリー ストア。"
+    "en": "The Avondale branch of 85°C Bakery Cafe serves the western Phoenix metro area.",
+    "ja": "フェニックス都市圏西部にある85°C Bakery Cafeのエイボンデール店。"
   },
   "Meet Fresh 鮮芋仙 (Chandler 店)": {
     "en": "Meet Fresh (Chandler)",
     "ja": "Meet Fresh（Chandler）"
   },
   "鮮芋仙 Chandler 店，以芋圓、仙草等台式甜品為主。": {
-    "en": "Fresh Taro Fairy Chandler store mainly sells taro balls, fairy grass and other Taiwanese desserts.",
-    "ja": "フレッシュタロイモフェアリーチャンドラー店では、主にタロイモボール、フェアリーグラス、その他の台湾デザートを販売しています。"
+    "en": "Meet Fresh in Chandler serves Taiwanese desserts including taro balls and grass jelly.",
+    "ja": "チャンドラーの鮮芋仙では芋圓や仙草ゼリーなどの台湾スイーツを提供。"
   },
   "Meet Fresh 鮮芋仙 (Mesa 店)": {
     "en": "Meet Fresh (Mesa)",
     "ja": "Meet Fresh（Mesa）"
   },
   "鮮芋仙 Mesa 店，在 South Dobson Road 供應台式甜品與茶飲。": {
-    "en": "Fresh Taro Xian Mesa store on South Dobson Road serves Taiwanese desserts and tea.",
-    "ja": "サウス ドブソン ロードにあるフレッシュ タロ 西安メサ店では、台湾のデザートとお茶を提供しています。"
+    "en": "Meet Fresh serves Taiwanese desserts and tea on South Dobson Road in Mesa.",
+    "ja": "メサのSouth Dobson Roadにある鮮芋仙。台湾スイーツやお茶を提供。"
   },
   "Tiger Sugar 老虎堂": {
     "en": "Tiger Sugar",
     "ja": "Tiger Sugar"
   },
   "Mesa 的老虎堂茶飲店，主打黑糖珍珠飲品。": {
-    "en": "The Tiger Hall tea shop in Mesa specializes in brown sugar pearl drinks.",
-    "ja": "メサにあるタイガー ホール ティー ショップは、ブラウン シュガー パール ドリンクを専門としています。"
+    "en": "Tiger Sugar in Mesa specializes in brown sugar bubble tea.",
+    "ja": "メサの老虎堂は黒糖タピオカドリンクが看板の台湾茶専門店。"
   },
   "Xing Fu Tang 幸福堂": {
     "en": "Xing Fu Tang",
     "ja": "Xing Fu Tang"
   },
   "幸福堂在 Mesa 的茶飲門市，販售台式珍珠飲品。": {
-    "en": "Xing Xing Tang’s tea shop in Mesa sells Taiwanese pearl drinks.",
-    "ja": "メサにある Xing Xing Tang の紅茶店では、台湾のパールドリンクを販売しています。"
+    "en": "Xing Fu Tang in Mesa serves Taiwanese bubble tea.",
+    "ja": "メサの幸福堂では台湾式タピオカドリンクを提供。"
   },
   "CHICHA San Chen 吃茶三千": {
     "en": "CHICHA San Chen",
     "ja": "CHICHA San Chen"
   },
   "吃茶三千在 Chandler 的手搖茶門市，位於 West Chandler Boulevard。": {
-    "en": "Eat Tea at Chandler’s Handcrafted Tea Shop, located on West Chandler Boulevard.",
-    "ja": "ウェスト チャンドラー ブールバードにあるチャンドラーズ ハンドクラフト ティー ショップでお茶を楽しみましょう。"
+    "en": "CHICHA San Chen serves made-to-order tea on West Chandler Boulevard in Chandler.",
+    "ja": "チャンドラーのWest Chandler Boulevardにある台湾茶専門店、吃茶三千。"
   },
   "Yes Cafe 台菜": {
     "en": "Yes Cafe",
@@ -784,36 +784,36 @@ export const copy = {
     "ja": "Kungfu Noodles（Tempe）"
   },
   "Tempe 的功夫麵門市，菜單包括擔擔麵與紅油餃子。": {
-    "en": "Kung Fu Noodles store in Tempe, the menu includes dandan noodles and red oil dumplings.",
-    "ja": "テンペにあるカンフーヌードルの店。メニューには担々麺や紅油小籠包などがある。"
+    "en": "Kungfu Noodles in Tempe serves dan dan noodles and dumplings in chili oil.",
+    "ja": "テンピの功夫麺では担々麺やラー油をかけた水餃子を提供。"
   },
   "鶴茶樓 (Tempe 店)": {
-    "en": " (Tempe)",
-    "ja": "（Tempe）"
+    "en": "HeChaLou (Tempe)",
+    "ja": "鶴茶樓（テンピ店）"
   },
   "鶴茶樓在 Tempe 的台式茶飲門市，位於 East Apache Boulevard。": {
-    "en": "Crane Tea House is a Taiwanese tea shop in Tempe, located on East Apache Boulevard.",
-    "ja": "Crane Tea Houseはテンペのイースト・アパッチ大通りにある台湾茶専門店です。"
+    "en": "HeChaLou is a Taiwanese tea shop on East Apache Boulevard in Tempe.",
+    "ja": "テンピのEast Apache Boulevardにある台湾茶専門店、鶴茶樓。"
   },
   "專訪稱鶴茶樓一號店 2026/5 開在熊鶴家旁(Phoenix 店)——本 Tempe 店與其關係待查 (2026-07)": {
-    "en": "An exclusive interview said that the No. 1 store of He Tea House will be opened next to Xiong He’s house (Phoenix store) in 2026/5 - the relationship between this Tempe store and it is yet to be investigated (2026-07)",
-    "ja": "独占インタビューによると、何茶館の1号店は2026年5月に熊和の家（鳳凰店）の隣にオープンする予定だが、このテンペ店との関係はまだ調査されていない（2026年7月）"
+    "en": "An interview identifies the Phoenix shop next to The So Good Kitchen as the first location, opened in May 2026. Its relationship to the Tempe shop remains unclear. (2026-07)",
+    "ja": "インタビューによると、2026年5月にフェニックスの熊鶴家の隣に1号店が開店。テンピ店との関係は未確認。 (2026-07)"
   },
   "鶴茶樓 (Phoenix 店)": {
-    "en": " (Phoenix)",
-    "ja": "（Phoenix）"
+    "en": "HeChaLou (Phoenix)",
+    "ja": "鶴茶樓（フェニックス店）"
   },
   "鶴茶樓在 Phoenix 的茶飲門市，鄰近熊鶴家。": {
-    "en": "He Tea House is a tea shop in Phoenix, adjacent to Xiong He's house.",
-    "ja": "何茶館は鳳凰にある熊和邸の隣にある紅茶専門店です。"
+    "en": "HeChaLou’s Phoenix tea shop is near The So Good Kitchen.",
+    "ja": "フェニックスの熊鶴家の近くにある鶴茶樓の店舗。"
   },
   "Esri 門牌點。": {
-    "en": "Esri house point.",
-    "ja": "Esri ハウス ポイント。"
+    "en": "Esri address point",
+    "ja": "Esriの住所ポイント"
   },
   "創辦人林宥彤專訪:引進並代理鶴茶樓,一號店 2026/5 開幕於熊鶴家旁;未來計畫代理引進 UG (2026-07)": {
-    "en": "Exclusive interview with founder Lin Youtong: Introducing and acting as an agent for He Tea House, No. 1 store will open next to Xiong He’s house in 2026/5; future plans to introduce UG as an agent (2026-07)",
-    "ja": "創業者林友通の独占インタビュー：何茶館の紹介と代理店を務める。1号店は2026年5月に熊和さんの家の隣にオープン予定。将来的にはUGを代理店として導入予定（2026-07）"
+    "en": "Founder Lin Yu-Tung discussed bringing HeChaLou to Arizona, opening the first shop next to The So Good Kitchen in May 2026 and plans to introduce UG. (2026-07)",
+    "ja": "創業者の林宥彤氏によると、鶴茶樓の代理店として2026年5月に熊鶴家の隣に1号店を開店。今後はUGも導入する計画。 (2026-07)"
   },
   "Din Tai Fung 鼎泰豐": {
     "en": "Din Tai Fung",
@@ -824,8 +824,8 @@ export const copy = {
     "ja": "スコッツデール ファッション スクエアにある Din Tai Fung では、小籠包やその他の食事を提供しています。"
   },
   "Technomic Top 500 原始報導:鼎泰豐 AUV US$27.4M 全美連鎖第一,Technomic 證實非誤植 (2025-06)": {
-    "en": "Technomic Top 500 Original report: Din Tai Fung AUV US$27.4M ranked No. 1 chain in the United States, Technomic confirmed that it was not accidentally implanted (2025-06)",
-    "ja": "Technomic Top 500 オリジナルレポート: 鼎泰豊 AUV 2,740 万米ドルで米国第 1 位のチェーンにランク付け、Technomic は誤って埋め込まれたものではないことを確認 (2025-06)"
+    "en": "Technomic confirmed that Din Tai Fung led U.S. chains in its Top 500 report with average sales of US$27.4 million per location. (2025-06)",
+    "ja": "Technomicは「Top 500」で鼎泰豐の1店舗当たり平均売上高が2,740万米ドルで米国チェーン首位となったことを確認。 (2025-06)"
   },
   "Taiwan Mama 台灣媽媽": {
     "en": "Taiwan Mama",
@@ -856,28 +856,28 @@ export const copy = {
     "ja": "Tasty Pot（Mesa）"
   },
   "位於 Mesa 的台式個人鍋餐廳，在 Mekong Plaza 內。": {
-    "en": "Taiwanese personal hotpot restaurant in Mesa, inside Mekong Plaza.",
-    "ja": "メコンプラザ内のメサにある台湾の個人鍋レストラン。"
+    "en": "Tasty Pot serves individual Taiwanese hot pots at Mekong Plaza in Mesa.",
+    "ja": "メサのMekong Plazaにある台湾式一人鍋の専門店。"
   },
   "Tasty Pot 味鼎小火鍋 (Glendale 店)": {
     "en": "Tasty Pot (Glendale)",
     "ja": "Tasty Pot（Glendale）"
   },
   "位於 Glendale 的台式個人鍋餐廳，在 West Bell Road。": {
-    "en": "Taiwanese personal pot restaurant in Glendale, on West Bell Road.",
-    "ja": "グレンデール、ウェストベルロードにある台湾の個人鍋レストラン。"
+    "en": "Tasty Pot serves individual Taiwanese hot pots on West Bell Road in Glendale.",
+    "ja": "グレンデールのWest Bell Roadにある台湾式一人鍋の専門店。"
   },
   "大苑子在 Phoenix 北部的茶飲店，提供台式手搖飲。": {
-    "en": "Dayuanzi is a tea shop in northern Phoenix that offers Taiwanese hand-cranked drinks.",
-    "ja": "大園子はフェニックス北部にある台湾製の手回しドリンクを提供するティーショップです。"
+    "en": "DaYung’s in north Phoenix serves Taiwanese tea drinks made to order.",
+    "ja": "フェニックス北部の大苑子では注文ごとに台湾茶ドリンクを作る。"
   },
   "位於 Glendale 的餐飲店，主打珍珠茶飲與雞肉小食。": {
     "en": "A restaurant located in Glendale, specializing in bubble tea drinks and chicken snacks.",
     "ja": "グレンデールにあるタピオカドリンクとチキンスナックを専門とするレストラン。"
   },
   "Chandler 的亞洲餐館舊址。同址現由 Szechwan Garden 列為營業地址，81 Asian Bistro 是否遷址待確認。": {
-    "en": "The former site of Chandler's Asian restaurant. The same location is currently listed as the business address of Szechwan Garden, and whether 81 Asian Bistro will relocate is yet to be confirmed.",
-    "ja": "アジア料理レストラン「チャンドラーズ」の跡地。現在、同じ場所が四川園の営業住所として記載されており、81 Asian Bistroが移転するかどうかはまだ確認されていません。"
+    "en": "Former location of 81 Asian Bistro in Chandler. Szechwan Garden now lists this address. It is unclear whether 81 Asian Bistro relocated.",
+    "ja": "チャンドラーの81 Asian Bistroの旧店舗。現在はSzechwan Gardenが同住所を掲載。81 Asian Bistroの移転先は未確認。"
   },
   "YiFang Taiwan Fruit Tea 一芳水果茶": {
     "en": "YiFang Taiwan Fruit Tea",
@@ -892,12 +892,12 @@ export const copy = {
     "ja": "YiFang Taiwan Fruit Tea（新店舗未定）"
   },
   "一芳在品牌官網預告的 Phoenix 新店，門牌與開店時間尚待公布。": {
-    "en": "Yifang has previewed the new Phoenix store on the brand's official website. The store number and store opening time have yet to be announced.",
-    "ja": "Yifangはブランドの公式ウェブサイトで新しいフェニックスストアをプレビューしました。店舗数や開店時間は未定。"
+    "en": "YiFang announced a new Phoenix shop on its website. The address and opening date have yet to be announced.",
+    "ja": "一芳は公式サイトでフェニックスへの新規出店を予告。住所と開店日は未発表。"
   },
   "品牌官方 Arizona 頁列既有 Tempe 校區附近門市；這筆新據點的獨立門牌尚未公布。": {
-    "en": "The brand's official Arizona page lists stores near the Tempe campus; the independent store numbers for this new location have not yet been announced.",
-    "ja": "このブランドの公式アリゾナページには、テンピキャンパス近くの店舗がリストされています。この新しい場所の独立店舗の数はまだ発表されていません。"
+    "en": "YiFang’s Arizona page lists the existing shop near ASU’s Tempe campus. A separate address for the new shop has yet to be announced.",
+    "ja": "一芳のアリゾナ州公式ページにはASUテンピ校近くの既存店が掲載されている。新店舗の住所は未発表。"
   },
   "Chubby Skewers 幸福小串": {
     "en": "Chubby Skewers",
@@ -908,32 +908,32 @@ export const copy = {
     "ja": "西グアダルーペ通りにあるメサズ中華串焼きレストラン。"
   },
   "區域經濟委員會雇主名錄與公司簡報均記錄錢德勒據點。電子量測及自動測試設備，現址用途待確認。": {
-    "en": "Chandler locations are recorded in the Regional Economic Council's employer directories and company profiles. Electronic measurement and automatic testing equipment, current location and use to be confirmed.",
-    "ja": "チャンドラーの所在地は、地域経済評議会の雇用者名簿と会社概要に記録されています。電子測定および自動検査装置、現在の場所と用途を確認する必要があります。"
+    "en": "The regional economic council’s employer directory and a company presentation both list this Chandler site. The company supplies electronic measurement and automated test equipment. Current use of the site is unconfirmed.",
+    "ja": "地域経済協議会の雇用主名簿と会社説明資料にチャンドラー拠点の記載あり。電子計測・自動試験装置を扱う企業で、現住所の用途は未確認。"
   },
   "Foxlink 正崴精密": {
     "en": "Foxlink",
     "ja": "Foxlink"
   },
   "區域經濟委員會名錄所載據點。附件記錄電路板組裝及能源設備規劃，當前產品線待查。": {
-    "en": "A base listed in the Regional Economic Council Directory. The attachment records circuit board assembly and energy equipment planning, and the current product line is to be checked.",
-    "ja": "地域経済協議会名簿に掲載されている拠点。添付ファイルには、回路基板の組み立てとエネルギー機器の計画が記録されており、現在の製品ラインが確認されます。"
+    "en": "The regional economic council lists this site. Supporting documents describe plans for circuit board assembly and energy equipment. The current product line is unconfirmed.",
+    "ja": "地域経済協議会の名簿に掲載。関連資料には基板実装とエネルギー機器の計画があるが、現在の製品構成は未確認。"
   },
   "MA-tek 閎康科技": {
     "en": "MA-tek",
     "ja": "MA-tek"
   },
   "GPEC 名錄記錄的地址。建物資料確認這個門牌位於 North Central Ave，歷史名錄所載的公司現址與實驗室啟用情況仍待查。": {
-    "en": "The address of the GPEC directory record. Building information confirms that this house is located on North Central Ave. The current location of the company and the opening of the laboratory listed in the historical directory are still pending.",
-    "ja": "GPEC ディレクトリ レコードのアドレス。建物情報により、この家はNorth Central Aveに位置していることが確認されています。歴史的ディレクトリに記載されている会社の現在の場所と研究所の開設はまだ保留中です。"
+    "en": "Building records confirm the North Central Avenue address in the historical GPEC directory. The company’s current location and whether the lab opened remain unverified.",
+    "ja": "GPECの旧名簿にあるNorth Central Avenueの住所を建物資料で確認。現在の所在地と研究室の開設状況は未確認。"
   },
   "GPEC 名錄及建物資料；現行營運未確認。": {
-    "en": "GPEC list and building information; current operations not confirmed.",
-    "ja": "GPEC リストと建物情報。現在の動作は未確認です。"
+    "en": "GPEC directory and building records. Current operations unverified.",
+    "ja": "GPEC名簿と建物資料に基づく。現在の営業状況は未確認。"
   },
   "依 Maricopa 郡地號 209-11-382 的地塊中心定位名錄所載建物。房號與現行使用狀態待確認。": {
-    "en": "Locate the listed building in the center of Maricopa County Lot No. 209-11-382. The room number and current usage status are to be confirmed.",
-    "ja": "マリコパ郡の中心部にある指定建造物 (区画番号 209-11-382) を見つけてください。部屋番号と現在の使用状況を確認させていただきます。"
+    "en": "The marker shows the centroid of Maricopa County parcel 209-11-382. The suite number and current use remain unconfirmed.",
+    "ja": "マリコパ郡の区画209-11-382の中心点を表示。部屋番号と現在の用途は未確認。"
   },
   "AIDC 漢翔航空工業（美國總部）": {
     "en": "AIDC (US headquarters)",
@@ -976,16 +976,16 @@ export const copy = {
     "ja": "Taiwan AI Smart Health Showcase Center"
   },
   "Phoenix, AZ (確切門牌未公開)": {
-    "en": "Phoenix, AZ (exact house number not disclosed)",
-    "ja": "アリゾナ州フェニックス (正確な番地は非公開)"
+    "en": "Phoenix, AZ (street address undisclosed)",
+    "ja": "アリゾナ州フェニックス（住所非公開）"
   },
   "Bank of Taiwan 臺灣銀行鳳凰城代表人辦事處": {
     "en": "Bank of Taiwan",
     "ja": "Bank of Taiwan"
   },
   "中央銀行記錄代表處於 2022 年 6 月 21 日開業，聯準會亦列為代表處。": {
-    "en": "The representative office of the Central Bank of Records opened on June 21, 2022, and is also listed as a representative office by the Federal Reserve.",
-    "ja": "中央銀行記録銀行の駐在員事務所は 2022 年 6 月 21 日に開設され、連邦準備制度の駐在員事務所としてもリストされています。"
+    "en": "Taiwan’s central bank records show that the representative office opened on June 21, 2022. The U.S. Federal Reserve also lists it as a representative office.",
+    "ja": "台湾の中央銀行の記録によると、駐在員事務所は2022年6月21日に開設。米連邦準備制度も駐在員事務所として掲載している。"
   },
   "金管會核准公告 (2022-01)": {
     "en": "Financial Supervisory Commission Approval Announcement (2022-01)",
@@ -1004,8 +1004,8 @@ export const copy = {
     "ja": "850 PBC の定期的な起業家精神とイノベーション交流イベント会場は、台湾スマート ヘルスケア展示センターと同じ建物を共有しています。"
   },
   "見資料來源及據點狀態。": {
-    "en": "See data sources and stronghold status.",
-    "ja": "データソースと要塞のステータスを参照してください。"
+    "en": "See sources and site status.",
+    "ja": "出典と拠点の状況をご覧ください。"
   },
   "Hermes-Epitek 漢民科技": {
     "en": "Hermes-Epitek",
@@ -1032,20 +1032,20 @@ export const copy = {
     "ja": "Weltall"
   },
   "Welmade 的鹿谷廠辦租賃據點，提供無塵室氣體監測設備及整合服務。": {
-    "en": "Welmade's Deer Valley factory office rental location provides clean room gas monitoring equipment and integration services.",
-    "ja": "Welmade の Deer Valley 工場オフィス レンタル ロケーションでは、クリーン ルーム ガス監視装置と統合サービスを提供しています。"
+    "en": "Welmade leases a facility in Deer Valley that provides cleanroom gas monitoring equipment and systems integration.",
+    "ja": "Welmadeがディアバレーで賃借する工場兼事務所。クリーンルーム向けガス監視装置とシステム統合サービスを提供。"
   },
   "PANJIT 強茂": {
     "en": "PANJIT",
     "ja": "PANJIT"
   },
   "美國子公司門牌由母公司財報確認。當地營業內容屬半導體元件業務，製造活動待查。": {
-    "en": "The house number of the US subsidiary is confirmed by the parent company's financial report. The local business content is the semiconductor component business, and the manufacturing activities are yet to be investigated.",
-    "ja": "米国子会社の番地は、親会社の財務報告書で確認されています。現地の事業内容は半導体部品事業であり、製造活動については未調査である。"
+    "en": "The parent company’s financial report confirms the U.S. subsidiary’s address. The local business handles semiconductor components. Manufacturing activity remains unverified.",
+    "ja": "親会社の財務報告書で米国子会社の住所を確認。現地では半導体部品を扱うが、製造の有無は未確認。"
   },
   "有據點紀錄，現行營運待核實": {
-    "en": "There is a stronghold record, and the current operation needs to be verified.",
-    "ja": "要塞の記録があり、現在の動作を確認する必要があります。"
+    "en": "Site listed, current operations unverified",
+    "ja": "拠点の記録あり・現在の営業状況は未確認"
   },
   "WPG Holdings 大聯大": {
     "en": "WPG Holdings",
@@ -1072,24 +1072,24 @@ export const copy = {
     "ja": "Chroma ATE"
   },
   "位於 850 PBC，展示台灣智慧醫療技術。展商保留為中心的參展紀錄。 ACA 2025 年揭幕名單包含滙嘉健康、鈦隼生物科技、世基生醫、萊鎂醫等 15 個參展單位，完整名單見公告。": {
-    "en": "Located at 850 PBC, it showcases Taiwan’s smart medical technology. Exhibitors will keep records of their participation in the exhibition. ACA's 2025 unveiling list includes 15 exhibitors including Huijia Health, Titanium Falcon Biotechnology, Shiji Biomedical, and Lai Mei Medical. The complete list is available in the announcement.",
-    "ja": "850 PBC に位置し、台湾のスマート医療技術を紹介します。出展者は展示会への参加記録を保管します。 ACAの2025年の発表リストには、Huijia Health、Titanium Falcon Biotechnology、Shiji Biomedical、Lai Mei Medicalを含む15社の出展者が含まれています。完全なリストはお知らせでご覧いただけます。"
+    "en": "The center at 850 PBC showcases Taiwanese digital health technologies. Exhibitors are listed as participants at the center. The Arizona Commerce Authority’s 2025 opening announcement lists all 15 exhibitors, including 滙嘉健康, 鈦隼生物科技, 世基生醫 and 萊鎂醫.",
+    "ja": "850 PBCで台湾のスマート医療技術を紹介。出展企業はセンターの出展記録として掲載。アリゾナ州商務庁の2025年の開設発表には、滙嘉健康、鈦隼生物科技、世基生醫、萊鎂醫を含む全15団体が掲載されている。"
   },
   "E&R Engineering 鈦昇科技": {
     "en": "E&R Engineering",
     "ja": "E&R Engineering"
   },
   "Chandler 市政府名錄所載的 E&R Engineering USA 商業聯絡據點。公司另曾公告 Phoenix 展示實驗室計畫，實驗室門牌及啟用情況仍待查。": {
-    "en": "E&R Engineering USA's business contact location as listed in the Chandler City Hall Directory. The company has also announced plans for a Phoenix display laboratory, and the lab's door number and opening status are still to be determined.",
-    "ja": "チャンドラー市庁舎ディレクトリに記載されている E&R Engineering USA の業務連絡先の所在地。同社はまた、フェニックスディスプレイラボの計画も発表したが、ラボのドア番号と開設状況はまだ決定されていない。"
+    "en": "Chandler’s city directory lists this business contact for E&R Engineering USA. The company also announced plans for a demonstration lab in Phoenix. The lab’s address and opening status remain unconfirmed.",
+    "ja": "チャンドラー市の名簿に掲載されたE&R Engineering USAの連絡先。別途発表されたフェニックスのデモラボは住所・開設状況ともに未確認。"
   },
   "Chandler 市政府名錄與公司公告。": {
     "en": "Chandler City Hall Directory and Business Notices.",
     "ja": "チャンドラー市庁舎のディレクトリと業務通知。"
   },
   "以 Esri 建物門牌定位。市府新商家名錄列出樓層與房號。": {
-    "en": "Locate by Esri building door number. The city's new business directory lists floors and room numbers.",
-    "ja": "Esri ビルのドア番号で見つけます。市の新しいビジネスディレクトリには、フロアと部屋番号がリストされています。"
+    "en": "Esri address point. The city’s new business directory provides the floor and suite number.",
+    "ja": "Esriの住所ポイントを使用。階数と部屋番号は市の新規事業者名簿に基づく。"
   },
   "China Airlines 中華航空（PHX）": {
     "en": "China Airlines (PHX)",
@@ -1124,8 +1124,8 @@ export const copy = {
     "ja": "Brillian"
   },
   "公司聯絡頁所列 Arizona 據點，提供自動化及設備安裝服務。早期 Scottsdale 名錄地址不另設據點。": {
-    "en": "The Arizona locations listed on the company's contact page provide automation and equipment installation services. The early Scottsdale directory address did not have another location.",
-    "ja": "同社の連絡先ページに記載されているアリゾナ州の拠点では、自動化および機器設置サービスを提供しています。初期のスコッツデールのディレクトリアドレスには別の場所がありませんでした。"
+    "en": "The Arizona site on the company’s contact page provides automation and equipment installation services. The older Scottsdale address is not mapped separately.",
+    "ja": "同社の連絡先ページに掲載されたアリゾナ州の拠点。自動化と装置の据え付けを手がける。旧名簿のスコッツデールの住所は別拠点として表示していない。"
   },
   "Yu-Chen System 宇辰系統科技": {
     "en": "Yu-Chen System",
@@ -1144,8 +1144,8 @@ export const copy = {
     "ja": "The So Good Kitchen"
   },
   "Phoenix 的台式餐飲店，位於 West Bell Road，鄰近鶴茶樓。": {
-    "en": "Phoenix's Taiwanese restaurant is located on West Bell Road, adjacent to Crane Teahouse.",
-    "ja": "Phoenix's 台湾レストランは、West Bell Road にあり、Crane Teahouse に隣接しています。"
+    "en": "A Taiwanese restaurant on West Bell Road in Phoenix, near HeChaLou.",
+    "ja": "フェニックスのWest Bell Roadにある台湾料理店。鶴茶樓の近く。"
   },
   "創辦人林宥彤專訪:前台積電助理工程師,2023 隨工程師配偶遷鳳凰城,2025 開店 (2026-07)": {
     "en": "Exclusive interview with founder Lin Youtong: Former TSMC assistant engineer, moved to Phoenix with the engineer's spouse in 2023, opened a store in 2025 (2026-07)",
@@ -1188,24 +1188,24 @@ export const copy = {
     "ja": "KINIK"
   },
   "附件記錄晶圓研磨耗材在地活動，實體門牌及現況待查。": {
-    "en": "The attachment records the local activities of wafer polishing consumables. The physical door number and current status are yet to be checked.",
-    "ja": "添付ファイルには、ウェーハ研磨消耗品の局所的な活動が記録されています。物理的なドア番号と現在のステータスはまだ確認されていません。"
+    "en": "Supporting documents mention local activity involving wafer polishing supplies. The street address and current operations remain unverified.",
+    "ja": "関連資料にウェハー研磨用消耗品の現地での取り扱いに関する記載あり。住所と現在の事業状況は未確認。"
   },
   "附件線索，待獨立查證": {
-    "en": "Attached clues, pending independent verification",
-    "ja": "添付された手がかり、独立した検証待ち"
+    "en": "Supporting material pending independent verification",
+    "ja": "関連資料の記載内容は独自の裏付けが必要"
   },
   "公開法律文件確認 Kinik NA LLC 曾為美國經銷商；仍缺可驗證的 Arizona 實體服務據點門牌。": {
-    "en": "Public legal documents confirm that Kinik NA LLC was a US distributor; there is still a lack of verifiable Arizona physical service location number.",
-    "ja": "公的法的文書は、Kinik NA LLC が米国の販売代理店であったことを確認しています。アリゾナ州の物理的なサービス拠点番号はまだ不足しています。"
+    "en": "Public legal records identify Kinik NA LLC as a former U.S. distributor. An Arizona service address has yet to be verified.",
+    "ja": "公開された法的文書でKinik NA LLCが米国販売代理店を務めていたことを確認。アリゾナ州のサービス拠点の住所は未確認。"
   },
   "Foxsemicon 京鼎精密／凱諾科技": {
     "en": "Foxsemicon",
     "ja": "Foxsemicon"
   },
   "京鼎合併財報確認台灣子公司凱諾於 2024 年成立 Kainova Technology USA。設備服務據點的營運門牌待查。": {
-    "en": "Jingding’s consolidated financial report confirmed that Taiwan subsidiary Kainova will establish Kainova Technology USA in 2024. The operating address of the equipment service base is yet to be checked.",
-    "ja": "京鼎の連結財務報告書では、台湾子会社Kainovaが2024年にKainova Technology USAを設立することが確認されている。機器サービス拠点の営業住所はまだ確認されていない。"
+    "en": "Foxsemicon’s consolidated financial statements confirm that its Taiwanese subsidiary Kainova established Kainova Technology USA in 2024. The equipment service address remains unverified.",
+    "ja": "Foxsemiconの連結財務諸表によると、台湾子会社の凱諾は2024年にKainova Technology USAを設立。装置サービス拠点の住所は未確認。"
   },
   "州登記轉載可確認法人地址線索；仍缺可驗證的設備安裝、維修或對外服務地址。": {
     "en": "State registration reprints provide clues to legal entity addresses; there is still a lack of verifiable addresses for equipment installation, repair, or external service.",
@@ -1224,8 +1224,8 @@ export const copy = {
     "ja": "州登録の再印刷は輸入記録と一致します。アドレスの使用は明らかに制限されています。"
   },
   "Esri 建物門牌。地址同時出現在 AEMC USA 的州登記資料與進口紀錄。": {
-    "en": "Esri building door number. The address appears on both AEMC USA's state registration information and import records.",
-    "ja": "Esri ビルのドア番号。この住所は AEMC USA の州登録情報と輸入記録の両方に記載されています。"
+    "en": "Esri address point matching AEMC USA’s state registration and import records.",
+    "ja": "Esriの住所ポイントを使用。AEMC USAの州登記と輸入記録の両方に同じ住所がある。"
   },
   "Wholetech 漢科系統科技": {
     "en": "Wholetech",
@@ -1240,44 +1240,44 @@ export const copy = {
     "ja": "Trusval（Deer Valley）"
   },
   "州商務廳確認鹿谷工程服務及倉儲中心自 2026 年 5 月營運。門牌未公開。Scottsdale 美國總部為另一據點。": {
-    "en": "The state Department of Commerce confirms the Deer Valley Engineering Services and Warehousing Center will be operational starting in May 2026. The house number has not been published. The Scottsdale US headquarters is another stronghold.",
-    "ja": "州商務省は、ディアバレーエンジニアリングサービスおよび倉庫センターが2026年5月から稼働することを確認しました。住宅番号は公開されていません。スコッツデールの米国本社ももう 1 つの拠点です。"
+    "en": "The Arizona Commerce Authority confirmed that the Deer Valley engineering services and distribution center began operations in May 2026. Its address is undisclosed. The Scottsdale headquarters is listed separately.",
+    "ja": "アリゾナ州商務庁によると、ディアバレーの技術サービス・倉庫センターは2026年5月に稼働を開始。住所は非公開。スコッツデールの米国本社は別途掲載。"
   },
   "州商務廳已確認 Deer Valley 營運中心；官網列出的 Scottsdale 總部另有地圖點。中心門牌仍待公布。": {
-    "en": "The state Department of Commerce has confirmed the Deer Valley operations center; an additional map point is listed for the Scottsdale headquarters on the official website. The center's door number is still to be announced.",
-    "ja": "州商務省はディアバレーのオペレーションセンターを確認した。公式 Web サイトには、スコッツデール本社の追加のマップ ポイントがリストされています。センターのドア番号はまだ発表されていない。"
+    "en": "The Arizona Commerce Authority confirmed the Deer Valley center. Its street address is pending. The Scottsdale headquarters has a separate marker.",
+    "ja": "アリゾナ州商務庁がディアバレー拠点を確認。住所は未公表。公式サイト掲載のスコッツデール本社は別の地点に表示。"
   },
   "Jetwell 大綜電腦": {
     "en": "Jetwell",
     "ja": "Jetwell"
   },
   "定位購置的房產。該址的營運與啟用狀態仍待查。": {
-    "en": "Locate the property to be purchased. The operational and operational status of the site remains to be determined.",
-    "ja": "購入する物件を探します。サイトの運用および運用状況はまだ決定されていません。"
+    "en": "The marker identifies the property acquired. Opening and operating status remain unconfirmed.",
+    "ja": "取得物件の位置を表示。開設と営業状況は未確認。"
   },
   "已定位房產門牌，營運待查。": {
-    "en": "The house number of the property has been located and the operation is to be checked.",
-    "ja": "物件の番地が判明しており、動作確認を行う予定です。"
+    "en": "Property located. Operations unconfirmed.",
+    "ja": "物件の所在地は確認済み。営業状況は未確認。"
   },
   "大綜 2026-09-04 公開資訊觀測站公告轉載": {
-    "en": "Da Zong 2026-09-04 Public Information Observatory Announcement Reprinted",
-    "ja": "Da Zong 2026-09-04 広報展望台の発表を転載"
+    "en": "Reprint of Jetwell’s September 4, 2026 filing on Taiwan’s Market Observation Post System",
+    "ja": "台湾の公開情報観測站に掲載されたJetwellの2026年9月4日付公告の転載"
   },
   "交易經手方轉載公告": {
-    "en": "Transaction handler’s reprint announcement",
-    "ja": "トランザクションハンドラーの再版通知"
+    "en": "Announcement republished by the transaction intermediary",
+    "ja": "取引仲介者による公告の転載"
   },
   "Chang Hwa Bank 彰化銀行": {
     "en": "Chang Hwa Bank",
     "ja": "Chang Hwa Bank"
   },
   "彰化銀行規劃在 Phoenix 設立代表處，尚待公布營業地址。": {
-    "en": "Changhua Bank plans to set up a representative office in Phoenix, and the business address has yet to be announced.",
-    "ja": "彰化銀行はフェニックスに駐在員事務所を設立する予定だが、所在地はまだ発表されていない。"
+    "en": "Chang Hwa Bank plans to open a representative office in Phoenix. Its address has yet to be announced.",
+    "ja": "彰化銀行はフェニックスに駐在員事務所を開設する計画。住所は未発表。"
   },
   "公司公告已獲台灣主管機關同意向美方申設；尚未查到現地開業和門牌公告。": {
-    "en": "The company announced that it has received approval from the Taiwanese regulatory authorities to apply for establishment in the United States; no announcement of the local opening and house number has yet been found.",
-    "ja": "同社は、台湾の規制当局から米国での設立申請の承認を得たと発表した。現地でのオープンや住居番号の発表はまだ見つかっていない。"
+    "en": "Taiwanese regulators authorized the bank to apply to U.S. authorities. No opening announcement or street address has been found.",
+    "ja": "台湾当局から米国側への開設申請の許可を得たと発表。現地での開業や住所の公表は未確認。"
   },
   "Da-Li Development 達麗建設": {
     "en": "Da-Li Development",
@@ -1292,8 +1292,8 @@ export const copy = {
     "ja": "Zig Sheng Industrial"
   },
   "集盛實業為台灣化纖製造商，亞利桑那州的實體據點仍待確認。": {
-    "en": "Jisheng Industrial is a Taiwanese chemical fiber manufacturer, and its physical presence in Arizona has yet to be confirmed.",
-    "ja": "Jisheng Industrial は台湾の化学繊維メーカーですが、アリゾナ州での物理的な存在はまだ確認されていません。"
+    "en": "Zig Sheng Industrial is a Taiwanese synthetic fiber manufacturer. Its physical presence in Arizona remains unconfirmed.",
+    "ja": "台湾の化学繊維メーカー、集盛實業。アリゾナ州内の拠点は未確認。"
   },
   "已核對公司正式名稱；尚無可驗證的亞利桑那州實體據點佐證。": {
     "en": "Official company name checked; no verified physical location in Arizona.",
@@ -1304,20 +1304,20 @@ export const copy = {
     "ja": "Topco（Phoenix）"
   },
   "公司永續報告列 Phoenix 據點，GPEC 提供門牌。與 Casa Grande 投資案為不同紀錄。": {
-    "en": "The company's sustainability report lists Phoenix locations, and GPEC provides house numbers. It is a different record than the Casa Grande investment.",
-    "ja": "同社の持続可能性レポートにはフェニックスの所在地がリストされており、GPEC は住居番号を提供しています。これはカサ・グランデへの投資とは異なる記録だ。"
+    "en": "Topco’s sustainability report lists its Phoenix office. GPEC provides the address. The Casa Grande project is listed separately.",
+    "ja": "Topcoのサステナビリティ報告書に掲載されたフェニックス拠点。住所はGPECに基づく。カサグランデの投資案件は別途掲載。"
   },
   "KPCT 早期硫酸合資案": {
     "en": "KPCT (original sulfuric acid joint venture)",
     "ja": "KPCT（当初の硫酸合弁事業）"
   },
   "2022 年公布的 Kanto Group 與 Chemtrade 合資硫酸廠，Chemtrade 2025 年公開文件列為暫緩。與 2025 年動土的 KPPC 化學品園區分開列示。": {
-    "en": "The joint venture between Kanto Group and Chemtrade for a sulfuric acid plant announced in 2022 was listed as on hold in Chemtrade's 2025 public filing. Listed separately from the KPPC Chemicals Park, which will break ground in 2025.",
-    "ja": "2022年に発表されたカントーグループとケムトレードの硫酸プラント合弁事業は、ケムトレードの2025年の公開申請書では保留中として記載されていた。 2025年に着工予定のKPPCケミカルパークとは別に上場される。"
+    "en": "Chemtrade’s 2025 filing listed the sulfuric acid plant announced jointly with Kanto Group in 2022 as on hold. The KPPC chemical complex that broke ground in 2025 is a separate project.",
+    "ja": "Kanto GroupとChemtradeが2022年に発表した合弁の硫酸工場計画は、Chemtradeの2025年の開示資料では保留中。2025年に着工したKPPCの化学品工場は別案件。"
   },
   "Chemtrade 公開資料仍列早期合資硫酸案暫緩；現有 KPPC 化學品園區地號屬另一筆專案。": {
-    "en": "Chemtrade's public information still lists the early joint venture sulfuric acid case as being on hold; the existing KPPC chemical park site number belongs to another project.",
-    "ja": "ケムトレードの公開情報には、初期の合弁事業の硫酸事件は依然として保留中と記載されている。既存の KPPC ケミカルパークのサイト番号は別のプロジェクトに属しています。"
+    "en": "Chemtrade still lists the original sulfuric acid joint venture as on hold. The KPPC chemical complex parcel belongs to a separate project.",
+    "ja": "Chemtradeの公表資料では当初の硫酸工場合弁計画は引き続き保留中。KPPCの化学品工場の地番は別案件のもの。"
   },
   "Trusval 信紘科技（美國總部）": {
     "en": "Trusval (US headquarters)",
@@ -1332,12 +1332,12 @@ export const copy = {
     "ja": "Taiwan Puritic（米国新工場計画）"
   },
   "附件記錄新廠預算，廠址、所在城市與動工待查。": {
-    "en": "The attachment records the budget of the new factory, and the factory location, city and construction start date are yet to be checked.",
-    "ja": "添付ファイルには新工場の予算が記録されており、工場の所在地、都市、着工日などはまだ確認されていない。"
+    "en": "Supporting documents list a budget for a new plant. The site, city and construction start remain unconfirmed.",
+    "ja": "関連資料に新工場の予算が記載されている。建設地、所在都市、着工状況は未確認。"
   },
   "公司董事會核准新建廠房支出；目前公開公告與據點頁沒有新廠門牌。": {
-    "en": "The company's board of directors approved the expenditure for the new factory building; currently there is no new factory door number on the public announcements and base pages.",
-    "ja": "同社の取締役会は新しい工場の建物への支出を承認した。現在、広報や基本ページには新しい工場ドア番号はありません。"
+    "en": "The board approved spending on a new plant. The company’s public announcements and site directory do not yet provide an address.",
+    "ja": "取締役会は新工場の建設支出を承認。会社の公告や拠点一覧には新工場の住所の記載なし。"
   },
   "據點圖層": {
     "en": "Map layers",
@@ -1348,16 +1348,16 @@ export const copy = {
     "ja": "レイヤーを選択して探索パネルを開く"
   },
   "沒有符合的據點。試試其他關鍵字，或清除篩選。": {
-    "en": "There is no matching location. Try other keywords, or clear filters.",
-    "ja": "一致する場所はありません。他のキーワードを試すか、フィルターをクリアしてください。"
+    "en": "No matching sites. Try another search term.",
+    "ja": "該当する拠点がありません。別のキーワードで検索してください。"
   },
   "此據點的詳細介紹尚待補充。": {
-    "en": "The detailed introduction of this stronghold needs to be added.",
-    "ja": "この要塞の詳細な紹介を追加する必要があります。"
+    "en": "Details for this site are pending.",
+    "ja": "この拠点の詳細は準備中です。"
   },
   "沒有可用座標；不在地圖上推測位置。": {
-    "en": "No coordinates available; location is not estimated on the map.",
-    "ja": "利用可能な座標がありません。地図上では位置が推定できません。"
+    "en": "Coordinates unavailable. No estimated location is shown.",
+    "ja": "座標が不明のため、推定位置は表示していません。"
   },
   "僅代表辦公室位置，不能解讀為工廠或製造設施。": {
     "en": "Represents office locations only and cannot be construed as factory or manufacturing facilities.",
@@ -1368,8 +1368,8 @@ export const copy = {
     "ja": "おおよその位置。施設の正確な位置として解釈されるべきではありません。"
   },
   "沿用既有座標，精確位置仍待確認。": {
-    "en": "Existing coordinates will be used, and the exact location remains to be confirmed.",
-    "ja": "既存の座標が使用されますが、正確な位置はまだ確認されていません。"
+    "en": "The existing coordinates are shown pending confirmation of the exact location.",
+    "ja": "既存の座標を使用しています。正確な位置は未確認です。"
   },
   "地址": {
     "en": "Address",
@@ -1392,8 +1392,8 @@ export const copy = {
     "ja": "確認状況"
   },
   "原資料標示已驗證": {
-    "en": "The original information is marked as verified",
-    "ja": "元の情報は検証済みとしてマークされます"
+    "en": "Marked as verified in the original dataset.",
+    "ja": "元データでは確認済みです。"
   },
   "推論，需與事實區分": {
     "en": "Inferences need to be distinguished from facts",
@@ -1408,8 +1408,8 @@ export const copy = {
     "ja": "出典"
   },
   "原始資料未附可開啟的來源連結。": {
-    "en": "The original data does not have an openable source link.",
-    "ja": "元のデータには、開くことができるソース リンクがありません。"
+    "en": "No source link is available in the original dataset.",
+    "ja": "元データに参照可能な出典リンクはありません。"
   },
   "地理位置與產業分類不代表已建立合作、客戶或供應關係。營運狀態以來源與最新公告為準。": {
     "en": "Proximity and sector do not establish a business or supply relationship. See the latest company announcements for operating status.",
@@ -1432,12 +1432,12 @@ export const copy = {
     "ja": "トップビューモード。都市、道路、建物はすべてネイティブ モデルです。"
   },
   "拖曳旋轉城市、滾輪靠近；城市外觀為人工／程序化示意。": {
-    "en": "Drag to rotate the city and move the wheel closer; the appearance of the city is artificial/programmed.",
-    "ja": "ドラッグして都市を回転し、ホイールを近づけます。都市の外観は人工的/プログラム化されています。"
+    "en": "Drag to rotate and scroll to zoom. The city model is illustrative.",
+    "ja": "ドラッグで回転、ホイールで拡大・縮小できます。都市の形状は模式的に再現しています。"
   },
   "鳳凰城市中心": {
-    "en": "downtown phoenix",
-    "ja": "ダウンタウンフェニックス"
+    "en": "Downtown Phoenix",
+    "ja": "フェニックス中心部"
   },
   "坦佩": {
     "en": "Tempe",
@@ -1492,8 +1492,8 @@ export const copy = {
     "ja": "フェニックス スカイハーバー国際空港"
   },
   "人工／程序化城市示意模型；道路、山形與建築為概略重建，高度經視覺化放大。據點沿用既有座標，非實景測繪。": {
-    "en": "Artificial/programmed city schematic model; roads, mountain shapes and buildings are roughly reconstructed, and the height is visually enlarged. The base points follow the existing coordinates and are not real-scene surveying and mapping.",
-    "ja": "人工/プログラムされた都市の概略モデル。道路、山の形、建物を大まかに再構築し、視覚的に高さを拡大します。基点は既存の座標に従い、実際のシーンの測量やマッピングではありません。"
+    "en": "This model approximates roads, mountains and buildings, with heights exaggerated for clarity. Site markers use existing coordinates. The model is not a field survey.",
+    "ja": "道路、山、建物を簡略化し、高さを強調した模式図です。拠点には既存の座標を使用しており、実測図ではありません。"
   },
   "城市模型載入失敗，請重新整理頁面。": {
     "en": "The city model failed to load, please refresh the page.",
@@ -1504,8 +1504,8 @@ export const copy = {
     "ja": "フェニックス・イノベーションランドスケープ｜アリゾナイノベーションマップ"
   },
   "跳至據點搜尋": {
-    "en": "Jump to stronghold search",
-    "ja": "拠点検索へジャンプ"
+    "en": "Skip to site search",
+    "ja": "拠点検索へ移動"
   },
   "服務公告 · 桌面版優先開放": {
     "en": "Service Announcement · Desktop version will be opened first",
@@ -1516,20 +1516,20 @@ export const copy = {
     "ja": "モバイル版"
   },
   "暫未開放。": {
-    "en": "Not open yet.",
-    "ja": "まだオープンしていません。"
+    "en": "Coming soon",
+    "ja": "公開準備中"
   },
   "鳳凰城 3D 城市地圖目前僅開放電腦版。": {
     "en": "The Phoenix 3D city map is currently only available on PC.",
     "ja": "フェニックスの 3D シティ マップは現在 PC でのみ利用可能です。"
   },
   "請使用桌上型電腦或筆記型電腦開啟本頁，體驗城市探索與據點搜尋。": {
-    "en": "Please use a desktop computer or laptop to open this page to experience city exploration and stronghold search.",
-    "ja": "デスクトップ コンピューターまたはラップトップを使用してこのページを開いて、都市の探索と要塞の探索を体験してください。"
+    "en": "Open this page on a desktop or laptop to explore the city and search for sites.",
+    "ja": "パソコンでこのページを開くと、街を探索したり拠点を検索したりできます。"
   },
   "手機版開放時間，將另行公告。": {
-    "en": "The opening hours of the mobile version will be announced separately.",
-    "ja": "モバイル版の営業時間は別途お知らせいたします。"
+    "en": "The mobile launch date will be announced separately.",
+    "ja": "スマートフォン版の公開時期は改めてお知らせします。"
   },
   "返回作品集 ↗": {
     "en": "Return to portfolio ↗",
@@ -1552,20 +1552,20 @@ export const copy = {
     "ja": "＋ マウスの左ボタンでドラッグして移動"
   },
   "正在準備城市與據點…": {
-    "en": "Preparing cities and strongholds...",
-    "ja": "都市と要塞を準備中..."
+    "en": "Loading cities and sites…",
+    "ja": "都市と拠点を読み込んでいます…"
   },
   "探索可以繼續": {
-    "en": "The exploration can continue",
-    "ja": "探索は続けられる"
+    "en": "You can still explore the directory",
+    "ja": "拠点一覧は引き続き利用できます"
   },
   "地圖暫時無法載入": {
-    "en": "The map cannot be loaded at the moment",
-    "ja": "現在マップをロードできません"
+    "en": "Map temporarily unavailable",
+    "ja": "現在、地図を表示できません"
   },
   "你仍可搜尋據點、閱讀介紹與查看來源。": {
-    "en": "You can still search for locations, read descriptions, and view sources.",
-    "ja": "場所を検索したり、説明を読んだり、ソースを表示したりすることは引き続き可能です。"
+    "en": "You can still search for sites, read descriptions and view sources.",
+    "ja": "拠点の検索、概要の閲覧、出典の確認は引き続き可能です。"
   },
   "重新載入地圖": {
     "en": "Reload map",
@@ -1592,8 +1592,8 @@ export const copy = {
     "ja": "すべての状況"
   },
   "讀取資料中": {
-    "en": "Reading data",
-    "ja": "データの読み取り"
+    "en": "Loading data…",
+    "ja": "データを読み込んでいます…"
   },
   "清除篩選": {
     "en": "Clear filters",
@@ -1672,8 +1672,8 @@ export const copy = {
     "ja": "工場設備・エンジニアリング"
   },
   "零組件、模組與通路": {
-    "en": "Components, modules and pathways",
-    "ja": "コンポーネント、モジュール、経路"
+    "en": "Components, modules & distribution",
+    "ja": "部品・モジュール・流通"
   },
   "特殊物流與危險品運輸": {
     "en": "Special logistics and dangerous goods transportation",
@@ -1684,56 +1684,56 @@ export const copy = {
     "ja": "廃業"
   },
   "歷史據點": {
-    "en": "historical stronghold",
-    "ja": "歴史的な要塞"
+    "en": "Former location",
+    "ja": "旧所在地"
   },
   "已開設": {
-    "en": "Already opened",
-    "ja": "すでにオープンしています"
+    "en": "Opened",
+    "ja": "開設済み"
   },
   "營運中": {
     "en": "Operating",
     "ja": "稼働中"
   },
   "設施據點": {
-    "en": "Facility base",
-    "ja": "施設拠点"
+    "en": "Facility",
+    "ja": "施設"
   },
   "延後／調整": {
-    "en": "Postpone/Adjust",
-    "ja": "延期/調整"
+    "en": "Postponed or under review",
+    "ja": "延期・調整中"
   },
   "已宣布": {
-    "en": "announced",
-    "ja": "発表された"
+    "en": "Announced",
+    "ja": "発表済み"
   },
   "建設中": {
     "en": "Under construction",
     "ja": "建設中"
   },
   "已動土": {
-    "en": "Ground has been broken",
-    "ja": "地面が壊れた"
+    "en": "Ground broken",
+    "ja": "着工済み"
   },
   "已購地／進度延後": {
-    "en": "Land purchased/progress delayed",
-    "ja": "土地購入・進捗遅れ"
+    "en": "Land acquired, project delayed",
+    "ja": "用地取得済み・計画に遅れ"
   },
   "營業中": {
-    "en": "Open",
-    "ja": "開く"
+    "en": "Open for business",
+    "ja": "営業中"
   },
   "暫停營業": {
     "en": "Temporarily closed",
     "ja": "臨時休業"
   },
   "法人已成立，據點待查": {
-    "en": "The legal person has been established and the base is to be checked.",
-    "ja": "法人が設立され、その根拠が確認されることになります。"
+    "en": "Incorporated, site unconfirmed",
+    "ja": "法人設立済み・所在地未確認"
   },
   "待查證": {
-    "en": "To be verified",
-    "ja": "検証対象"
+    "en": "Pending verification",
+    "ja": "要確認"
   },
   "其他產業": {
     "en": "Other industries",
@@ -1756,8 +1756,8 @@ export const copy = {
     "ja": "カサグランデ・工場所在地"
   },
   "超出地圖範圍": {
-    "en": "beyond map range",
-    "ja": "マップ範囲を超えています"
+    "en": "Outside map coverage",
+    "ja": "地図の範囲外"
   },
   "尚未定位": {
     "en": "Location pending",
@@ -1780,8 +1780,8 @@ export const copy = {
     "ja": "位置未確認"
   },
   "全部據點": {
-    "en": "All bases",
-    "ja": "全拠点"
+    "en": "All sites",
+    "ja": "すべての拠点"
   },
   "半導體": {
     "en": "Semiconductors",
@@ -1796,12 +1796,12 @@ export const copy = {
     "ja": "機関・キャンパス"
   },
   "未命名據點": {
-    "en": "Unnamed stronghold",
-    "ja": "名も無き要塞"
+    "en": "Unnamed site",
+    "ja": "名称未登録の拠点"
   },
   "未記錄": {
     "en": "Not recorded",
-    "ja": "記録されていない"
+    "ja": "未登録"
   },
   "卡薩格蘭德": {
     "en": "Casa Grande",
@@ -1852,48 +1852,48 @@ export const copy = {
     "ja": "2020年"
   },
   "120 億美元，宣布在亞利桑那州設廠。": {
-    "en": "$12 billion, announced a plant in Arizona.",
-    "ja": "120億ドル、アリゾナ州に工場を建設すると発表。"
+    "en": "US$12 billion announced for a new fab in Arizona.",
+    "ja": "アリゾナ州での工場建設を発表。投資予定額は120億米ドル。"
   },
   "2022 年": {
     "en": "2022",
     "ja": "2022年"
   },
   "400 億美元，計畫擴及第二座晶圓廠。": {
-    "en": "US$40 billion, with plans to expand to a second wafer fab.",
-    "ja": "400億米ドル、第2のウェーハ工場に拡張する計画。"
+    "en": "Planned investment rose to US$40 billion with the addition of a second fab.",
+    "ja": "第2工場の計画を加え、投資予定総額は400億米ドルに。"
   },
   "2024 年": {
     "en": "2024",
     "ja": "2024年"
   },
   "650 億美元，加入第三座晶圓廠。": {
-    "en": "$65 billion to add a third fab.",
-    "ja": "3 番目のファブの追加には 650 億ドル。"
+    "en": "The third fab brought planned investment to US$65 billion.",
+    "ja": "第3工場の計画を加え、投資予定総額は650億米ドルに。"
   },
   "2025 年": {
     "en": "2025",
     "ja": "2025年"
   },
   "1,650 億美元，擴大美國晶圓製造、先進封裝及研發布局。": {
-    "en": "US$165 billion to expand U.S. wafer manufacturing, advanced packaging and R&D layout.",
-    "ja": "米国のウェーハ製造、高度なパッケージング、研究開発レイアウトの拡大に1,650億米ドル。"
+    "en": "Planned investment reached US$165 billion for U.S. wafer fabrication, advanced packaging and R&D.",
+    "ja": "米国でのウェハー製造、先端パッケージング、研究開発の拡大により、投資予定総額は1,650億米ドルに。"
   },
   "2026 年 7 月": {
     "en": "July 2026",
     "ja": "2026年7月"
   },
   "2,650 億美元，美國投資計畫再增加 1,000 億美元。": {
-    "en": "The US investment plan rose by $100 billion to $265 billion.",
-    "ja": "米国への投資計画を1,000億ドル増額し、累計2,650億ドルに。"
+    "en": "An additional US$100 billion brought planned U.S. investment to US$265 billion.",
+    "ja": "米国への投資計画を1,000億米ドル増額し、総額は2,650億米ドルに。"
   },
   "2026 年 12 月": {
     "en": "December 2026",
     "ja": "2026年12月"
   },
   "第五廠動土，累計宣布金額維持 2,650 億美元。": {
-    "en": "The fifth plant broke ground, and the cumulative announced amount remained at $265 billion.",
-    "ja": "5番目の工場が着工し、発表された累計額は2,650億ドルにとどまった。"
+    "en": "Construction began on Fab 5. Total announced investment remained at US$265 billion.",
+    "ja": "第5工場に着工。発表済みの投資総額は2,650億米ドルで据え置き。"
   },
   "台積電亞利桑那園區": {
     "en": "TSMC Arizona Campus",
@@ -1928,8 +1928,8 @@ export const copy = {
     "ja": "発表済み投資額の累計"
   },
   "道路、鐵路、水域與建築輪廓取自 OpenStreetMap；地形取自 USGS 3DEP。建築高度依可用標籤或估算，不含實景外牆貼圖。": {
-    "en": "Road, rail, water, and building outlines were taken from OpenStreetMap; terrain was taken from USGS 3DEP. Building heights are based on available labels or estimates, and do not include real-life exterior wall maps.",
-    "ja": "道路、鉄道、水道、建物の輪郭は OpenStreetMap から取得されました。地形は USGS 3DEP から取得されました。建物の高さは入手可能なラベルまたは推定値に基づいており、実際の外壁の地図は含まれません。"
+    "en": "Roads, railways, bodies of water and building outlines come from OpenStreetMap. Terrain comes from USGS 3DEP. Building heights are based on available tags or estimates. Facades do not use photographic textures.",
+    "ja": "道路、鉄道、水域、建物の輪郭はOpenStreetMap、地形はUSGS 3DEPのデータを使用。建物の高さはタグ情報または推定値に基づき、外壁には実写画像を使用していません。"
   },
   "以真實地理資料建立的鳳凰城三維模型": {
     "en": "A three-dimensional model of Phoenix built with real geographical data",
@@ -1940,24 +1940,24 @@ export const copy = {
     "ja": "フェニックス"
   },
   "顯示裝置暫時中斷；據點清單仍可使用，請重新載入模型。": {
-    "en": "The display device is temporarily interrupted; the base list is still available, please reload the model.",
-    "ja": "表示デバイスは一時的に中断されます。基本リストはまだ利用可能です。モデルをリロードしてください。"
+    "en": "Rendering was interrupted. You can still browse the site list. Reload the model to restore the map.",
+    "ja": "描画が中断されました。拠点一覧は引き続き利用できます。地図を再表示するにはモデルを再読み込みしてください。"
   },
   "自建 3D 城市 · 無需金鑰": {
-    "en": "Build your own 3D city · No key required",
-    "ja": "自分だけの 3D 都市を構築 · キーは必要ありません"
+    "en": "Custom 3D city model · No API key required",
+    "ja": "独自の3D都市モデル・APIキー不要"
   },
   "拖曳旋轉城市、滾輪靠近；點選據點探索。道路與建築輪廓使用開放地理資料；建築高度含估算。": {
-    "en": "Drag the rotating city and scroll wheel to get closer; click on the stronghold to explore. Road and building outlines use open geographic data; building heights include estimates.",
-    "ja": "回転する都市をドラッグしてホイールをスクロールすると、さらに近づきます。要塞をクリックして探索してください。道路と建物の輪郭にはオープンな地理データが使用されます。建物の高さには推定値が含まれます。"
+    "en": "Drag to rotate, scroll to zoom and select a site for details. Roads and building outlines use open geographic data. Some building heights are estimates.",
+    "ja": "ドラッグで回転、ホイールで拡大・縮小、拠点を選択すると詳細を表示します。道路と建物の輪郭にはオープンデータを使用し、建物の高さには推定値を含みます。"
   },
   "地圖據點：": {
     "en": "Map location:",
     "ja": "地図の場所:"
   },
   "自建城市 · 俯視模式": {
-    "en": "Build your own city·Overlook mode",
-    "ja": "自分だけの街づくり・俯瞰モード"
+    "en": "Custom city model · Overhead view",
+    "ja": "独自の都市モデル・俯瞰表示"
   },
   "© OpenStreetMap contributors · 地形 USGS、Mapzen · 市界與道路 U.S. Census（簡化） · 建築高度含估算 · Casa Grande 北移示意": {
     "en": "© OpenStreetMap contributors · Terrain: USGS, Mapzen · Simplified boundaries and roads: U.S. Census · Some heights estimated · Casa Grande shifted north",
@@ -1984,39 +1984,39 @@ export const copy = {
     "ja": "インタラクティブマップ、矢印キーで移動、プラスまたはマイナスを押してズーム。すべての場所をリストから選択することもできます"
   },
   "據點探索清單": {
-    "en": "Base exploration list",
-    "ja": "拠点探索リスト"
+    "en": "Site directory",
+    "ja": "拠点一覧"
   },
   "調整據點面板寬度": {
-    "en": "Adjust the width of the base panel",
-    "ja": "ベースパネルの幅を調整する"
+    "en": "Resize site panel",
+    "ja": "拠点パネルの幅を調整"
   },
   "返回清單": {
     "en": "Return to list",
     "ja": "リストに戻る"
   },
   "收合資訊卡": {
-    "en": "Collect information card",
-    "ja": "情報カードを集める"
+    "en": "Collapse info card",
+    "ja": "情報カードを折りたたむ"
   },
   "搜尋公司、校園或地址": {
     "en": "Search companies, campuses or addresses",
     "ja": "企業・キャンパス・住所を検索"
   },
   "全部據點總數": {
-    "en": "Total number of all bases",
-    "ja": "全拠点の合計数"
+    "en": "Total sites",
+    "ja": "総拠点数"
   },
   "搜尋結果": {
-    "en": "search results",
+    "en": "Search results",
     "ja": "検索結果"
   },
   "據點詳細資料": {
-    "en": "Base details",
-    "ja": "ベースの詳細"
+    "en": "Site details",
+    "ja": "拠点詳細"
   },
   "城市據點分類": {
-    "en": "City base classification",
-    "ja": "都市拠点分類"
+    "en": "Site categories",
+    "ja": "拠点の分類"
   }
 };
