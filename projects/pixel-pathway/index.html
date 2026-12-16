@@ -269,12 +269,16 @@
 .apex-text-card .apex-project-cover { z-index: -2; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   a[data-apex-article][href] .apex-project-cover { transition: filter 240ms ease, transform 320ms ease; }
-  .apex-text-card:is(:hover, :focus-visible) .apex-project-cover { transform: scale(1.08); }
+
 }
 @media (hover: hover) and (pointer: fine) {
-  a[data-apex-article][href]:hover .apex-project-cover { filter: brightness(.65); }
+  a[data-apex-article][href]:hover .apex-project-cover { filter: grayscale(1); }
+  a[data-apex-article] .framer-1fzgjtj-container { filter:brightness(0) invert(1); top:16px !important; right:16px !important; transform:none !important; }
+  a[data-apex-article]:not([data-apex-article="moses-lake-capstone"]:lang(en)) .framer-v-1eywgeb .framer-8eofbq {
+    width:110% !important; height:110% !important; top:-5% !important; left:-5% !important; transform:none !important;
+  }
 }
-a[data-apex-article][href]:focus-visible .apex-project-cover { filter: brightness(.65); }
+a[data-apex-article][href]:focus-visible .apex-project-cover { filter: grayscale(1); }
 .apex-text-card::before {
   content: "";
   z-index: -1;
@@ -928,6 +932,7 @@ a[data-apex-article].apex-tilt-photo {
       const card = event.target.closest('a[data-apex-article]');
       surface = card?.querySelector('.apex-tilt-photo');
     }
+    if (surface?.closest('a[data-apex-article]')) surface = null;
     if (surface !== activePhoto) clearPhoto();
     if (!surface) return;
     activePhoto = surface;
