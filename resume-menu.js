@@ -11,6 +11,12 @@
   const css = document.createElement('style');
   css.textContent = `
     #resume-options{position:fixed;z-index:2147483646;box-sizing:border-box;padding:3px 0;border:1.5px solid #111;border-radius:20px;background:var(--token-82178dec-395c-411b-b8b1-3ba67b8138b1,#ffb800);color:#080808;font:700 15px/1.25 system-ui,sans-serif;overflow:hidden;max-height:calc(100dvh - 24px)}
+    #resume-options[data-side="below"]{border-radius:0 0 24px 24px;border-top:0}
+    #resume-options[data-side="above"]{border-radius:24px 24px 0 0;border-bottom:0}
+    a.framer-nnkAO[data-cv-side]{background:#ffb800!important;outline:none!important;box-shadow:inset 0 0 0 1px #111!important}
+    a.framer-nnkAO[data-cv-side="below"]{border-radius:24px 24px 0 0!important}
+    a.framer-nnkAO[data-cv-side="above"]{border-radius:0 0 24px 24px!important}
+    a.framer-nnkAO[data-cv-side]::before{display:none!important}
     #resume-options[hidden]{display:none!important}
     #resume-options>a,#resume-options>span{display:flex;align-items:center;justify-content:center;padding:0 14px;height:41px;text-decoration:none;color:inherit;font:inherit}
     #resume-options>a:hover,#resume-options>a:focus-visible{background:#0001;outline:none}
@@ -36,8 +42,8 @@
   let motion;
   function slide(open) {
     const above = panel.dataset.side === 'above';
-    const folded = {clipPath:above?'inset(100% 0 0 0 round 20px)':'inset(0 0 100% 0 round 20px)',transform:'translateY('+(above?12:-12)+'px)'};
-    const full = {clipPath:'inset(0 0 0 0 round 20px)',transform:'translateY(0)'};
+    const folded = {clipPath:above?'inset(100% 0 0 0)':'inset(0 0 100% 0)',transform:'translateY('+(above?1:-1)+'px)'};
+    const full = {clipPath:'inset(0 0 0 0)',transform:'translateY(0)'};
     const from = motion ? {clipPath:getComputedStyle(panel).clipPath,transform:getComputedStyle(panel).transform} : open?folded:full;
     motion?.cancel();
     panel.style.pointerEvents = open?'auto':'none';
@@ -50,6 +56,7 @@
   function close(restore=false) {
     if (!trigger) return;
     slide(false);
+    delete trigger.dataset.cvSide;
     trigger.setAttribute('aria-expanded','false');
     if (restore) trigger.focus({preventScroll:true});
     trigger = null;
@@ -61,8 +68,9 @@
     panel.style.width = Math.min(r.width,innerWidth-24)+'px';
     const h = panel.offsetHeight;
     panel.style.left = Math.max(12,Math.min(innerWidth-panel.offsetWidth-12,r.left))+'px';
-    const y = r.bottom+h+16 <= innerHeight ? r.bottom+4 : r.top-h-4;
+    const y = r.bottom+h+16 <= innerHeight ? r.bottom-1 : r.top-h+1;
     panel.dataset.side = y < r.top ? "above" : "below";
+    trigger.dataset.cvSide = panel.dataset.side;
     panel.style.top = Math.max(12,Math.min(innerHeight-h-12,y))+'px';
   }
   function toggle(link,keyboard) {
