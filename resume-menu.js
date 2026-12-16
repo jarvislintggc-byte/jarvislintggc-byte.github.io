@@ -5,7 +5,7 @@
   panel.hidden = true;
   panel.setAttribute('role','group');
   panel.innerHTML = `
-    <a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf" download>English</a>
+    <a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a" download>English</a>
     <a lang="zh-Hant" href="/assets/resume/CV_Jarvis_Lin_CN.pdf" download>中文</a>
     <a lang="ja" href="/assets/resume/CV_Jarvis_Lin_JP.pdf" download>日本語</a>`;
   const css = document.createElement('style');
