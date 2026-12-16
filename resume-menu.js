@@ -10,13 +10,21 @@
     <span aria-disabled="true"><b lang="ja">日本語</b></span>`;
   const css = document.createElement('style');
   css.textContent = `
-    #resume-options{position:fixed;z-index:2147483646;box-sizing:border-box;padding:3px 0;border:1.5px solid #111;border-radius:20px;background:var(--token-82178dec-395c-411b-b8b1-3ba67b8138b1,#ffb800);color:#080808;font:700 15px/1.25 system-ui,sans-serif;overflow:hidden;max-height:calc(100dvh - 24px)}
-    #resume-options[data-side="below"]{border-radius:0 0 24px 24px;border-top:0}
-    #resume-options[data-side="above"]{border-radius:24px 24px 0 0;border-bottom:0}
-    a.framer-nnkAO[data-cv-side]{background:#ffb800!important;outline:none!important;box-shadow:inset 0 0 0 1px #111!important}
-    a.framer-nnkAO[data-cv-side="below"]{border-radius:24px 24px 0 0!important}
-    a.framer-nnkAO[data-cv-side="above"]{border-radius:0 0 24px 24px!important}
-    a.framer-nnkAO[data-cv-side]::before{display:none!important}
+    [data-cv-host],[data-framer-name="Download CV Button Container"]{overflow:visible!important}
+    [data-cv-host]{isolation:isolate}
+    a.framer-nnkAO[aria-controls="resume-options"]{position:relative;z-index:1;background:#ffb800!important;border-radius:999px!important;outline:none!important;box-shadow:inset 0 0 0 1px #111!important;-webkit-tap-highlight-color:transparent}
+    a.framer-nnkAO[aria-controls="resume-options"]:focus-visible{text-decoration:underline!important;text-underline-offset:3px}
+    a.framer-nnkAO.framer-v-r4zcmg[aria-controls="resume-options"] .framer-fiitsn{top:-50px!important;transition:none!important}
+    a.framer-nnkAO[data-cv-active]{background:transparent!important;box-shadow:none!important}
+    #resume-options{position:absolute;top:0;right:0;width:100%;height:var(--cap);box-sizing:border-box;border-radius:24px;background:#ffb800;color:#080808;font:700 15px/1.25 system-ui,sans-serif;overflow:hidden;pointer-events:none;transition:height 300ms cubic-bezier(.35,0,.2,1)}
+    #resume-options::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #111;border-radius:inherit;pointer-events:none}
+    #resume-options[data-open]{height:calc(var(--cap) + 129px);pointer-events:auto}
+    #resume-options[data-side="above"]{top:auto;bottom:0}
+    #resume-options>a:first-child{margin-top:calc(var(--cap) + 3px)}
+    #resume-options[data-side="above"]>a:first-child{margin-top:3px}
+    #resume-options>a,#resume-options>span{opacity:0;transition:opacity .26s ease-in}
+    #resume-options[data-open]>a,#resume-options[data-open]>span{opacity:1;transition-timing-function:ease-out}
+    @media(prefers-reduced-motion:reduce){#resume-options,#resume-options>*{transition:none!important}}
     #resume-options[hidden]{display:none!important}
     #resume-options>a,#resume-options>span{display:flex;align-items:center;justify-content:center;padding:0 14px;height:41px;text-decoration:none;color:inherit;font:inherit}
     #resume-options>a:hover,#resume-options>a:focus-visible{background:#0001;outline:none}
@@ -39,53 +47,57 @@
   }
   prepare();
   new MutationObserver(prepare).observe(document.body,{childList:true,subtree:true});
-  let motion;
-  function slide(open) {
-    const above = panel.dataset.side === 'above';
-    const folded = {clipPath:above?'inset(100% 0 0 0)':'inset(0 0 100% 0)',transform:'translateY('+(above?1:-1)+'px)'};
-    const full = {clipPath:'inset(0 0 0 0)',transform:'translateY(0)'};
-    const from = motion ? {clipPath:getComputedStyle(panel).clipPath,transform:getComputedStyle(panel).transform} : open?folded:full;
-    motion?.cancel();
-    panel.style.pointerEvents = open?'auto':'none';
-    motion = panel.animate([from,open?full:folded],{
-      duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:open?290:190,
-      easing:open?'cubic-bezier(.2,.75,.25,1)':'ease-in'
-    });
-    motion.onfinish=()=>{if(!open) panel.hidden=true;motion=null;};
+  let owner;
+  function finish() {
+    if (trigger || !owner) return;
+    owner.removeAttribute('data-cv-active');
+    owner = null;
+    panel.hidden = true;
   }
+  panel.addEventListener('transitionend',e=>{
+    if (e.target===panel && e.propertyName==='height') finish();
+  });
   function close(restore=false) {
     if (!trigger) return;
-    slide(false);
-    delete trigger.dataset.cvSide;
     trigger.setAttribute('aria-expanded','false');
     if (restore) trigger.focus({preventScroll:true});
     trigger = null;
+    panel.inert = true;
+    panel.removeAttribute('data-open');
+    if (!panel.getAnimations().length) finish();
   }
   function position() {
-    if (!trigger) return;
-    const r = trigger.getBoundingClientRect();
-    if (!r.width || r.bottom < 0 || r.top > innerHeight) return close();
-    panel.style.width = Math.min(r.width,innerWidth-24)+'px';
-    const h = panel.offsetHeight;
-    panel.style.left = Math.max(12,Math.min(innerWidth-panel.offsetWidth-12,r.left))+'px';
-    const y = r.bottom+h+16 <= innerHeight ? r.bottom-1 : r.top-h+1;
-    panel.dataset.side = y < r.top ? "above" : "below";
-    trigger.dataset.cvSide = panel.dataset.side;
-    panel.style.top = Math.max(12,Math.min(innerHeight-h-12,y))+'px';
+    if (!owner) return;
+    const r = owner.getBoundingClientRect();
+    if (!r.width || r.bottom < 0 || r.top > innerHeight) { close(); finish(); return; }
+    panel.style.setProperty('--cap',owner.offsetHeight+'px');
+  }
+  function expand(link) {
+    const host = link.closest('.framer-2k6xga-container') || link.parentElement;
+    host.setAttribute('data-cv-host','');
+    if(panel.parentElement!==host) host.append(panel);
+    owner = link;
+    link.setAttribute('data-cv-active','');
+    panel.inert = false;
+    panel.hidden = false;
+    const rect=link.getBoundingClientRect();
+    panel.dataset.side = rect.bottom+135>innerHeight && rect.top>135 ? 'above':'below';
+    position();
+    void panel.offsetHeight;
+    panel.setAttribute('data-open','');
   }
   function toggle(link,keyboard) {
     const same = trigger === link;
     close();
     if (same) return;
+    if (owner && owner!==link) finish();
     trigger = link;
     const label = link.querySelector('p');
     if (label) panel.style.fontFamily = getComputedStyle(label).fontFamily;
     const lang = document.documentElement.lang.split('-')[0];
     panel.setAttribute('aria-label',({ja:'履歴書の言語',zh:'履歷語言'})[lang] || 'Résumé language');
     trigger.setAttribute('aria-expanded','true');
-    panel.hidden = false;
-    position();
-    if (trigger) slide(true);
+    expand(link);
     if (keyboard) panel.querySelector('a').focus({preventScroll:true});
   }
   window.addEventListener('click', e=>{
