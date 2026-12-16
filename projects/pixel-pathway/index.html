@@ -209,7 +209,7 @@
     
     <!-- End of headEnd -->
 	
-<link rel="icon" href="/assets/brand/favicon.svg"><script defer src="/analytics.js"></script></head>
+<link rel="icon" href="/assets/brand/favicon.svg"><script defer src="/analytics.js"></script><script defer src="/resume-menu.js"></script></head>
 <body>
 	
 	<!-- Start of bodyStart -->
@@ -1622,8 +1622,14 @@ a[data-apex-article].apex-tilt-photo {
         }
       }
       for (const link of main.querySelectorAll('a.framer-nnkAO')) {
-        const file = locale === 'ja' ? 'CV_Jarvis_Lin_Japanese.pdf' : 'CV_Jarvis_Lin.pdf';
-        link.href = 'https://jarvislintggc-byte.github.io/assets/resume/' + file;
+        const file = locale === 'zh-Hant' ? 'CV_Jarvis_Lin_CN.pdf' : 'CV_Jarvis_Lin_EN.pdf';
+        const url = '/assets/resume/' + file;
+        if (link.getAttribute('href') !== url) link.setAttribute('href', url);
+        if (!link.hasAttribute('aria-controls')) {
+          link.setAttribute('aria-controls','resume-options');
+          link.setAttribute('aria-expanded','false');
+          link.setAttribute('role','button');
+        }
       }
       if (location.pathname === '/') updateHome(main);
       else {

@@ -30,11 +30,12 @@
   function updateCvDownloads(){
     document.querySelectorAll('.jarvis-cv button[disabled]').forEach(button=>{
       const link=document.createElement('a');
-      const japanese=button.lang==='ja';
-      link.href=japanese?'/assets/resume/CV_Jarvis_Lin_Japanese.pdf?v=20261113-r2':'/assets/resume/CV_Jarvis_Lin.pdf?v=20261204';
-      link.download=japanese?'Jarvis_Lin_CV_Japanese.pdf':'Jarvis_Lin_CV_English.pdf';link.type='application/pdf';link.hreflang=japanese?'ja':'en';
+      if(button.lang==='ja') return;
+      const cn=button.lang.startsWith('zh');
+      link.href='/assets/resume/CV_Jarvis_Lin_'+(cn?'CN':'EN')+'.pdf';
+      link.download='';link.type='application/pdf';link.hreflang=button.lang;
       link.lang=button.lang;link.append(document.createTextNode(button.firstChild.textContent.trim()));
-      const note=document.createElement('small');note.textContent=japanese?'日本語 PDF':'English PDF';link.append(note);
+      const note=document.createElement('small');note.textContent=cn?'中文 PDF':'English PDF';link.append(note);
       button.replaceWith(link);
     });
   }
