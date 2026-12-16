@@ -50,7 +50,7 @@
     "height": 852
   },
   {
-    "file": "ayt-brand-identity.png",
+    "file": "ayt-brand-identity-clean.png",
     "document": "大學經歷.docx",
     "embeddedFile": "word/media/image13.png",
     "sha256": "2f7a4e9f29d229f4ca1ebbadc1b7dace9130cb92a166770d8c19d1e79c305012",
@@ -307,7 +307,7 @@
     "usage": "card-cover"
   },
   {
-    "file": "cover-ayt.png",
+    "file": "cover-ayt-clean.png",
     "source": "Owner-designated entrepreneurship card cover",
     "attachmentOrder": 4,
     "attachmentFilename": "codex-clipboard-f91ad48f-2286-4cd3-8bf3-94cb4ea34132.png",

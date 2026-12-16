@@ -7,7 +7,7 @@
   panel.innerHTML = `
     <a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf" download>English</a>
     <a lang="zh-Hant" href="/assets/resume/CV_Jarvis_Lin_CN.pdf" download>中文</a>
-    <span aria-disabled="true"><b lang="ja">日本語</b></span>`;
+    <a lang="ja" href="/assets/resume/CV_Jarvis_Lin_JP.pdf" download>日本語</a>`;
   const css = document.createElement('style');
   css.textContent = `
     [data-cv-host],[data-framer-name="Download CV Button Container"]{overflow:visible!important}
@@ -142,7 +142,7 @@
     } else if (panel.contains(e.target) && ['ArrowUp','ArrowDown'].includes(e.key)) {
       e.preventDefault();
       const items = [...panel.querySelectorAll('a')];
-      items[(items.indexOf(e.target)+1)%2].focus();
+      items[(items.indexOf(e.target)+(e.key==='ArrowUp'?-1:1)+items.length)%items.length].focus();
     }
   });
   document.addEventListener('focusin',e=>{
