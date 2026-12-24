@@ -1,1 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Jarvis Lin | Portfolio</title><meta name="robots" content="noindex"><link rel="canonical" href="https://jarvislintggc-byte.github.io/?lang=en#section-2"><script>location.replace("/?lang=en#section-2")</script><meta http-equiv="refresh" content="0;url=/?lang=en#section-2"></head><body><a href="/?lang=en#section-2">Jarvis Lin | Portfolio</a></body></html>
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Jarvis Lin</title><script>
+ const query=new URLSearchParams(location.search)
+ const paths={"en":"/#story","zh-Hant":"/zh/#story","ja":"/ja/#story"}
+ const lang=query.get('lang')
+ let target=paths[Object.hasOwn(paths,lang)?lang:"en"]
+ const article=query.get('article')
+ if(["arizona-chip-journey","arizona-innovation-map","ecosystem-study","industry-learning","moses-lake-capstone","yuki-personal-pc-studio","alt","mrs-angel","taiwan-devil-chicken","crispy-chicken-tomato-kokushikan","yan-jian-yu-cha","part-time-experiences","verdeclean-tsmc-rfp-translation","arizona-networking-memoir","milk-tea-supply-chain","black-smith-case-study","on-running","cosic-inventory-control","fleet-carbon-profitability","pelican-stores","tony-chocolonely"].includes(article)) target=target.split('/projects/')[0]+'/projects/'+article+'/'
+ location.replace(target)</script><a href="/#story">Jarvis Lin ↗</a>

@@ -1,10 +1,21 @@
+(()=>{const articles={"arizona-chip-journey":{"title":"亞利桑那晶片之旅","event":"點閱文章_亞利桑那晶片之旅"},"arizona-innovation-map":{"title":"亞利桑那創新地圖","event":"點閱文章_亞利桑那創新地圖"},"ecosystem-study":{"title":"產業生態系研究","event":"點閱文章_產業生態系研究"},"industry-learning":{"title":"產業學習","event":"點閱文章_產業學習"},"moses-lake-capstone":{"title":"Moses Lake Capstone 專案","event":"點閱文章_Moses_Lake_Capstone_專案"},"yuki-personal-pc-studio":{"title":"Yuki Personal PC Studio","event":"點閱文章_Yuki_Personal_PC_Studio"},"alt":{"title":"AYT","event":"點閱文章_AYT"},"mrs-angel":{"title":"Mrs.Angel 台灣珍珠奶茶專賣店","event":"點閱文章_Mrs_Angel_台灣珍珠奶茶專賣店"},"taiwan-devil-chicken":{"title":"台灣惡魔雞排經堂店","event":"點閱文章_台灣惡魔雞排經堂店"},"crispy-chicken-tomato-kokushikan":{"title":"CRISPY CHICKEN n' TOMATO｜國士館大學店","event":"點閱文章_CRISPY_CHICKEN_n_TOMATO_國士館大學店"},"yan-jian-yu-cha":{"title":"妍見語茶","event":"點閱文章_妍見語茶"},"part-time-experiences":{"title":"餐飲打工與家教經歷","event":"點閱文章_餐飲打工與家教經歷"},"verdeclean-tsmc-rfp-translation":{"title":"與 VerdeClean 台積電 AZ 廠的 RFP 翻譯合作","event":"點閱文章_與_VerdeClean_台積電_AZ_廠的_RFP_翻譯合作"},"arizona-networking-memoir":{"title":"Arizona networking 回憶錄","event":"點閱文章_Arizona_networking_回憶錄"},"milk-tea-supply-chain":{"title":"奶茶店供應鏈","event":"點閱文章_奶茶店供應鏈"},"black-smith-case-study":{"title":"Black Smith 個案研究","event":"點閱文章_Black_Smith_個案研究"},"on-running":{"title":"On Running 專案","event":"點閱文章_On_Running_專案"},"cosic-inventory-control":{"title":"Cosic 庫存控制與實際產業研究","event":"點閱文章_Cosic_庫存控制與實際產業研究"},"fleet-carbon-profitability":{"title":"CMA CGM","event":"點閱文章_CMA_CGM"},"pelican-stores":{"title":"Pelican Stores","event":"點閱文章_Pelican_Stores"},"tony-chocolonely":{"title":"Tony Chocolonely","event":"點閱文章_Tony_Chocolonely"}};
 (() => {
   if (window.__jarvisGA4 || location.hostname !== 'jarvislintggc-byte.github.io') return;
+  const portfolio = JSON.parse(document.getElementById('portfolio-data')?.textContent || 'null');
+  const isMap = location.pathname.startsWith('/tools/phoenix-map/');
+  const requested = new URLSearchParams(location.search).get('lang');
+  if (portfolio && requested && requested !== portfolio.locale &&
+      [...document.querySelectorAll('link[hreflang]')].some(a => a.hreflang === requested)) return;
+  const group = isMap ? '3D 地圖' : portfolio?.active ? '文章' : '首頁';
+  const title = isMap ? '鳳凰城創新地圖' : articles[portfolio?.activeId]?.title || '作品集首頁';
+  const pageTitle = group + '｜' + title;
   window.__jarvisGA4 = true;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
   window.gtag('config', 'G-DEMTM27END', {
+    page_title: pageTitle,
+    content_group: group,
     allow_google_signals: false,
     allow_ad_personalization_signals: false
   });
@@ -12,6 +23,39 @@
   tag.async = true;
   tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-DEMTM27END';
   document.head.appendChild(tag);
+
+  // Use readable names for new actions. A click is not proof of a completed download or message.
+  const clicked = link => {
+    const id = link.dataset.apexArticle;
+    const item = articles[id];
+    if (!item?.event) return;
+    window.gtag('event',item.event,{
+      content_id:id, content_name:item.title,
+      placement:portfolio?.activeId ? '相關文章' : '首頁', source_title:title
+    });
+  };
+  document.addEventListener('portfolio:article',event=>clicked(event.detail));
+  function handleClick(event) {
+    const link = event.target.closest?.('a[href]');
+    if (!link) return;
+    const send = name => window.gtag('event', name, {content_name:title});
+    if (link.matches('#resume-options a[download]')) {
+      const cv = {en:'CV_English','zh-Hant':'CV_中文',ja:'CV_日本語'}[link.lang];
+      if (cv) send(cv);
+    } else if (link.matches('#apex-dock-language a[hreflang]')) {
+      if (link.hreflang !== document.documentElement.lang) send('切換語言');
+    } else if (link.matches('a[data-apex-article]')) {
+      clicked(link);
+    } else if (link.pathname === '/tools/phoenix-map/') {
+      send('點選鳳凰城地圖');
+    } else if (link.matches('.apex-project-action')) {
+      send('點選作品外部連結');
+    } else if (link.protocol === 'mailto:') send('點選電子郵件');
+    else if (link.protocol === 'tel:') send('點選電話');
+    else if (/(^|\.)linkedin\.com$/i.test(link.hostname)) send('點選LinkedIn');
+  }
+  document.addEventListener('click',handleClick,true);
+  document.addEventListener('auxclick',event=>{if(event.button===1)handleClick(event)},true);
 })();
 
 // Track the existing article reader and photo viewer without changing page_view totals.
@@ -20,7 +64,6 @@
   window.__portfolioEvents = true;
   const query = selector => document.querySelector(selector);
   const emit = (name, params) => window.gtag('event', name, params);
-  const language = element => (element?.closest('[lang]')?.lang || document.documentElement.lang || 'en').slice(0, 12);
   let article, photo, pageKey, frame, lastInput = performance.now();
   const clock = () => performance.now();
 
@@ -54,11 +97,10 @@
     const section = query('#apex-full-article[data-article]');
     const story = query('#home-reflection[open]');
     const reader = story?.querySelector('article') || section?.querySelector('.apex-article-body:not([hidden])');
-    const lang = language(story?.querySelector('article') || section);
     const id = story ? 'home-reflection' : section?.dataset.article;
-    const name = story ? story.getAttribute('aria-label') : document.title.replace(/\s*\| Jarvis Lin$/, '');
-    const data = {content_name: (id ? name || id : 'Home').slice(0,100), content_language: lang, content_id: id || 'home'};
-    const key = id ? id + ':' + lang : '';
+    const name = story ? '我的故事' : articles[id]?.title || '作品集首頁';
+    const data = {content_name: name, content_id: id || 'home'};
+    const key = id || '';
     if (!story && key !== pageKey) {
       pageKey = key;
       if (key) emit('article_view', data);
@@ -73,17 +115,17 @@
         emit('article_open', data);
       }
     }
-    const viewer = query('dialog.apex-photo-viewer[open]');
+    const viewer = query('dialog.apex-photo-viewer[open], photo-strip dialog[open]');
+    const number = viewer?.dataset.photoNumber;
     const image = viewer?.querySelector('img');
     const src = image?.getAttribute('src');
-    const path = src ? new URL(src, location.href).pathname : '';
+    const path = number ? 'strip/' + number : src ? new URL(src, location.href).pathname : '';
     if ((photo?.path || '') !== path || (photo && photo.viewer !== viewer)) {
       flush(photo);
       photo = null;
       if (path) {
-        const filename = path.split('/').pop();
-        const label = (image.alt || '').trim().slice(0,45);
-        const info = {...data, photo_name: (label ? label + ' · ' : '') + filename.slice(-50)};
+        const position = viewer.querySelector('output')?.textContent.split('/')[0];
+        const info = {...data, photo_name: number ? 'Nº ' + number : '文章照片 ' + (position || '')};
         photo = {path, viewer, data:info, kind:'photo', ms:0};
         emit('photo_view', info);
       }
@@ -97,7 +139,7 @@
       for (const level of [25,50,75,100]) {
         if (level > article.depth && percent >= level) {
           article.depth = level;
-          emit('article_depth_' + level, article.data);
+          emit('article_depth_' + level, {...article.data, reading_percent:level});
         }
       }
     }
@@ -125,8 +167,10 @@
   window.addEventListener('pageshow', resume);
   window.addEventListener('resize', schedule);
   new MutationObserver(schedule).observe(document.body, {
-    subtree:true, childList:true, attributes:true, attributeFilter:['open','hidden','data-article','lang','src']
+    subtree:true, childList:true, attributes:true, attributeFilter:['open','hidden','data-article','lang','src','data-photo-number']
   });
   setInterval(schedule, 2000);
   schedule();
+})();
+
 })();
