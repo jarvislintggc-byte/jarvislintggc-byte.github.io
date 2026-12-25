@@ -225,6 +225,7 @@
     entranceFrame = requestAnimationFrame(waitForDock);
   }
 
+  const dockGlass = document.getElementById('dock-glass');
   function updateDock(main) {
     const home = !activeId;
     control.classList.toggle('apex-article-language', !home);
@@ -241,9 +242,20 @@
       const style = getComputedStyle(wrapper);
       const shift = parseFloat(style.translate) || 0;
       followDockEntrance(wrapper);
-      const right = wrapper.offsetLeft + wrapper.offsetWidth / 2 + shift;
+      // Use the layout box, independent of the animated translateY.
+      const width = wrapper.offsetWidth;
+      const height = wrapper.offsetHeight;
+      const bottom = style.bottom;
+      const right = wrapper.offsetLeft + width / 2 + shift;
+      if (dockGlass) {
+        dockGlass.style.left = (right - width) + 'px';
+        dockGlass.style.bottom = bottom;
+        dockGlass.style.width = width + 'px';
+        dockGlass.style.height = height + 'px';
+        dockGlass.hidden = false;
+      }
       control.style.setProperty('--dock-language-left', Math.min(right + 6, document.documentElement.clientWidth - control.offsetWidth - 4) + 'px');
-      control.style.setProperty('--dock-language-bottom', parseFloat(style.bottom) + wrapper.offsetHeight / 2 + 'px');
+      control.style.setProperty('--dock-language-bottom', parseFloat(bottom) + height / 2 + 'px');
       // The selected desktop item loses its href while Framer switches variants.
       dock.querySelectorAll('a').forEach((link, index) => {
         if (sectionNames[index] && link.getAttribute('aria-label') !== sectionNames[index]) link.setAttribute('aria-label', sectionNames[index]);
