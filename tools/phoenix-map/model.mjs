@@ -1,53 +1,23 @@
+import {statuses,statusCounts} from './status.mjs';
 export const SEGMENTS = {
   manufacturing_packaging:'製造與封裝', materials_chemicals_gases:'材料、化學品與氣體',
   equipment_automation_process_support:'設備與製程支援', specialty_manufacturing:'特殊製造',
   components:'零組件', fab_engineering_facilities:'廠務與工程',
   components_modules_distribution:'零組件、模組與通路',specialized_logistics_hazmat:'特殊物流與危險品運輸'
 };
-export const STATUS = {background:'企業背景',closed:'已歇業',former_site:'歷史據點',opened:'已開設',operating:'營運中',facility:'設施據點',delayed:'延後／調整',announced:'已宣布',construction:'建設中',groundbreaking:'已動土',land_acquired_delayed:'已購地／進度延後',open:'營業中',temporarily_closed:'暫停營業',registered_only:'法人已成立',evaluating:'評估中'};
 export const segmentLabel=value=>SEGMENTS[value]||'其他產業';
-export const statusLabel=value=>STATUS[value]||'其他狀態';
 export const LAYERS = {all:'全部據點',supply:'半導體',japan:'日商',commerce:'商業',institutions:'機構與校園'};
 export const COLORS = {supply:'#315e55',commerce:'#9dc3b2',institutions:'#9dbbdc'};
 export function validPosition(lat,lng) {
   return typeof lat==='number'&&typeof lng==='number'&&Number.isFinite(lat)&&Number.isFinite(lng)&&Math.abs(lat)<=90&&Math.abs(lng)<=180;
 }
-export function sourceLink(value) {
-  if(typeof value!=='string') return null;
-  const match=value.trim().match(/^https?:\/\/[^\s]+/i);
-  if(!match) return null;
-  try { const url=new URL(match[0]); return {url:url.href,label:value.slice(match[0].length).replace(/^[\s—–-]+/,'')||url.hostname}; } catch { return null; }
+const searchable=value=>String(value||'').normalize('NFKC').toLowerCase().trim();
+const texts=value=>value&&typeof value==='object'?Object.values(value):[value];
+export function searchText(row){
+  const events=(row.events||[]).flatMap(({date,zh,en,ja})=>[date==='listing'?'':date,zh,en,ja]);
+  return searchable([row.id,...texts(row.name),row.city,...texts(row.address),
+    ...texts(row.description),row.aliases,row.japanese?'日商 日系 日本企業 日本半導體 Japanese Japan':'',...events].join(' '));
 }
-export function normalizeSeed(seed) {
-  const records=[];
-  function add(rows,kind,layer) {
-    for(const [index,row] of (rows||[]).entries()) {
-      const links=[...(row.sources||[]),row.source_url,row.basic_profile?.website].filter(Boolean).map(sourceLink).filter(Boolean);
-      records.push({id:`${kind}:${row.company_id||row.id||index}`, name:row.name||row.brand||'未命名據點',
-        layer,segment:row.primary_segment||'',status:row.status||row.store_status||'',
-        city:row.location||row.district||'',address:row.basic_profile?.address||row.address||'',
-        position:validPosition(row.lat,row.lng)?[row.lng,row.lat]:null,
-
-        description:row.detail_zh||'',
-        sources:links.filter((v,i,a)=>a.findIndex(x=>x.url===v.url)===i)});
-    }
-  }
-  add(seed.semiconductor_layer?.companies,'co','supply');
-  add(seed.anchors,'anchor','commerce');add(seed.taiwan_brands,'brand','commerce');
-  add(seed.institutions?.asu_campuses,'asu','institutions');
-  add(seed.institutions?.government_offices,'gov','institutions');
-  add(seed.institutions?.ecosystem_venues,'venue','institutions');
-  return records;
-}
-export function applyExpansion(records,{additions,updates}) {
-  function merge(record,fields) {
-    return {...record,...fields,sources:[...(fields.sources||[]).map(sourceLink).filter(Boolean),...record.sources]
-      .filter((source,index,all)=>all.findIndex(item=>item.url===source.url)===index)};
-  }
-  return records.map(record=>updates[record.id]?merge(record,updates[record.id]):record)
-    .concat(additions.map(fields=>merge({sources:[],position:null},fields)));
-}
-const searchable=value=>String(value||'').normalize('NFKC').toLocaleLowerCase().trim();
 export function campusDistanceKm(origin, point) {
   const rad = Math.PI / 180;
   const halfAngle = delta => Math.sin(delta * rad / 2) ** 2;
@@ -57,30 +27,53 @@ export function campusDistanceKm(origin, point) {
 export function isCasaQuery(query){
   return ['casa grande','卡薩格蘭德'].includes(searchable(query));
 }
-export function filterRecords(rows,{query='',layer='all',status='all',segment='all',nearCampus=false}={}) {
+
+function matchesStatus(row,status){
+  return status==='all'||statuses[row.status]?.group===status;
+}
+
+export function filterRecords(rows,{query='',layer='all',status='all',segment='all',nearCampus=false}={},index){
   const q=searchable(query);
   const cityOnly=isCasaQuery(q);
-  // A short company code such as TOK would otherwise match every mention of Tokyo.
+  // Match short company codes as words, not prefixes of names like Tokyo.
   const code = ['tok','tel','jx'].includes(q) ? new RegExp('\\b'+q+'\\b','i') : null;
-  function matches(row) {
+  function matches(row){
     if(cityOnly)return row.city==='Casa Grande';
     if(!q)return true;
-    const terms=searchable([row.name,row.city,row.address,row.description,row.aliases].join(' '));
+    const terms=index?.get(row)??searchText(row);
     return code ? code.test(terms) : terms.includes(q);
   }
-  const filtered = rows.filter(r=>(layer==='all'||r.layer===layer||(layer==='japan'&&r.japanese))&&(status==='all'||r.status===status)&&
-    (segment==='all'||r.segment===segment)&&matches(r));
+  const filtered=rows.filter(r=>(layer==='all'||r.layer===layer||(layer==='japan'&&r.japanese))&&
+    matchesStatus(r,status)&&(segment==='all'||r.segment===segment)&&matches(r));
   if(layer==='japan')filtered.sort((a,b)=>Number(b.id.startsWith('jp:'))-Number(a.id.startsWith('jp:')));
-  if (!nearCampus) return filtered;
-  const campus = rows.find(r=>r.id==='co:tsmc');
-  if (!campus?.position) return [];
-  return filtered.filter(r=>r.position && r!==campus && (r.layer==='supply' || r.id.startsWith('asu:')))
+  if(!nearCampus)return filtered;
+  const campus=rows.find(r=>r.id==='co:tsmc');
+  if(!campus?.position)return [];
+  return filtered.filter(r=>r.position && r!==campus && (r.layer==='supply'||r.id.startsWith('asu:')))
     .sort((a,b)=>campusDistanceKm(campus.position,a.position)-campusDistanceKm(campus.position,b.position));
 }
 export class ExplorerState {
-  constructor(records) {this.records=records;this.filters={query:'',layer:'all',status:'all',segment:'all'};this.selectedId=null;this.touring=false;this.tourIds=[];this.tourIndex=0;}
-  get visible(){return filterRecords(this.records,this.filters);}
-  setFilters(next){this.stopTour();Object.assign(this.filters,next);if(!this.visible.some(r=>r.id===this.selectedId))this.selectedId=null;}
+  constructor(records){
+    this.records=records;
+    this.index=new Map(records.map(r=>[r,searchText(r)]));
+    this.filters={query:'',layer:'all',status:'all',segment:'all'};
+    this.selectedId=null;
+    this.setFilters({});
+  }
+  setFilters(next){
+    this.stopTour();
+    // Compute counts before filtering by status so alternative choices stay available.
+    const refresh=!this.candidates||Object.keys(next).some(k=>k!=='status'&&next[k]!==this.filters[k]);
+    Object.assign(this.filters,next);
+    if(refresh){
+      this.candidates=filterRecords(this.records,{...this.filters,status:'all'},this.index);
+      this.counts=statusCounts(this.candidates);
+    }
+    if(!this.counts[this.filters.status])this.filters.status='all';
+    this.visible=this.filters.status==='all'?this.candidates:
+      this.candidates.filter(r=>matchesStatus(r,this.filters.status));
+    if(this.selectedId&&!this.visible.some(r=>r.id===this.selectedId))this.selectedId=null;
+  }
   select(id){const row=this.visible.find(r=>r.id===id);if(!row)return null;this.selectedId=id;return row;}
   startTour(){this.tourIds=this.visible.filter(r=>r.position).map(r=>r.id);this.tourIndex=0;this.touring=this.tourIds.length>0;return this.touring;}
   stopTour(){this.touring=false;this.tourIds=[];this.tourIndex=0;}

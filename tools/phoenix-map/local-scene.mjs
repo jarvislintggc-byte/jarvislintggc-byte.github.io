@@ -1,10 +1,10 @@
-import {t,local} from './language.mjs';
+import {t,local} from './language.mjs?v=catalog-1';
 import * as THREE from './vendor/three.module.js';
 import {OrbitControls} from './vendor/addons/controls/OrbitControls.js';
 import {buildRealCity} from './real-city.mjs?v=islands-5';
 import {project,placePins,displayZ,CASA_SHIFT} from './city-model.mjs?v=islands-5';
 import {CITIES,MOUNTAINS,AIRPORT} from './city-data.mjs';
-import {COLORS} from './model.mjs?v=islands-5';
+import {COLORS} from './model.mjs?v=catalog-1';
 const casaGrande={id:'casa-grande',name:'卡薩格蘭德',en:'CASA GRANDE',position:[-111.75,32.885]};
 const pinColors = {...COLORS, commerce:'#b77b31', institutions:'#517b99'};
 import {createCityCamera,createFlight,sampleFlight,MODEL_VIEW} from './camera-motion.mjs';

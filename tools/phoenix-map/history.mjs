@@ -1,12 +1,3 @@
-import industry from './history-industry.mjs';
-import expansion from './history-expansion.mjs';
-import projects from './history-projects.mjs';
-import community from './history-local.mjs';
-
-import {japanHistories} from './japan.mjs';
-
-export const histories = {...japanHistories, ...industry, ...expansion, ...projects, ...community};
-
 // Preserve the document path, substantive query parameters and deep links.
 export function sourceKey(href) {
   const url=new URL(href);
@@ -37,7 +28,7 @@ function sourceLabel(url,date,local){
 
 // Dates use YYYY, YYYY-MM or YYYY-MM-DD. Keep undated listings below dated events.
 export function newestFirst(events) {
-  return events.slice().sort(([a],[b])=>{
+  return events.slice().sort(({date:a},{date:b})=>{
     if(a===b)return 0;
     if(a==='listing')return 1;
     if(b==='listing')return -1;
@@ -52,9 +43,9 @@ export function renderHistory(root, node, events, local) {
   const list=node('dl');
   const cited=new Map();
   const ordered=newestFirst(events);
-  const keys=ordered.map(e=>sourceKey(e[4]));
+  const keys=ordered.map(e=>sourceKey(e.source));
   const shared=new Set(keys.filter((key,i)=>keys.indexOf(key)!==i));
-  for (const [date,zh,en,ja,href] of ordered) {
+  for (const {date,zh,en,ja,source:href} of ordered) {
     const label=date==='listing' ? local('據點資料（未註日期）','Undated listing','拠点情報（日付記載なし）') : date;
     const entry=node('dd',local(zh,en,ja));
     const dateRow=node('dt',label,'event-date');

@@ -1,12 +1,11 @@
-import {renderPhotos} from './photos.mjs?v=sites-1';
-import {histories,renderHistory} from './history.mjs?v=sites-2';
-import {copy} from './map-copy.mjs';
-import {t,local} from './language.mjs';
-import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,LAYERS,COLORS} from './model.mjs?v=japan-1';
-import {mapExpansion} from './map-expansion.mjs';
-import {PhoenixScene} from './local-scene.mjs?v=review-1';
-import {campusDistanceKm} from './model.mjs?v=japan-1';
-import {renderCampus} from './campus.mjs?v=sites-2';
+import {renderPhotos} from './photos.mjs?v=catalog-1';
+import {renderHistory} from './history.mjs?v=catalog-1';
+import {renderCampus} from './campus.mjs?v=catalog-1';
+import {t,local} from './language.mjs?v=catalog-1';
+import {records,byId,latestMonth} from './catalog.mjs';
+import {allStatuses,groups,statuses} from './status.mjs';
+import {isCasaQuery,ExplorerState,segmentLabel,LAYERS,COLORS,campusDistanceKm} from './model.mjs?v=catalog-1';
+import {PhoenixScene} from './local-scene.mjs?v=catalog-1';
 const $=id=>document.getElementById(id);
 let state,scene,lastTrigger,listView;
 let sceneGeneration=0;
@@ -30,7 +29,16 @@ function setExplorer(open,focus=false){
   if(open)updateResizeValue();
   if(focus)(open?$('search'):document.querySelector('[data-layer][aria-pressed=true]')).focus();
 }
+function renderStatusOptions(){
+  const select=$('status');
+  const options=[['all',allStatuses],...Object.entries(groups)]
+    .filter(([key])=>key==='all'||state.counts[key])
+    .map(([key,label])=>new Option(t(label)+' ('+state.counts[key]+')',key));
+  select.replaceChildren(...options);
+  select.value=state.filters.status;
+}
 function renderList(){
+  renderStatusOptions();
   const visible=state.visible;
   const origin=state.filters.nearCampus && state.records.find(r=>r.id==='co:tsmc')?.position;
   const japan=state.filters.layer==='japan';
@@ -45,8 +53,8 @@ function renderList(){
     const b=node('button',undefined,'result');b.dataset.id=r.id;b.setAttribute('aria-label',local('查看 ','View ','詳細：')+t(r.name));
     const dot=node('span',undefined,'dot');dot.style.background=COLORS[r.layer];dot.setAttribute('aria-hidden','true');
     const content=node('span');content.append(node('strong',r.name));
-    const category = r.status==='background'?statusLabel(r.status):r.segment ? segmentLabel(r.segment) : LAYERS[r.layer];
-    const location = r.address.match(/\b(Chandler|Mesa|Tempe|Phoenix|Glendale|Avondale|Scottsdale|Queen Creek|Casa Grande|Gilbert)\b/i)?.[0] || r.city;
+    const category = r.segment ? segmentLabel(r.segment) : LAYERS[r.layer];
+    const location = t(r.address).match(/\b(Chandler|Mesa|Tempe|Phoenix|Glendale|Avondale|Scottsdale|Queen Creek|Casa Grande|Gilbert)\b/i)?.[0] || r.city;
     const distance=origin ? `直線約 ${campusDistanceKm(origin,r.position).toFixed(1)} 公里` : '';
     content.append(node('small', [category, location, distance].filter(Boolean).map(t).join(' · ')));
     b.append(dot,content,node('span','↗','arrow'));b.addEventListener('click',()=>{lastTrigger=b;select(r.id,true);});fragment.append(b);
@@ -54,10 +62,17 @@ function renderList(){
   if(!visible.length)fragment.append(node('p','沒有符合的據點。試試其他關鍵字，或清除篩選。','empty'));
   $('list').replaceChildren(fragment);scene?.setRecords(visible);scene?.select(state.selectedId);
 }
+function setSiteLink(id){
+  const url=new URL(location.href);
+  if(id)url.searchParams.set('site',id);
+  else url.searchParams.delete('site');
+  if(url.href!==location.href)history.replaceState(history.state,'',url);
+}
 function hideDetail(focus=true){
   const returning=!$('detail').hidden;
   $('detail').hidden=true;$('back-list').hidden=true;
   if(returning){
+    setSiteLink(null);
     state.selectedId=null;scene?.select(null);
     scene?.flyToView(listView);listView=null;
     if(focus)reveal($('list'),-16);
@@ -70,10 +85,17 @@ function renderDetail(r,focus=false,photoIndex=0){
   renderPhotos(root,r,node,local,photoIndex);
   if(r.japanese)root.append(node('span',local('日商','Japanese company','日系企業'),'badge'));
   if(r.segment)root.append(node('span',segmentLabel(r.segment),'badge'));
-  if(r.status)root.append(node('span',statusLabel(r.status),'badge'));
+  const {group,detail}=statuses[r.status]||{};
+  if(group){
+    const stage=node('span',groups[group],'badge stage');
+    stage.dataset.stage=group;
+    root.append(stage);
+    if(detail && r.status!=='open')root.append(node('p',detail,'site-progress'));
+    if(r.status==='open')stage.title=t(detail);
+  }else if(detail)root.append(node('span',detail,'badge'));
   root.append(node('p',r.description,'description'));
-  if(r.id==='co:tsmc')renderCampus(root,node);
-  else if(histories[r.id])renderHistory(root,node,histories[r.id],local);
+  if(r.campus)renderCampus(root,node,r.campus);
+  else if(r.events)renderHistory(root,node,r.events,local);
   if(r.address || r.city){
     const dl=node('dl');
     const label=r.address ? '地址' : local('地區','Area','地域');
@@ -86,6 +108,7 @@ function renderDetail(r,focus=false,photoIndex=0){
 }
 function select(id,manual=false){
   const r=state.select(id);if(!r)return;
+  setSiteLink(id);
   if($('detail').hidden)listView=scene?.getView();
   setExplorer(true);
   document.body.classList.add('exploring');scene?.select(id);scene?.flyTo(r);renderDetail(r,manual);
@@ -116,25 +139,20 @@ async function startScene(){
   scene.setRecords(state.visible);scene.select(state.selectedId);
   try{await scene.init();}catch(error){console.error('城市模型啟動失敗',error);if(generation===sceneGeneration)onStatus({fatal:true,message:'此裝置暫時無法繪製 3D 模型；據點清單仍可使用。'});}
 }
-async function readJson(url){const response=await fetch(url,{signal:AbortSignal.timeout(12000)});if(!response.ok)throw new Error('資料載入失敗');return response.json();}
-async function init(){
+function init(){
   try{
-    const data=await readJson('./data.json');state=new ExplorerState(applyExpansion(normalizeSeed(data.seed),mapExpansion));
-    for(const row of state.records){
-      const names=copy[row.name];
-      if(histories[row.id])row.aliases=[row.aliases,...histories[row.id].flatMap(event=>event.slice(event[0]==='listing'?1:0,4))].join(' ');
-      if(names)row.aliases=[row.aliases,names.en,names.ja].filter(Boolean).join(' ');
-    }
+    state=new ExplorerState(records);
     function refreshLanguage(){
-      $('data-date').textContent=local('發展歷程 · 2026 年 12 月','History · December 2026','沿革 · 2026年12月');
-      for(const [field,label] of [['segment',segmentLabel],['status',statusLabel]]){
-        const select=$(field), previous=select.value;
-        select.replaceChildren(select.options[0]);
-        for(const value of new Set(state.records.map(r=>r[field]).filter(Boolean))){
-          select.append(new Option(t(label(value)),value));
-        }
-        select.value=previous;
+      const month=latestMonth?new Intl.DateTimeFormat(document.documentElement.lang,{
+        year:'numeric',month:'long',timeZone:'UTC'
+      }).format(new Date(latestMonth+'-01T00:00:00Z')):'';
+      $('data-date').textContent=[local('發展歷程','History','沿革'),month].filter(Boolean).join(' · ');
+      const segment=$('segment');
+      segment.replaceChildren(segment.options[0]);
+      for(const value of new Set(state.records.map(r=>r.segment).filter(Boolean))){
+        segment.append(new Option(t(segmentLabel(value)),value));
       }
+      segment.value=state.filters.segment;
       const scroll=$('list').scrollTop;
       renderList();
       $('list').scrollTop=scroll;
@@ -143,7 +161,7 @@ async function init(){
         const expanded=[...$('detail').querySelectorAll('details')].map(d=>d.open);
         const top=$('detail').scrollTop;
         const index=Number($('detail').querySelector('.site-photos')?.dataset.index||0);
-        renderDetail(state.records.find(r=>r.id===state.selectedId),false,index);
+        renderDetail(byId.get(state.selectedId),false,index);
         $('detail').querySelectorAll('details').forEach((d,i)=>d.open=expanded[i]);
         $('detail').scrollTop=top;
       }
@@ -163,8 +181,11 @@ async function init(){
   $('clear-filters').addEventListener('click',()=>{$('search').value='';$('segment').value='all';$('status').value='all';document.querySelectorAll('[data-layer]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.layer==='all')));filter({query:'',layer:'all',status:'all',segment:'all'});});
   $('back-list').addEventListener('click',()=>{hideDetail();});
   $('retry').addEventListener('click',()=>void startScene());
-  if(new URLSearchParams(location.search).get('layer')==='japan')document.querySelector('[data-layer="japan"]').click();
+  const params=new URLSearchParams(location.search);
+  const target=byId.get(params.get('site'));
+  if(params.get('layer')==='japan'&&(!target||target.japanese))document.querySelector('[data-layer="japan"]').click();
   void startScene();
+  if(target)select(target.id);
 }
 $('panel-close').addEventListener('click',()=>{setExplorer(false,true);});
 const explorerPanel = $('explorer-panel');

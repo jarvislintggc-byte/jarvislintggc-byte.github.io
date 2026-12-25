@@ -66,6 +66,7 @@ try { saved=localStorage.getItem('phoenix-language'); } catch {}
 const requested=url.searchParams.get('lang') || saved;
 export let locale=['en','ja'].includes(requested) ? requested : 'zh-Hant';
 export function t(text){
+  if(text && typeof text==='object')return text[locale]||text.zh;
   if (!text || locale==='zh-Hant') return text;
   if (text.endsWith(' ↗')) return t(text.slice(0,-2))+' ↗';
   return copy[text.trim()]?.[locale] || text;
@@ -104,7 +105,9 @@ for(const link of choices)link.addEventListener('click',event=>{
   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
   event.preventDefault();
   locale=link.hreflang;
-  history.replaceState(history.state,'',link.href);
+  const target=new URL(location.href);
+  target.searchParams.set('lang',locale);
+  history.replaceState(history.state,'',target);
   try {localStorage.setItem('phoenix-language',locale);} catch {}
   expand(false);
   control.querySelector('button').focus({preventScroll:true});

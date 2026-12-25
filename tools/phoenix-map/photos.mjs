@@ -1,13 +1,11 @@
-import {gallery} from './photo-data.mjs?v=sites-1';
-
-export function photoSource([,,,license,source]){
+export function photoSource({license,source}){
   if(license==='press')return source;
   if(source)return 'https://commons.wikimedia.org/wiki/File:'+source;
   return 'https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer';
 }
 
 export function renderPhotos(root,record,node,local,start=0) {
-  const files=gallery[record.id]?.slice();
+  const files=record.photos.slice();
   const heading=node('h2',record.name);
   root.append(heading);
   if(!files?.length)return;
@@ -28,14 +26,14 @@ export function renderPhotos(root,record,node,local,start=0) {
   function show(index) {
     const i=(index+files.length)%files.length;
     frame.dataset.index=i;
-    const img=node('img'),[file,title,author,license,source,ratio]=files[i];
+    const img=node('img'),{file,caption:title,credit:author,license,ratio}=files[i];
     const [width,height]=ratio?.split('/') || [];
     photo.classList.toggle('panorama',Number(width)/Number(height)>3 && files.length>1);
     photo.style.aspectRatio=ratio==='portrait' ? '1 / 1' : ratio || '';
     if(ratio==='portrait')img.style.objectFit='contain';
-    let label=title ? (title.includes('~') ? local(...title.split('~')) : title)
+    let label=title ? (typeof title==='string'?title:local(title.zh,title.en,title.ja))
       : local('周邊航照 · 2023','Area aerial · 2023','周辺空撮 · 2023');
-    if(!record.position && title && !title.includes('~') && record.id!=='gov:1'){
+    if(!record.position && title && typeof title==='string' && record.id!=='gov:1'){
       label=local('城市景觀','City view','都市風景')+' · '+label;
     }
     img.alt=label;
