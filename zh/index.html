@@ -1092,7 +1092,89 @@ a[data-apex-article].apex-tilt-photo {
   </template>
  
  <script src="/_astro/story.CWMAKXak.js"></script>
- <script src="/_astro/portfolio.fae06447.js"></script><noscript>
+ <script src="/_astro/portfolio.fae06447.js"></script><script>(() => {
+  if (!window.CSS?.highlights || !window.Highlight || !Intl.Segmenter) return;
+  const motion = matchMedia('(prefers-reduced-motion: reduce), (forced-colors: active)');
+  const style = document.createElement('style');
+  style.textContent = `
+    #section-2 p::highlight(about-muted) { color: rgb(255 255 255 / 24%); }
+    #section-2 p::highlight(about-current) { color: rgb(255 255 255 / var(--about-light)); }
+    @media print { #section-2 p::highlight(about-muted), #section-2 p::highlight(about-current) { color: inherit; } }
+  `;
+  document.head.append(style);
+  const muted = new Highlight(), current = new Highlight();
+  CSS.highlights.set('about-muted', muted);
+  CSS.highlights.set('about-current', current);
+  let groups = [], frame = 0;
+  function collect() {
+    const segmenter = new Intl.Segmenter(document.documentElement.lang, {granularity: 'word'});
+    groups = Array.from(document.querySelectorAll('#section-2 p'), element => {
+      const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+      const words = [];
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        for (const part of segmenter.segment(node.data)) {
+          if (part.isWordLike || (!words.length && part.segment.trim())) words.push([node, part.index]);
+        }
+      }
+      return {element, words};
+    }).filter(group => group.words.length);
+    schedule();
+  }
+  function paint() {
+    frame = 0;
+    muted.clear();
+    current.clear();
+    if (motion.matches || !groups.length) return;
+    const boxes = groups.map(group => group.element.getBoundingClientRect());
+    const top = boxes[0].top, bottom = boxes.at(-1).bottom;
+    if (bottom <= 0 || top >= innerHeight || bottom <= top) return;
+    // Sweep a reading line from the lower edge towards the upper third.
+    const progress = (.9 * innerHeight - top) / (.56 * innerHeight + bottom - top);
+    const line = top + progress * (bottom - top);
+    groups.forEach(({element, words}, i) => {
+      const box = boxes[i];
+      if (!box.height || box.bottom <= line) return;
+      const cursor = Math.max(0, (line - box.top) / box.height * words.length);
+      const index = Math.floor(cursor);
+      if (index >= words.length) return;
+      const tail = document.createRange();
+      tail.selectNodeContents(element);
+      tail.setStart(...words[index]);
+      if (cursor > 0) {
+        const word = tail.cloneRange();
+        if (words[index + 1]) word.setEnd(...words[index + 1]);
+        current.add(word);
+        element.style.setProperty('--about-light', String(.24 + .76 * (cursor - index)));
+        if (!words[index + 1]) return;
+        tail.setStart(...words[index + 1]);
+      }
+      muted.add(tail);
+    });
+  }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(paint);
+  }
+  function start() {
+    const section = document.getElementById('section-2');
+    if (!section) return;
+    collect();
+    new MutationObserver(collect).observe(section, {subtree:true, childList:true, characterData:true});
+    new ResizeObserver(schedule).observe(section);
+    addEventListener('scroll', schedule, {passive:true});
+    addEventListener('resize', schedule);
+    motion.addEventListener('change', schedule);
+  }
+  if (document.documentElement.classList.contains('portfolio-ready')) start();
+  else {
+    const ready = new MutationObserver(() => {
+      if (!document.documentElement.classList.contains('portfolio-ready')) return;
+      ready.disconnect();
+      start();
+    });
+    ready.observe(document.documentElement, {attributes:true, attributeFilter:['class']});
+  }
+})();
+</script><noscript>
  
  <header class="top wrap">
   <span class="status">開放工作機會</span>
