@@ -506,11 +506,12 @@ a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, 
 #apex-dock-language:not(.apex-dock-ready),
 #apex-dock-language:not(.apex-dock-ready) ~ .story-entrance { visibility: hidden; }
 @media (prefers-reduced-motion: no-preference) {
-  #apex-dock-language.apex-dock-ready,
-  #apex-dock-language.apex-dock-ready ~ .story-entrance {
-    animation: var(--enter-effect, apex-language-enter) .85s cubic-bezier(.22,.65,.3,1) .5s backwards;
+  #apex-dock-language.apex-dock-ready {
+    animation: apex-language-enter 595ms cubic-bezier(.22,.65,.3,1) 350ms backwards;
   }
-  .story-entrance { --enter-effect: apex-story-enter; }
+  #apex-dock-language.apex-dock-ready ~ .story-entrance {
+    animation: apex-story-enter .85s cubic-bezier(.22,.65,.3,1) .5s backwards;
+  }
 }
 @keyframes apex-story-enter {
   from { opacity: 0; visibility: hidden; }
@@ -1089,7 +1090,7 @@ a[data-apex-article].apex-tilt-photo {
   </template>
  
  <script src="/_astro/story.CWMAKXak.js"></script>
- <script src="/_astro/portfolio.fDiRABB0.js"></script><noscript>
+ <script src="/_astro/portfolio.DkVB7TZl.js"></script><noscript>
  
  <header class="top wrap">
   <span class="status">Open to work</span>

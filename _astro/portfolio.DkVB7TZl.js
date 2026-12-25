@@ -188,7 +188,7 @@
       control.setAttribute('data-hint', '');
       document.addEventListener('keydown', onHintKey);
       hintTimer = setTimeout(dismissLanguageHint, 4000);
-    }, reduced ? 0 : 1450);
+    }, reduced ? 0 : 1015);
   }
   // Replay on each visit, including restores from the back/forward cache.
   window.addEventListener('pagehide', () => {
