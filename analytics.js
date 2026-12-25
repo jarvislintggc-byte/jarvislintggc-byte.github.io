@@ -96,7 +96,7 @@
     const now = clock();
     const section = query('#apex-full-article[data-article]');
     const story = query('#home-reflection[open]');
-    const reader = story?.querySelector('article') || section?.querySelector('.apex-article-body:not([hidden])');
+    const reader = story?.querySelector('article') || section?.querySelector('.apex-article-body:not([inert])');
     const id = story ? 'home-reflection' : section?.dataset.article;
     const name = story ? '我的故事' : articles[id]?.title || '作品集首頁';
     const data = {content_name: name, content_id: id || 'home'};

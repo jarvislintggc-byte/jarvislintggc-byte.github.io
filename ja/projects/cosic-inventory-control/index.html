@@ -214,7 +214,7 @@
     main>.wrap{background:rgba(0,0,0,.4);backdrop-filter:blur(40px);padding:0 4%}
   </style>
  </noscript>
-<link rel="stylesheet" href="/_astro/_..DUiQjIsa.css"></head>
+<link rel="stylesheet" href="/_astro/_..BLDRZtuM.css"></head>
 <body class="detail">
  <script id="portfolio-data" type="application/json">{"locale":"ja","activeId":"cosic-inventory-control","dates":[],"active":{"id":"cosic-inventory-control","title":"Cosic の在庫管理と産業研究","category":"サプライチェーン","about":"COSIC の倉庫容量、回転率、保管位置の正確性、設備稼働、請求を一緒に検討しました。帳簿に在庫があるのに現場では探す時間がかかり、入庫、出荷、入金に影響する理由を調べます。","achievement":"入荷から代金回収までを可視化し、保管場所の記録と機器稼働の問題に対してRFID追跡とフォークリフト用電池の交換運用を提案しました。","cover":{"src":"/assets/responsive/cover-cosic-inventory-control-dbe0a4ebfa58-960.webp","fit":"contain"}},"resume":"/assets/resume/CV_Jarvis_Lin_JP.pdf","experienceUrl":"/ja/#section-3","sectionNames":["ホーム","自己紹介","経歴","スキル","リンク"],"contact":{"email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"Home":"ホーム","Summary":"自己紹介","Experience":"経歴","Skills":"スキル","Links":"リンク","Photos":"写真","Language options":"言語を選択","Languages":"言語","Open to work":"仕事のご相談を受付中","Business Learner":"ビジネスを学ぶ","JarvisLin":"Jarvis Lin","Jarvis Lin":"Jarvis Lin","Taipei, TW":"台湾・台北","Selected Projects":"主なプロジェクト","Special Projects":"協業・交流","Supply Chain Projects":"サプライチェーンのプロジェクト","Taiwan–Arizona Semiconductor Corridor Research":"台湾・アリゾナ半導体産業の調査","Independent Project":"自主研究","Supply ChainConsultant(Capstone)":"サプライチェーンコンサルタント（修士課程の実践プロジェクト）","Supply Chain Consultant(Capstone)":"サプライチェーンコンサルタント（修士課程の実践プロジェクト）","Founder":"創業者","Yuki Professional PC Studio Ecommerce":"Yuki カスタムPC工房","Mrs. Angel – Taiwanese Tapioca SpecialtyTaiwanese Fried Chicken in Kyodo":"台湾タピオカ専門店 Mrs.Angel／台湾悪魔鶏排 経堂店","Franchise & Campus Launch Project":"フランチャイズ加盟・大学内出店","CRISPY CHICKEN n' TOMATO, Kokushikan University":"CRISPY CHICKEN n’ TOMATO 国士舘大学店","Operation Manager":"店舗運営マネージャー","妍見語茶 at Kokushikan University":"国士舘大学｜妍見語茶","Part-Time Experience in Food Service, Sales, and Events":"飲食・販売・イベントでのアルバイト経験","Commercial Skills":"ビジネススキル","Business Development":"事業開発","Market Research & Analysis":"市場調査・分析","Client Relations":"顧客との関係構築","Cross-Functional Collaboration":"部門間の連携","Commercial Negotiation":"商談・交渉","Data Analysis (Excel / Power BI)":"データ分析（Excel／Power BI）","Trilingual Business Communication":"中国語・日本語・英語でのビジネスコミュニケーション","Chinese":"中国語","English":"英語","Japanese":"日本語","Education & Certificates":"学歴・資格","Master of Science - MS, Logistics,Supply Chain Management":"サプライチェーンマネジメント修士","Arizona State University — 2025/08~2026/05":"アリゾナ州立大学｜2025/08–2026/05","Bachelor of Business Administration":"経営学士","Kokushikan University — 2019/04~2023/03":"国士舘大学｜2019/04–2023/03","Download CV":"履歴書をダウンロード","About The Project":"プロジェクト概要","Achievements":"成果と学び","Live Project":"プロジェクトを見る","Read the full article":"全文を読む","Collapse article":"閉じる","More Projects":"その他のプロジェクト","Back to Experience":"経歴に戻る","Co-Founder":"共同創業者"},"paragraphs":{}}</script>
 	
@@ -313,13 +313,15 @@
 .apex-article-body > :last-child { margin-bottom: 0; }
 
 .apex-article-section { scroll-margin-top: 32px; }
-.apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
+.apex-about-details, .apex-achievement-details, .apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
 .apex-article-gallery {
+  container-type: inline-size;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   margin: 0 0 20px;
 }
+.apex-article-gallery .photo-row { display: flex; flex-direction: column; gap: 18px; }
 .apex-article-gallery figure { min-width: 0; margin: 0; }
 .apex-article-gallery img {
   display: block;
@@ -433,26 +435,26 @@
   font-size: 24px;
   line-height: 1.35;
 }
+@property --article-fade { syntax: "<length>"; inherits: false; initial-value: 104px; }
+.apex-reveal { position: relative; width: 100%; min-width: 0; }
+.apex-reveal.is-folded {
+  height: 218px;
+  overflow: clip;
+  mask-image: linear-gradient(#000 calc(100% - var(--article-fade, 104px)), transparent);
+}
 .apex-inline-preview {
-  display: block; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; font: inherit; text-align: start;
-  position: relative;
-  height: 8.25em;
-  overflow: hidden;
-  color: #fff;
-  cursor: pointer;
-  mask-image: linear-gradient(to bottom, #000 0%, #000 40%, rgba(0,0,0,.7) 60%, rgba(0,0,0,.3) 80%, transparent 100%);
-  filter: none;
+  position: absolute; inset: 0; z-index: 1;
+  width: 100%; height: 100%; border: 0; padding: 0;
+  background: transparent; cursor: pointer;
 }
 .apex-inline-preview::after {
   content: "";
-  position: absolute;
-  inset: 3.3em 0 0;
-  pointer-events: none;
-  backdrop-filter: blur(3px);
-  mask-image: linear-gradient(transparent, #000);
+  position: absolute; inset: auto 0 0; height: 104px;
+  backdrop-filter: blur(4px);
+  mask-image: linear-gradient(transparent, #000 75%);
 }
-.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; }
-.apex-article-body[hidden], .apex-article-section[hidden] { display: none !important; }
+.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; outline-offset: -2px; }
+.apex-article-section[hidden] { display: none !important; }
 a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, [data-framer-name="Made in Framer"] { display: none !important; }
 .framer-q1fycs.apex-card-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) !important; gap: 20px !important; width: 100% !important; }
 .apex-framework-source { margin-top: 16px; }
@@ -496,15 +498,29 @@ a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, 
   padding: 0; border: 0; background: transparent; border-radius: 8px; cursor: zoom-in;
 }
 .apex-article-gallery .apex-figure-photo img { width: auto; max-width: 100%; }
+@container (min-width: 488px) {
+  .apex-article-gallery .photo-row { flex-direction: row; }
+  .apex-article-gallery figure:not(:only-child) {
+    flex: calc(10 * var(--photo-ratio)) 1 0px;
+  }
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo,
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo img {
+    width: 100%;
+    aspect-ratio: var(--photo-ratio);
+    max-height: 540px;
+    object-position: center;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   #apex-dock-language:not(.apex-article-language,.apex-dock-ready) { visibility: hidden; }
   #apex-dock-language.apex-dock-ready:not(.apex-article-language) {
     animation: apex-language-enter .85s cubic-bezier(.22,.65,.3,1) .5s backwards;
   }
 }
+/* Keep the backdrop visible while the glass button slides into view. */
 @keyframes apex-language-enter {
-  from { opacity: 0; transform: translateY(calc(50% + 130px)); }
-  to { opacity: 1; transform: translateY(50%); }
+  from { transform: translateY(calc(100% + var(--dock-language-bottom, 76px))); }
+  to { transform: translateY(50%); }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .apex-tilt-photo { transition: rotate .32s ease-out, transform .32s ease-out; }
@@ -710,24 +726,29 @@ a[data-apex-article].apex-tilt-photo {
 
 
  
- <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language">
- <button type="button" class="apex-language-trigger" aria-label="言語を選択" aria-controls="language-options" aria-expanded="false">
-  <span class="apex-language-symbol" aria-hidden="true"><b>A</b><b>文</b></span>
+ <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language" data-astro-cid-mnehnta4>
+ 
+ <button type="button" class="apex-language-trigger" aria-label="言語を選択" aria-controls="language-options" aria-expanded="false" data-astro-cid-mnehnta4>
+  <span class="apex-language-symbol" aria-hidden="true" data-astro-cid-mnehnta4><b data-astro-cid-mnehnta4>A</b><b data-astro-cid-mnehnta4>文</b></span>
  </button>
- <ul id="language-options" aria-label="言語" inert>
-  <li><a href="/zh/projects/cosic-inventory-control/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中</a></li><li><a href="/ja/projects/cosic-inventory-control/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="true">日</a></li><li><a href="/projects/cosic-inventory-control/" hreflang="en" lang="en" aria-label="English">EN</a></li>
+ <ul id="language-options" aria-label="言語" inert data-astro-cid-mnehnta4>
+  <li data-astro-cid-mnehnta4><a href="/zh/projects/cosic-inventory-control/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" data-astro-cid-mnehnta4>中</a></li><li data-astro-cid-mnehnta4><a href="/ja/projects/cosic-inventory-control/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="true" data-astro-cid-mnehnta4>日</a></li><li data-astro-cid-mnehnta4><a href="/projects/cosic-inventory-control/" hreflang="en" lang="en" aria-label="English" data-astro-cid-mnehnta4>EN</a></li>
  </ul>
 </div>
  
 
  <template id="project-reading">
  <a class="apex-project-action" data-article="cosic-inventory-control" href="https://www.canva.com/design/DAG6tSbeccw/A6_PtHAtS4ifxMJtLD3SSw/edit" target="_blank" rel="noopener noreferrer">プロジェクトを見る<span aria-hidden="true">↗</span></a>
+ 
+ 
  <section class="framer-58v0yv apex-article-section" id="apex-full-article" data-article="cosic-inventory-control" tabindex="-1" aria-labelledby="apex-article-heading">
   <div class="framer-16p9p7i" data-framer-component-type="RichTextContainer">
    <p id="apex-article-heading" role="heading" aria-level="3" class="framer-text framer-styles-preset-4mnsbq" style="--framer-text-color:#ffb800">本文</p>
   </div>
-  <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="本文を読む" aria-controls="article-content">到着、WMSスキャン、保管場所確認、格納、紙の位置記録、手作業の請求、顧客の支払いを図示しました。紙記録と後の入力の間に情報の切れ目があり、保管枠が埋まると追加運搬も発生します。 資料の現状値は在庫回転約2回、請求遅延約48時間、保管位置正確率約90%です。帳簿の正確性、位置の正確性、在庫日数、到着から格納までの時間を比較し、数が合うことと迅速に見つけて処理できることを区別しました。 RFIDタグ、ドックの固定リーダー、携帯端末で移動中の位置を可視化し、探索や棚卸しを減らす提案です。資料の正確性・生産性の数値は、達成済みの結果ではなく想定効果です。 フォークリフトの電池交換・充電計画と予備電池で待ち時間を抑える提案も行いました。情報と実設備の両方の制約に対し、現場のボトルネックに沿った施策を考えました。 在庫の成果は数量だけでなく、適切な場所での保管、迅速な処理、請求・入金までの情報の流れにも左右されます。指標の差を、具体的な作業や設備の選択肢に変える分析です。 現状値は元の発表資料によります。RFIDと設備計画は改善案です。</button>
-  <div class="apex-article-body" id="article-content" hidden><h3 data-astro-cid-q5fravpf>フローと指標からボトルネックを見つける</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>到着、WMSスキャン、保管場所確認、格納、紙の位置記録、手作業の請求、顧客の支払いを図示しました。紙記録と後の入力の間に情報の切れ目があり、保管枠が埋まると追加運搬も発生します。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>資料の現状値は在庫回転約2回、請求遅延約48時間、保管位置正確率約90%です。帳簿の正確性、位置の正確性、在庫日数、到着から格納までの時間を比較し、数が合うことと迅速に見つけて処理できることを区別しました。</p><h3 data-astro-cid-q5fravpf>位置の可視化と設備計画の提案</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>RFIDタグ、ドックの固定リーダー、携帯端末で移動中の位置を可視化し、探索や棚卸しを減らす提案です。資料の正確性・生産性の数値は、達成済みの結果ではなく想定効果です。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>フォークリフトの電池交換・充電計画と予備電池で待ち時間を抑える提案も行いました。情報と実設備の両方の制約に対し、現場のボトルネックに沿った施策を考えました。</p><h3 data-astro-cid-q5fravpf>このプロジェクトの意義</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>在庫の成果は数量だけでなく、適切な場所での保管、迅速な処理、請求・入金までの情報の流れにも左右されます。指標の差を、具体的な作業や設備の選択肢に変える分析です。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>現状値は元の発表資料によります。RFIDと設備計画は改善案です。</p></div>
+  <div class="apex-reveal is-folded">
+   <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="本文を読む" aria-controls="article-content"></button>
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>フローと指標からボトルネックを見つける</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>到着、WMSスキャン、保管場所確認、格納、紙の位置記録、手作業の請求、顧客の支払いを図示しました。紙記録と後の入力の間に情報の切れ目があり、保管枠が埋まると追加運搬も発生します。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>資料の現状値は在庫回転約2回、請求遅延約48時間、保管位置正確率約90%です。帳簿の正確性、位置の正確性、在庫日数、到着から格納までの時間を比較し、数が合うことと迅速に見つけて処理できることを区別しました。</p><h3 data-astro-cid-q5fravpf>位置の可視化と設備計画の提案</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>RFIDタグ、ドックの固定リーダー、携帯端末で移動中の位置を可視化し、探索や棚卸しを減らす提案です。資料の正確性・生産性の数値は、達成済みの結果ではなく想定効果です。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>フォークリフトの電池交換・充電計画と予備電池で待ち時間を抑える提案も行いました。情報と実設備の両方の制約に対し、現場のボトルネックに沿った施策を考えました。</p><h3 data-astro-cid-q5fravpf>このプロジェクトの意義</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>在庫の成果は数量だけでなく、適切な場所での保管、迅速な処理、請求・入金までの情報の流れにも左右されます。指標の差を、具体的な作業や設備の選択肢に変える分析です。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>現状値は元の発表資料によります。RFIDと設備計画は改善案です。</p></div>
+  </div>
  </section>
 </template>
  
@@ -953,13 +974,13 @@ a[data-apex-article].apex-tilt-photo {
  </div>
 </a></template>
  
- <script src="/_astro/portfolio.BLn_HGOt.js"></script><noscript>
+ <script src="/_astro/portfolio.DGM7rn2e.js"></script><noscript>
  
  <header class="top wrap">
   <a href="/ja/#card-cosic-inventory-control" class="back">← 経歴に戻る</a>
   <div class="tools">
-   <nav class="languages" aria-label="言語を選択">
- <a href="/projects/cosic-inventory-control/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/zh/projects/cosic-inventory-control/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中</a><a href="/ja/projects/cosic-inventory-control/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page">日</a>
+   <nav class="languages" aria-label="言語を選択" data-astro-cid-mnehnta4>
+ <a href="/projects/cosic-inventory-control/" hreflang="en" lang="en" aria-label="English" data-astro-cid-mnehnta4>EN</a><a href="/zh/projects/cosic-inventory-control/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" data-astro-cid-mnehnta4>中</a><a href="/ja/projects/cosic-inventory-control/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page" data-astro-cid-mnehnta4>日</a>
 </nav>
    <details class="resume"><summary class="gold">履歴書をダウンロード</summary><a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a" download>English</a><a lang="zh-Hant" href="/assets/resume/CV_Jarvis_Lin_CN.pdf" download>中文</a><a lang="ja" href="/assets/resume/CV_Jarvis_Lin_JP.pdf" download>日本語</a></details>
 <script type="module">(()=>{let e=`a.framer-nnkAO`,t=document.getElementById(`resume-options`);if(!t)return;let n;function r(){for(let r of document.querySelectorAll(e))(r.closest(`.framer-2k6xga-container`)||r.parentElement).setAttribute(`data-cv-host`,``),r.getAttribute(`aria-controls`)!==t.id&&(r.setAttribute(`aria-controls`,t.id),r.setAttribute(`role`,`button`),r.setAttribute(`aria-expanded`,String(r===n)))}r(),new MutationObserver(r).observe(document.body,{childList:!0,subtree:!0});let i;function a(){!n&&i&&(i=null,t.hidden=!0)}t.addEventListener(`transitionend`,e=>{e.target===t&&e.propertyName===`height`&&a()});let o,s=matchMedia(`(any-hover: hover) and (any-pointer: fine)`);function c(e=!1){clearTimeout(o),n&&(n.setAttribute(`aria-expanded`,`false`),e&&n.focus({preventScroll:!0}),n=null,t.inert=!0,t.parentElement.removeAttribute(`data-cv-open`),t.removeAttribute(`data-open`),t.getAnimations().length||a())}function l(){if(!i)return;let e=i.getBoundingClientRect();!e.width||e.bottom<0||e.top>innerHeight?(c(),a()):t.style.setProperty(`--cap`,i.offsetHeight+`px`)}function u(e){let n=e.closest(`.framer-2k6xga-container`)||e.parentElement;n.setAttribute(`data-cv-host`,``),t.parentElement!==n&&n.append(t),i=e,t.inert=!1,t.hidden=!1;let r=e.getBoundingClientRect();t.dataset.side=r.bottom+135>innerHeight&&r.top>135?`above`:`below`,n.toggleAttribute(`data-cv-up`,t.dataset.side===`above`),l(),t.offsetHeight,n.setAttribute(`data-cv-open`,``),t.setAttribute(`data-open`,``)}function d(e,r){let o=n===e;if(c(),o)return;i&&i!==e&&a(),n=e;let s=e.querySelector(`p`);s&&(t.style.fontFamily=getComputedStyle(s).fontFamily);let l=document.documentElement.lang.split(`-`)[0];t.setAttribute(`aria-label`,{ja:`履歴書の言語`,zh:`履歷語言`}[l]||`Résumé language`),n.setAttribute(`aria-expanded`,`true`),u(e),r&&t.querySelector(`a`).focus({preventScroll:!0})}document.addEventListener(`pointerover`,r=>{if(r.pointerType!==`mouse`||!s.matches)return;let i=r.target.closest?.(e);(t.contains(r.target)||i)&&clearTimeout(o),i&&i!==n&&d(i,!1)}),document.addEventListener(`pointerout`,e=>{if(!n||e.pointerType!==`mouse`||!s.matches)return;let r=t.parentElement;r.contains(e.target)&&!r.contains(e.relatedTarget)&&(clearTimeout(o),o=setTimeout(()=>c(),100))}),window.addEventListener(`click`,r=>{let i=r.target.closest?.(e);if(i){if(r.preventDefault(),r.stopImmediatePropagation(),r.detail&&r.pointerType===`mouse`&&s.matches&&n===i)return;d(i,!r.detail)}else t.contains(r.target)?r.target.closest(`a`)&&c(!0):c()},!0),document.addEventListener(`keydown`,r=>{let i=r.target.closest?.(e);if(r.key===`Escape`&&n)r.preventDefault(),c(!0);else if(i&&[` `,`ArrowDown`].includes(r.key))r.preventDefault(),n?t.querySelector(`a`).focus():d(i,!0);else if(t.contains(r.target)&&[`ArrowUp`,`ArrowDown`].includes(r.key)){r.preventDefault();let e=[...t.querySelectorAll(`a`)];e[(e.indexOf(r.target)+(r.key===`ArrowUp`?-1:1)+e.length)%e.length].focus()}}),document.addEventListener(`focusin`,e=>{n&&!n.contains(e.target)&&!t.contains(e.target)&&c()}),window.addEventListener(`resize`,l),window.addEventListener(`scroll`,l,!0),window.addEventListener(`pagehide`,()=>c())})();</script>
@@ -973,7 +994,9 @@ a[data-apex-article].apex-tilt-photo {
  <img class="lead" style="object-fit:contain" src="/assets/responsive/cover-cosic-inventory-control-dbe0a4ebfa58-960.webp" alt="" fetchpriority="high" data-astro-cid-6b726csw>
  <div class="reading" data-astro-cid-6b726csw>
   <h2 data-astro-cid-6b726csw>プロジェクト概要</h2><p data-astro-cid-6b726csw>COSIC の倉庫容量、回転率、保管位置の正確性、設備稼働、請求を一緒に検討しました。帳簿に在庫があるのに現場では探す時間がかかり、入庫、出荷、入金に影響する理由を調べます。</p>
+  
   <h2 data-astro-cid-6b726csw>成果と学び</h2><p data-astro-cid-6b726csw>入荷から代金回収までを可視化し、保管場所の記録と機器稼働の問題に対してRFID追跡とフォークリフト用電池の交換運用を提案しました。</p>
+  
   <h3 data-astro-cid-q5fravpf>フローと指標からボトルネックを見つける</h3><p data-astro-cid-q5fravpf>到着、WMSスキャン、保管場所確認、格納、紙の位置記録、手作業の請求、顧客の支払いを図示しました。紙記録と後の入力の間に情報の切れ目があり、保管枠が埋まると追加運搬も発生します。</p><p data-astro-cid-q5fravpf>資料の現状値は在庫回転約2回、請求遅延約48時間、保管位置正確率約90%です。帳簿の正確性、位置の正確性、在庫日数、到着から格納までの時間を比較し、数が合うことと迅速に見つけて処理できることを区別しました。</p><h3 data-astro-cid-q5fravpf>位置の可視化と設備計画の提案</h3><p data-astro-cid-q5fravpf>RFIDタグ、ドックの固定リーダー、携帯端末で移動中の位置を可視化し、探索や棚卸しを減らす提案です。資料の正確性・生産性の数値は、達成済みの結果ではなく想定効果です。</p><p data-astro-cid-q5fravpf>フォークリフトの電池交換・充電計画と予備電池で待ち時間を抑える提案も行いました。情報と実設備の両方の制約に対し、現場のボトルネックに沿った施策を考えました。</p><h3 data-astro-cid-q5fravpf>このプロジェクトの意義</h3><p data-astro-cid-q5fravpf>在庫の成果は数量だけでなく、適切な場所での保管、迅速な処理、請求・入金までの情報の流れにも左右されます。指標の差を、具体的な作業や設備の選択肢に変える分析です。</p><p data-astro-cid-q5fravpf>現状値は元の発表資料によります。RFIDと設備計画は改善案です。</p>
  </div>
  <h2 data-astro-cid-6b726csw>その他のプロジェクト</h2><div class="cards" data-astro-cid-6b726csw><a class="apex-text-card apex-tilt-photo" id="card-fleet-carbon-profitability" href="/ja/projects/fleet-carbon-profitability/" data-apex-article="fleet-carbon-profitability" aria-label="CMA CGM" aria-describedby="caption-fleet-carbon-profitability" data-astro-cid-y2vllrex>

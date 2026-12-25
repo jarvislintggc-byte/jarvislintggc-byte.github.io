@@ -148,6 +148,7 @@
     const expand = open => {
       if (open === control.hasAttribute('data-expanded')) return;
       if (open) {
+        dismissLanguageHint();
         const room = document.documentElement.clientWidth - control.getBoundingClientRect().left - 8;
         control.style.setProperty('--language-offset', Math.min(0, room - parseFloat(getComputedStyle(control).getPropertyValue('--language-open-width'))) + 'px');
       }
@@ -167,6 +168,36 @@
   }
 
   const control = document.getElementById('apex-dock-language');
+  let hintScheduled = false;
+  let hintTimer;
+  function dismissLanguageHint() {
+    clearTimeout(hintTimer);
+    control.removeAttribute('data-hint');
+    document.removeEventListener('keydown', onHintKey);
+  }
+  function onHintKey(event) {
+    if (event.key === 'Escape') dismissLanguageHint();
+  }
+  function showLanguageHint() {
+    if (hintScheduled || activeId || document.hidden) return;
+    hintScheduled = true;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    hintTimer = setTimeout(() => {
+      if (document.hidden) { hintScheduled = false; return; }
+      if (control.hasAttribute('data-expanded')) return;
+      control.setAttribute('data-hint', '');
+      document.addEventListener('keydown', onHintKey);
+      hintTimer = setTimeout(dismissLanguageHint, 4000);
+    }, reduced ? 0 : 1450);
+  }
+  // Replay on each visit, including restores from the back/forward cache.
+  window.addEventListener('pagehide', () => {
+    dismissLanguageHint();
+    hintScheduled = false;
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && control.classList.contains('apex-dock-ready')) showLanguageHint();
+  });
   bindLanguageControl(control);
 
   let entranceFrame = 0;
@@ -188,6 +219,7 @@
         return;
       }
       control.classList.add('apex-dock-ready');
+      showLanguageHint();
     }
     entranceFrame = requestAnimationFrame(waitForDock);
   }
@@ -209,7 +241,7 @@
       const shift = parseFloat(style.translate) || 0;
       followDockEntrance(wrapper);
       const right = wrapper.offsetLeft + wrapper.offsetWidth / 2 + shift;
-      control.style.setProperty('--dock-language-left', Math.min(right + 6, document.documentElement.clientWidth - 46) + 'px');
+      control.style.setProperty('--dock-language-left', Math.min(right + 6, document.documentElement.clientWidth - control.offsetWidth - 4) + 'px');
       control.style.setProperty('--dock-language-bottom', parseFloat(style.bottom) + wrapper.offsetHeight / 2 + 'px');
       // The selected desktop item loses its href while Framer switches variants.
       dock.querySelectorAll('a').forEach((link, index) => {
@@ -476,6 +508,10 @@
     const panel = document.getElementById('project-reading').content.cloneNode(true);
     const action = panel.querySelector('.apex-project-action');
     if (action) details.before(action);
+    const intro = panel.querySelector('.apex-about-details');
+    const outcome = panel.querySelector('.apex-achievement-details');
+    if (intro) details.querySelector('.framer-rzjrs3').after(intro);
+    if (outcome) details.querySelector('.framer-ebeb9p').after(outcome);
     details.insertBefore(panel, legacy);
   }
 
@@ -587,6 +623,30 @@
   }
   startAfterFramer();
 
+  async function revealArticle(button, body, keyboard) {
+    if (button.getAttribute('aria-expanded') === 'true') return;
+    button.setAttribute('aria-expanded', 'true');
+    const frame = body.parentElement;
+    const start = frame.offsetHeight;
+    const end = body.offsetHeight;
+    if (end > start && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      // Keep the first screen at a readable speed, even on long photo essays.
+      const middle = start + Math.min(360, (end - start) * 0.6);
+      const slide = frame.animate([
+        {height: start + 'px', easing: 'cubic-bezier(.32,0,.68,.58)'},
+        {height: middle + 'px', '--article-fade': '104px', offset: .58, easing: 'cubic-bezier(.45,.1,.35,1)'},
+        {height: end + 'px', '--article-fade': '0px'}
+      ], {duration: 820, fill: 'forwards'});
+      button.animate([{opacity: 1, offset: .65}, {opacity: 0}], 820);
+      await slide.finished.catch(() => {});
+      slide.cancel();
+    }
+    frame.classList.remove('is-folded');
+    body.inert = false;
+    button.remove();
+    if (keyboard) body.closest('section').focus({preventScroll: true});
+  }
+
   // Use saved page HTML for article navigation instead of Framer's original CMS routing.
   window.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -598,8 +658,7 @@
         const body = document.getElementById(preview.getAttribute('aria-controls'));
         if (body?.classList.contains('apex-article-body')) {
           event.stopImmediatePropagation();
-          body.hidden = false;
-          preview.remove();
+          revealArticle(preview, body, event.detail === 0);
         }
         return;
       }

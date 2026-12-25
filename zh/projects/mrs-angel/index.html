@@ -214,7 +214,7 @@
     main>.wrap{background:rgba(0,0,0,.4);backdrop-filter:blur(40px);padding:0 4%}
   </style>
  </noscript>
-<link rel="stylesheet" href="/_astro/_..DUiQjIsa.css"></head>
+<link rel="stylesheet" href="/_astro/_..BLDRZtuM.css"></head>
 <body class="detail">
  <script id="portfolio-data" type="application/json">{"locale":"zh-Hant","activeId":"mrs-angel","dates":[],"active":{"id":"mrs-angel","title":"Mrs.Angel 台灣珍珠奶茶專賣店","category":"創業經歷","about":"我在日本讀大學時，原本是去應徵校園奶茶店的工作。和經營者交流時，我提出一些經營想法；對方希望我用具體提案說服他，我便寫了商業企劃，說明產品與經營方式可以如何調整。後來，我成為這間校園奶茶店的經理。","achievement":"與夥伴約六週內完成從構想到開店的準備，並在營業後負責排班、支付方式、原料與營運成本管理。","cover":{"src":"/assets/responsive/cover-mrs-angel-b6e48a47100b-796.webp","fit":"cover"}},"resume":"/assets/resume/CV_Jarvis_Lin_CN.pdf","experienceUrl":"/zh/#section-3","sectionNames":["首頁","關於我","經歷","技能","社群連結"],"contact":{"email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"Home":"首頁","Summary":"關於我","Experience":"經歷","Skills":"技能","Links":"社群連結","Photos":"照片","Language options":"語言選項","Languages":"語言","Open to work":"開放工作機會","Business Learner":"商業學習者","JarvisLin":"Jarvis Lin","Jarvis Lin":"Jarvis Lin","Taipei, TW":"台灣台北","Selected Projects":"精選專案","Special Projects":"合作與交流","Supply Chain Projects":"供應鏈專案","Taiwan–Arizona Semiconductor Corridor Research":"台灣—亞利桑那半導體產業研究","Independent Project":"自主研究專案","Supply ChainConsultant(Capstone)":"供應鏈顧問｜碩士畢業專案","Supply Chain Consultant(Capstone)":"供應鏈顧問｜碩士畢業專案","Founder":"創辦人","Yuki Professional PC Studio Ecommerce":"Yuki 客製電腦工作室","Mrs. Angel – Taiwanese Tapioca SpecialtyTaiwanese Fried Chicken in Kyodo":"Mrs.Angel 台灣珍珠奶茶專賣店／台灣惡魔雞排經堂店","Franchise & Campus Launch Project":"品牌加盟與校園展店專案","CRISPY CHICKEN n' TOMATO, Kokushikan University":"CRISPY CHICKEN n' TOMATO｜國士館大學店","Operation Manager":"店務營運經理","妍見語茶 at Kokushikan University":"國士館大學｜妍見語茶","Part-Time Experience in Food Service, Sales, and Events":"餐飲、銷售與活動兼職經歷","Commercial Skills":"商務技能","Business Development":"商務開發","Market Research & Analysis":"市場研究與分析","Client Relations":"客戶關係","Cross-Functional Collaboration":"跨部門協作","Commercial Negotiation":"商務談判","Data Analysis (Excel / Power BI)":"資料分析（Excel／Power BI）","Trilingual Business Communication":"中日英商務溝通","Chinese":"中文","English":"英文","Japanese":"日文","Education & Certificates":"學歷與證照","Master of Science - MS, Logistics,Supply Chain Management":"供應鏈管理理學碩士","Arizona State University — 2025/08~2026/05":"亞利桑那州立大學｜2025/08–2026/05","Bachelor of Business Administration":"企業管理學士","Kokushikan University — 2019/04~2023/03":"國士館大學｜2019/04–2023/03","Download CV":"下載履歷","About The Project":"專案介紹","Achievements":"成果與收穫","Live Project":"查看專案","Read the full article":"展開全文","Collapse article":"收合全文","More Projects":"更多專案","Back to Experience":"返回經歷","Co-Founder":"共同創辦人"},"paragraphs":{}}</script>
 	
@@ -313,13 +313,15 @@
 .apex-article-body > :last-child { margin-bottom: 0; }
 
 .apex-article-section { scroll-margin-top: 32px; }
-.apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
+.apex-about-details, .apex-achievement-details, .apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
 .apex-article-gallery {
+  container-type: inline-size;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   margin: 0 0 20px;
 }
+.apex-article-gallery .photo-row { display: flex; flex-direction: column; gap: 18px; }
 .apex-article-gallery figure { min-width: 0; margin: 0; }
 .apex-article-gallery img {
   display: block;
@@ -433,26 +435,26 @@
   font-size: 24px;
   line-height: 1.35;
 }
+@property --article-fade { syntax: "<length>"; inherits: false; initial-value: 104px; }
+.apex-reveal { position: relative; width: 100%; min-width: 0; }
+.apex-reveal.is-folded {
+  height: 218px;
+  overflow: clip;
+  mask-image: linear-gradient(#000 calc(100% - var(--article-fade, 104px)), transparent);
+}
 .apex-inline-preview {
-  display: block; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; font: inherit; text-align: start;
-  position: relative;
-  height: 8.25em;
-  overflow: hidden;
-  color: #fff;
-  cursor: pointer;
-  mask-image: linear-gradient(to bottom, #000 0%, #000 40%, rgba(0,0,0,.7) 60%, rgba(0,0,0,.3) 80%, transparent 100%);
-  filter: none;
+  position: absolute; inset: 0; z-index: 1;
+  width: 100%; height: 100%; border: 0; padding: 0;
+  background: transparent; cursor: pointer;
 }
 .apex-inline-preview::after {
   content: "";
-  position: absolute;
-  inset: 3.3em 0 0;
-  pointer-events: none;
-  backdrop-filter: blur(3px);
-  mask-image: linear-gradient(transparent, #000);
+  position: absolute; inset: auto 0 0; height: 104px;
+  backdrop-filter: blur(4px);
+  mask-image: linear-gradient(transparent, #000 75%);
 }
-.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; }
-.apex-article-body[hidden], .apex-article-section[hidden] { display: none !important; }
+.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; outline-offset: -2px; }
+.apex-article-section[hidden] { display: none !important; }
 a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, [data-framer-name="Made in Framer"] { display: none !important; }
 .framer-q1fycs.apex-card-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) !important; gap: 20px !important; width: 100% !important; }
 .apex-framework-source { margin-top: 16px; }
@@ -496,15 +498,29 @@ a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, 
   padding: 0; border: 0; background: transparent; border-radius: 8px; cursor: zoom-in;
 }
 .apex-article-gallery .apex-figure-photo img { width: auto; max-width: 100%; }
+@container (min-width: 488px) {
+  .apex-article-gallery .photo-row { flex-direction: row; }
+  .apex-article-gallery figure:not(:only-child) {
+    flex: calc(10 * var(--photo-ratio)) 1 0px;
+  }
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo,
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo img {
+    width: 100%;
+    aspect-ratio: var(--photo-ratio);
+    max-height: 540px;
+    object-position: center;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   #apex-dock-language:not(.apex-article-language,.apex-dock-ready) { visibility: hidden; }
   #apex-dock-language.apex-dock-ready:not(.apex-article-language) {
     animation: apex-language-enter .85s cubic-bezier(.22,.65,.3,1) .5s backwards;
   }
 }
+/* Keep the backdrop visible while the glass button slides into view. */
 @keyframes apex-language-enter {
-  from { opacity: 0; transform: translateY(calc(50% + 130px)); }
-  to { opacity: 1; transform: translateY(50%); }
+  from { transform: translateY(calc(100% + var(--dock-language-bottom, 76px))); }
+  to { transform: translateY(50%); }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .apex-tilt-photo { transition: rotate .32s ease-out, transform .32s ease-out; }
@@ -710,89 +726,106 @@ a[data-apex-article].apex-tilt-photo {
 
 
  
- <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language">
- <button type="button" class="apex-language-trigger" aria-label="語言選項" aria-controls="language-options" aria-expanded="false">
-  <span class="apex-language-symbol" aria-hidden="true"><b>A</b><b>文</b></span>
+ <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language" data-astro-cid-mnehnta4>
+ 
+ <button type="button" class="apex-language-trigger" aria-label="語言選項" aria-controls="language-options" aria-expanded="false" data-astro-cid-mnehnta4>
+  <span class="apex-language-symbol" aria-hidden="true" data-astro-cid-mnehnta4><b data-astro-cid-mnehnta4>A</b><b data-astro-cid-mnehnta4>文</b></span>
  </button>
- <ul id="language-options" aria-label="語言" inert>
-  <li><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" aria-current="true">中</a></li><li><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語">日</a></li><li><a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English">EN</a></li>
+ <ul id="language-options" aria-label="語言" inert data-astro-cid-mnehnta4>
+  <li data-astro-cid-mnehnta4><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" aria-current="true" data-astro-cid-mnehnta4>中</a></li><li data-astro-cid-mnehnta4><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語" data-astro-cid-mnehnta4>日</a></li><li data-astro-cid-mnehnta4><a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English" data-astro-cid-mnehnta4>EN</a></li>
  </ul>
 </div>
  
 
  <template id="project-reading">
  
+ 
+ 
  <section class="framer-58v0yv apex-article-section" id="apex-full-article" data-article="mrs-angel" tabindex="-1" aria-labelledby="apex-article-heading">
   <div class="framer-16p9p7i" data-framer-component-type="RichTextContainer">
    <p id="apex-article-heading" role="heading" aria-level="3" class="framer-text framer-styles-preset-4mnsbq" style="--framer-text-color:#ffb800">內文</p>
   </div>
-  <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="展開內文" aria-controls="article-content">累積了海報製作與產品調整的經驗後，我們開始討論在經堂商店街開店，並共同參與 Mrs.Angel 的籌備與經營。依當時的經歷紀錄，從構想到開店約花了一個半月。 真正開始營運後，我才發現開店只是起點。員工排班、收銀系統與支付服務的簽約、原物料調整、稅務申報，以及損益計算，都需要逐一處理。 入秋後，營業額明顯下降。我們發現，不能把台灣市場對奶茶的飲用習慣直接套到日本市場，季節也會影響顧客對產品的接受度。我們調整品項，加入芋圓等產品，也提早加入 Uber Eats。 後來疫情使實體來客進一步減少。提早加入外送平台，讓我們在衝擊擴大之前已有一定的外送客源，這是幫助店面度過難關的重要決定。 這是我第一次實際參與餐飲創業。比起把店開起來，更困難的是每天持續調整產品、人力與成本，並在需求變化時找到能繼續經營的方法。這也是我後來理解營運與供應鏈問題的起點。大學畢業返台後，我改以遠端方式調整 Uber Eats 平台設定與行銷策略，持續到 2024 年 4 月。 以下為較後期的店面與平台紀錄，其中營運統計涵蓋 2025 至 2026 年，與前述在校創業經歷分開呈現。</button>
-  <div class="apex-article-body" id="article-content" hidden><h3 data-astro-cid-q5fravpf>從校園奶茶店開始</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="apex-reveal is-folded">
+   <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="展開內文" aria-controls="article-content"></button>
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>從校園奶茶店開始</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.3368740515933233" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-tea-drink-record-30af16accf05-881.webp" width="881" height="659" alt="奶茶飲品紀錄。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>奶茶飲品紀錄。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.7371349095966621" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-harvest-festival-2019-aa8306da3730-530.webp" width="530" height="719" alt="收穫祭出攤與當時的社群貼文。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>收穫祭出攤與當時的社群貼文。</figcaption>
   </figure>
- </div><h3 data-astro-cid-q5fravpf>把想法落實成一家店</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>累積了海報製作與產品調整的經驗後，我們開始討論在經堂商店街開店，並共同參與 Mrs.Angel 的籌備與經營。依當時的經歷紀錄，從構想到開店約花了一個半月。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>真正開始營運後，我才發現開店只是起點。員工排班、收銀系統與支付服務的簽約、原物料調整、稅務申報，以及損益計算，都需要逐一處理。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>把想法落實成一家店</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>累積了海報製作與產品調整的經驗後，我們開始討論在經堂商店街開店，並共同參與 Mrs.Angel 的籌備與經營。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>真正開始營運後，我才發現開店只是起點。員工排班、收銀系統與支付服務的簽約、原物料調整、稅務申報，以及損益計算，都需要逐一處理。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-kyodo-promotion.png" width="405" height="411" alt="經堂 Mrs.Angel 的飲品宣傳圖片。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>經堂 Mrs.Angel 的飲品宣傳圖片。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>季節變化與疫情</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>入秋後，營業額明顯下降。我們發現，不能把台灣市場對奶茶的飲用習慣直接套到日本市場，季節也會影響顧客對產品的接受度。我們調整品項，加入芋圓等產品，也提早加入 Uber Eats。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>後來疫情使實體來客進一步減少。提早加入外送平台，讓我們在衝擊擴大之前已有一定的外送客源，這是幫助店面度過難關的重要決定。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:0.5626740947075209" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-chicken-delivery-listings.png" width="404" height="718" alt="同頁顯示 Mrs.Angel 與台灣惡魔雞排的外送平台截圖。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>同頁顯示 Mrs.Angel 與台灣惡魔雞排的外送平台截圖。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.6541666666666667" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-uber-eats-launch.png" width="471" height="720" alt="Uber Eats 外送設備與宣傳物料。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>Uber Eats 外送設備與宣傳物料。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>創業容易，經營難</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>這是我第一次實際參與餐飲創業。比起把店開起來，更困難的是每天持續調整產品、人力與成本，並在需求變化時找到能繼續經營的方法。這也是我後來理解營運與供應鏈問題的起點。大學畢業返台後，我改以遠端方式調整 Uber Eats 平台設定與行銷策略，持續到 2024 年 4 月。</p><h3 data-astro-cid-q5fravpf>後續外送平台紀錄</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>以下為較後期的店面與平台紀錄，其中營運統計涵蓋 2025 至 2026 年，與前述在校創業經歷分開呈現。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-platform-listing-0cf38b850b1c-578.webp" width="578" height="718" alt="後續外送平台店面截圖。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>後續外送平台店面截圖。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure>
+  </div><div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.1825192802056557" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-top-eats-0c0036b36541-849.webp" width="849" height="389" alt="平台 Top Eats 頁面截圖，畫面標示 2026 年 5 月的評估期間。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>平台 Top Eats 頁面截圖，畫面標示 2026 年 5 月的評估期間。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:2.2433862433862433" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-operations-2025-2026-53f45f9532f9-848.webp" width="848" height="378" alt="平台營運頁面截圖，統計期間為 2025 年 5 月 1 日至 2026 年 4 月 30 日。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>平台營運頁面截圖，統計期間為 2025 年 5 月 1 日至 2026 年 4 月 30 日。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>當時的影像紀錄</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.2405609492988134" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-products-4c2199db3222-960.webp" width="1150" height="927" alt="Mrs.Angel 當時的飲品照片。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel 當時的飲品照片。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.1788908765652952" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-storefront-0e32ec47365e-659.webp" width="659" height="559" alt="經堂商店街店面照片。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>經堂商店街店面照片。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.3379790940766552" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-interior-c9ca27397461-960.webp" width="1152" height="861" alt="Mrs.Angel 店內空間。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel 店內空間。</figcaption>
   </figure>
+  </div>
  </div></div>
+  </div>
  </section>
 </template>
  
@@ -1018,13 +1051,13 @@ a[data-apex-article].apex-tilt-photo {
  </div>
 </a></template>
  
- <script src="/_astro/portfolio.BLn_HGOt.js"></script><noscript>
+ <script src="/_astro/portfolio.DGM7rn2e.js"></script><noscript>
  
  <header class="top wrap">
   <a href="/zh/#card-mrs-angel" class="back">← 返回經歷</a>
   <div class="tools">
-   <nav class="languages" aria-label="語言選項">
- <a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" aria-current="page">中</a><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語">日</a>
+   <nav class="languages" aria-label="語言選項" data-astro-cid-mnehnta4>
+ <a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English" data-astro-cid-mnehnta4>EN</a><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" aria-current="page" data-astro-cid-mnehnta4>中</a><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語" data-astro-cid-mnehnta4>日</a>
 </nav>
    <details class="resume"><summary class="gold">下載履歷</summary><a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a" download>English</a><a lang="zh-Hant" href="/assets/resume/CV_Jarvis_Lin_CN.pdf" download>中文</a><a lang="ja" href="/assets/resume/CV_Jarvis_Lin_JP.pdf" download>日本語</a></details>
 <script type="module">(()=>{let e=`a.framer-nnkAO`,t=document.getElementById(`resume-options`);if(!t)return;let n;function r(){for(let r of document.querySelectorAll(e))(r.closest(`.framer-2k6xga-container`)||r.parentElement).setAttribute(`data-cv-host`,``),r.getAttribute(`aria-controls`)!==t.id&&(r.setAttribute(`aria-controls`,t.id),r.setAttribute(`role`,`button`),r.setAttribute(`aria-expanded`,String(r===n)))}r(),new MutationObserver(r).observe(document.body,{childList:!0,subtree:!0});let i;function a(){!n&&i&&(i=null,t.hidden=!0)}t.addEventListener(`transitionend`,e=>{e.target===t&&e.propertyName===`height`&&a()});let o,s=matchMedia(`(any-hover: hover) and (any-pointer: fine)`);function c(e=!1){clearTimeout(o),n&&(n.setAttribute(`aria-expanded`,`false`),e&&n.focus({preventScroll:!0}),n=null,t.inert=!0,t.parentElement.removeAttribute(`data-cv-open`),t.removeAttribute(`data-open`),t.getAnimations().length||a())}function l(){if(!i)return;let e=i.getBoundingClientRect();!e.width||e.bottom<0||e.top>innerHeight?(c(),a()):t.style.setProperty(`--cap`,i.offsetHeight+`px`)}function u(e){let n=e.closest(`.framer-2k6xga-container`)||e.parentElement;n.setAttribute(`data-cv-host`,``),t.parentElement!==n&&n.append(t),i=e,t.inert=!1,t.hidden=!1;let r=e.getBoundingClientRect();t.dataset.side=r.bottom+135>innerHeight&&r.top>135?`above`:`below`,n.toggleAttribute(`data-cv-up`,t.dataset.side===`above`),l(),t.offsetHeight,n.setAttribute(`data-cv-open`,``),t.setAttribute(`data-open`,``)}function d(e,r){let o=n===e;if(c(),o)return;i&&i!==e&&a(),n=e;let s=e.querySelector(`p`);s&&(t.style.fontFamily=getComputedStyle(s).fontFamily);let l=document.documentElement.lang.split(`-`)[0];t.setAttribute(`aria-label`,{ja:`履歴書の言語`,zh:`履歷語言`}[l]||`Résumé language`),n.setAttribute(`aria-expanded`,`true`),u(e),r&&t.querySelector(`a`).focus({preventScroll:!0})}document.addEventListener(`pointerover`,r=>{if(r.pointerType!==`mouse`||!s.matches)return;let i=r.target.closest?.(e);(t.contains(r.target)||i)&&clearTimeout(o),i&&i!==n&&d(i,!1)}),document.addEventListener(`pointerout`,e=>{if(!n||e.pointerType!==`mouse`||!s.matches)return;let r=t.parentElement;r.contains(e.target)&&!r.contains(e.relatedTarget)&&(clearTimeout(o),o=setTimeout(()=>c(),100))}),window.addEventListener(`click`,r=>{let i=r.target.closest?.(e);if(i){if(r.preventDefault(),r.stopImmediatePropagation(),r.detail&&r.pointerType===`mouse`&&s.matches&&n===i)return;d(i,!r.detail)}else t.contains(r.target)?r.target.closest(`a`)&&c(!0):c()},!0),document.addEventListener(`keydown`,r=>{let i=r.target.closest?.(e);if(r.key===`Escape`&&n)r.preventDefault(),c(!0);else if(i&&[` `,`ArrowDown`].includes(r.key))r.preventDefault(),n?t.querySelector(`a`).focus():d(i,!0);else if(t.contains(r.target)&&[`ArrowUp`,`ArrowDown`].includes(r.key)){r.preventDefault();let e=[...t.querySelectorAll(`a`)];e[(e.indexOf(r.target)+(r.key===`ArrowUp`?-1:1)+e.length)%e.length].focus()}}),document.addEventListener(`focusin`,e=>{n&&!n.contains(e.target)&&!t.contains(e.target)&&c()}),window.addEventListener(`resize`,l),window.addEventListener(`scroll`,l,!0),window.addEventListener(`pagehide`,()=>c())})();</script>
@@ -1038,72 +1071,86 @@ a[data-apex-article].apex-tilt-photo {
  <img class="lead" style="object-fit:cover" src="/assets/responsive/cover-mrs-angel-b6e48a47100b-796.webp" alt="" fetchpriority="high" data-astro-cid-6b726csw>
  <div class="reading" data-astro-cid-6b726csw>
   <h2 data-astro-cid-6b726csw>專案介紹</h2><p data-astro-cid-6b726csw>我在日本讀大學時，原本是去應徵校園奶茶店的工作。和經營者交流時，我提出一些經營想法；對方希望我用具體提案說服他，我便寫了商業企劃，說明產品與經營方式可以如何調整。後來，我成為這間校園奶茶店的經理。</p>
+  
   <h2 data-astro-cid-6b726csw>成果與收穫</h2><p data-astro-cid-6b726csw>與夥伴約六週內完成從構想到開店的準備，並在營業後負責排班、支付方式、原料與營運成本管理。</p>
+  
   <h3 data-astro-cid-q5fravpf>從校園奶茶店開始</h3><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.3368740515933233" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-tea-drink-record-30af16accf05-881.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-tea-drink-record-30af16accf05-881.webp" width="881" height="659" alt="奶茶飲品紀錄。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>奶茶飲品紀錄。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.7371349095966621" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-harvest-festival-2019-aa8306da3730-530.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-harvest-festival-2019-aa8306da3730-530.webp" width="530" height="719" alt="收穫祭出攤與當時的社群貼文。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>收穫祭出攤與當時的社群貼文。</figcaption>
   </figure>
- </div><h3 data-astro-cid-q5fravpf>把想法落實成一家店</h3><p data-astro-cid-q5fravpf>累積了海報製作與產品調整的經驗後，我們開始討論在經堂商店街開店，並共同參與 Mrs.Angel 的籌備與經營。依當時的經歷紀錄，從構想到開店約花了一個半月。</p><p data-astro-cid-q5fravpf>真正開始營運後，我才發現開店只是起點。員工排班、收銀系統與支付服務的簽約、原物料調整、稅務申報，以及損益計算，都需要逐一處理。</p><div data-astro-cid-q5fravpf>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>把想法落實成一家店</h3><p data-astro-cid-q5fravpf>累積了海報製作與產品調整的經驗後，我們開始討論在經堂商店街開店，並共同參與 Mrs.Angel 的籌備與經營。</p><p data-astro-cid-q5fravpf>真正開始營運後，我才發現開店只是起點。員工排班、收銀系統與支付服務的簽約、原物料調整、稅務申報，以及損益計算，都需要逐一處理。</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <a href="/assets/experience/mrs-angel-kyodo-promotion.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-kyodo-promotion.png" width="405" height="411" alt="經堂 Mrs.Angel 的飲品宣傳圖片。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>經堂 Mrs.Angel 的飲品宣傳圖片。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>季節變化與疫情</h3><p data-astro-cid-q5fravpf>入秋後，營業額明顯下降。我們發現，不能把台灣市場對奶茶的飲用習慣直接套到日本市場，季節也會影響顧客對產品的接受度。我們調整品項，加入芋圓等產品，也提早加入 Uber Eats。</p><p data-astro-cid-q5fravpf>後來疫情使實體來客進一步減少。提早加入外送平台，讓我們在衝擊擴大之前已有一定的外送客源，這是幫助店面度過難關的重要決定。</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:0.5626740947075209" data-astro-cid-q5fravpf>
    <a href="/assets/experience/mrs-angel-chicken-delivery-listings.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-chicken-delivery-listings.png" width="404" height="718" alt="同頁顯示 Mrs.Angel 與台灣惡魔雞排的外送平台截圖。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>同頁顯示 Mrs.Angel 與台灣惡魔雞排的外送平台截圖。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.6541666666666667" data-astro-cid-q5fravpf>
    <a href="/assets/experience/mrs-angel-uber-eats-launch.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-uber-eats-launch.png" width="471" height="720" alt="Uber Eats 外送設備與宣傳物料。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>Uber Eats 外送設備與宣傳物料。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>創業容易，經營難</h3><p data-astro-cid-q5fravpf>這是我第一次實際參與餐飲創業。比起把店開起來，更困難的是每天持續調整產品、人力與成本，並在需求變化時找到能繼續經營的方法。這也是我後來理解營運與供應鏈問題的起點。大學畢業返台後，我改以遠端方式調整 Uber Eats 平台設定與行銷策略，持續到 2024 年 4 月。</p><h3 data-astro-cid-q5fravpf>後續外送平台紀錄</h3><p data-astro-cid-q5fravpf>以下為較後期的店面與平台紀錄，其中營運統計涵蓋 2025 至 2026 年，與前述在校創業經歷分開呈現。</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-platform-listing-0cf38b850b1c-578.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-platform-listing-0cf38b850b1c-578.webp" width="578" height="718" alt="後續外送平台店面截圖。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>後續外送平台店面截圖。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure>
+  </div><div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.1825192802056557" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-top-eats-0c0036b36541-849.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-top-eats-0c0036b36541-849.webp" width="849" height="389" alt="平台 Top Eats 頁面截圖，畫面標示 2026 年 5 月的評估期間。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>平台 Top Eats 頁面截圖，畫面標示 2026 年 5 月的評估期間。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:2.2433862433862433" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-operations-2025-2026-53f45f9532f9-848.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-operations-2025-2026-53f45f9532f9-848.webp" width="848" height="378" alt="平台營運頁面截圖，統計期間為 2025 年 5 月 1 日至 2026 年 4 月 30 日。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>平台營運頁面截圖，統計期間為 2025 年 5 月 1 日至 2026 年 4 月 30 日。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>當時的影像紀錄</h3><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.2405609492988134" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-products-4c2199db3222-960.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-products-4c2199db3222-960.webp" width="1150" height="927" alt="Mrs.Angel 當時的飲品照片。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel 當時的飲品照片。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.1788908765652952" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-storefront-0e32ec47365e-659.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-storefront-0e32ec47365e-659.webp" width="659" height="559" alt="經堂商店街店面照片。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>經堂商店街店面照片。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.3379790940766552" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-interior-c9ca27397461-960.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-interior-c9ca27397461-960.webp" width="1152" height="861" alt="Mrs.Angel 店內空間。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel 店內空間。</figcaption>
   </figure>
+  </div>
  </div>
  </div>
  <h2 data-astro-cid-6b726csw>更多專案</h2><div class="cards" data-astro-cid-6b726csw><a class="apex-text-card apex-tilt-photo" id="card-taiwan-devil-chicken" href="/zh/projects/taiwan-devil-chicken/" data-apex-article="taiwan-devil-chicken" aria-label="台灣惡魔雞排經堂店" aria-describedby="caption-taiwan-devil-chicken" data-astro-cid-y2vllrex>

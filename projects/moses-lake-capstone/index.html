@@ -214,9 +214,9 @@
     main>.wrap{background:rgba(0,0,0,.4);backdrop-filter:blur(40px);padding:0 4%}
   </style>
  </noscript>
-<link rel="stylesheet" href="/_astro/_..DUiQjIsa.css"></head>
+<link rel="stylesheet" href="/_astro/_..BLDRZtuM.css"></head>
 <body class="detail">
- <script id="portfolio-data" type="application/json">{"locale":"en","activeId":"moses-lake-capstone","dates":[],"active":{"id":"moses-lake-capstone","title":"Moses Lake Capstone Project","category":"Special Projects","about":"My ASU capstone team developed MOBIUS, an AI decision-support prototype for Moses Lake Industries’ returnable drums and totes. We combined a digital twin, simulation, and operations research to evaluate allocation without adding RFID or GPS hardware.","achievement":"Built a dashboard for testing demand and transit delays and tracking containers by serial number. Publishing the prototype also led to an introductory call invitation from an engineering team in Osaka.","cover":{"src":"/portfolio-assets/media/mobius-cover-40a04d7431dc.png","fit":"contain","background":"#000"}},"resume":"/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a","experienceUrl":"/#section-3","sectionNames":["Home","Summary","Experience","Skills","Links"],"contact":{"email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"JarvisLin":"Jarvis Lin"},"paragraphs":{}}</script>
+ <script id="portfolio-data" type="application/json">{"locale":"en","activeId":"moses-lake-capstone","dates":[],"active":{"id":"moses-lake-capstone","title":"Moses Lake Capstone Project","category":"Special Projects","about":"My ASU capstone team developed MOBIUS, an AI decision-support prototype for Moses Lake Industries’ returnable drums and totes. We combined a digital twin, simulation, and operations research to evaluate allocation without adding RFID or GPS hardware.","achievement":"We built a dashboard that tracks containers by serial number and lets users compare how changes in demand and transit times affect allocation.","cover":{"src":"/portfolio-assets/media/mobius-cover-40a04d7431dc.png","fit":"contain","background":"#000"}},"resume":"/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a","experienceUrl":"/#section-3","sectionNames":["Home","Summary","Experience","Skills","Links"],"contact":{"email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"JarvisLin":"Jarvis Lin"},"paragraphs":{}}</script>
 	
 	<!-- Start of bodyStart -->
     
@@ -313,13 +313,15 @@
 .apex-article-body > :last-child { margin-bottom: 0; }
 
 .apex-article-section { scroll-margin-top: 32px; }
-.apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
+.apex-about-details, .apex-achievement-details, .apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
 .apex-article-gallery {
+  container-type: inline-size;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   margin: 0 0 20px;
 }
+.apex-article-gallery .photo-row { display: flex; flex-direction: column; gap: 18px; }
 .apex-article-gallery figure { min-width: 0; margin: 0; }
 .apex-article-gallery img {
   display: block;
@@ -433,26 +435,26 @@
   font-size: 24px;
   line-height: 1.35;
 }
+@property --article-fade { syntax: "<length>"; inherits: false; initial-value: 104px; }
+.apex-reveal { position: relative; width: 100%; min-width: 0; }
+.apex-reveal.is-folded {
+  height: 218px;
+  overflow: clip;
+  mask-image: linear-gradient(#000 calc(100% - var(--article-fade, 104px)), transparent);
+}
 .apex-inline-preview {
-  display: block; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; font: inherit; text-align: start;
-  position: relative;
-  height: 8.25em;
-  overflow: hidden;
-  color: #fff;
-  cursor: pointer;
-  mask-image: linear-gradient(to bottom, #000 0%, #000 40%, rgba(0,0,0,.7) 60%, rgba(0,0,0,.3) 80%, transparent 100%);
-  filter: none;
+  position: absolute; inset: 0; z-index: 1;
+  width: 100%; height: 100%; border: 0; padding: 0;
+  background: transparent; cursor: pointer;
 }
 .apex-inline-preview::after {
   content: "";
-  position: absolute;
-  inset: 3.3em 0 0;
-  pointer-events: none;
-  backdrop-filter: blur(3px);
-  mask-image: linear-gradient(transparent, #000);
+  position: absolute; inset: auto 0 0; height: 104px;
+  backdrop-filter: blur(4px);
+  mask-image: linear-gradient(transparent, #000 75%);
 }
-.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; }
-.apex-article-body[hidden], .apex-article-section[hidden] { display: none !important; }
+.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; outline-offset: -2px; }
+.apex-article-section[hidden] { display: none !important; }
 a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, [data-framer-name="Made in Framer"] { display: none !important; }
 .framer-q1fycs.apex-card-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) !important; gap: 20px !important; width: 100% !important; }
 .apex-framework-source { margin-top: 16px; }
@@ -496,15 +498,29 @@ a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, 
   padding: 0; border: 0; background: transparent; border-radius: 8px; cursor: zoom-in;
 }
 .apex-article-gallery .apex-figure-photo img { width: auto; max-width: 100%; }
+@container (min-width: 488px) {
+  .apex-article-gallery .photo-row { flex-direction: row; }
+  .apex-article-gallery figure:not(:only-child) {
+    flex: calc(10 * var(--photo-ratio)) 1 0px;
+  }
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo,
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo img {
+    width: 100%;
+    aspect-ratio: var(--photo-ratio);
+    max-height: 540px;
+    object-position: center;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   #apex-dock-language:not(.apex-article-language,.apex-dock-ready) { visibility: hidden; }
   #apex-dock-language.apex-dock-ready:not(.apex-article-language) {
     animation: apex-language-enter .85s cubic-bezier(.22,.65,.3,1) .5s backwards;
   }
 }
+/* Keep the backdrop visible while the glass button slides into view. */
 @keyframes apex-language-enter {
-  from { opacity: 0; transform: translateY(calc(50% + 130px)); }
-  to { opacity: 1; transform: translateY(50%); }
+  from { transform: translateY(calc(100% + var(--dock-language-bottom, 76px))); }
+  to { transform: translateY(50%); }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .apex-tilt-photo { transition: rotate .32s ease-out, transform .32s ease-out; }
@@ -710,93 +726,112 @@ a[data-apex-article].apex-tilt-photo {
 
 
  
- <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language">
- <button type="button" class="apex-language-trigger" aria-label="Language options" aria-controls="language-options" aria-expanded="false">
-  <span class="apex-language-symbol" aria-hidden="true"><b>A</b><b>文</b></span>
+ <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language" data-astro-cid-mnehnta4>
+ 
+ <button type="button" class="apex-language-trigger" aria-label="Language options" aria-controls="language-options" aria-expanded="false" data-astro-cid-mnehnta4>
+  <span class="apex-language-symbol" aria-hidden="true" data-astro-cid-mnehnta4><b data-astro-cid-mnehnta4>A</b><b data-astro-cid-mnehnta4>文</b></span>
  </button>
- <ul id="language-options" aria-label="Languages" inert>
-  <li><a href="/zh/projects/moses-lake-capstone/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中</a></li><li><a href="/ja/projects/moses-lake-capstone/" hreflang="ja" lang="ja" aria-label="日本語">日</a></li><li><a href="/projects/moses-lake-capstone/" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a></li>
+ <ul id="language-options" aria-label="Languages" inert data-astro-cid-mnehnta4>
+  <li data-astro-cid-mnehnta4><a href="/zh/projects/moses-lake-capstone/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" data-astro-cid-mnehnta4>中</a></li><li data-astro-cid-mnehnta4><a href="/ja/projects/moses-lake-capstone/" hreflang="ja" lang="ja" aria-label="日本語" data-astro-cid-mnehnta4>日</a></li><li data-astro-cid-mnehnta4><a href="/projects/moses-lake-capstone/" hreflang="en" lang="en" aria-label="English" aria-current="true" data-astro-cid-mnehnta4>EN</a></li>
  </ul>
 </div>
  
 
  <template id="project-reading">
  <a class="apex-project-action" data-article="moses-lake-capstone" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Project<span aria-hidden="true">↗</span></a>
- <section class="framer-58v0yv apex-article-section" id="apex-full-article" data-article="moses-lake-capstone" tabindex="-1" aria-labelledby="apex-article-heading">
-  <div class="framer-16p9p7i" data-framer-component-type="RichTextContainer">
-   <p id="apex-article-heading" role="heading" aria-level="3" class="framer-text framer-styles-preset-4mnsbq" style="--framer-text-color:#ffb800">Article</p>
-  </div>
-  <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="Read full article" aria-controls="article-content">From January to May 2026, we worked as supply chain project consultants on a practical question. When demand changes, where should the team position empty containers to reduce shortages and keep more of the fleet in use? The dashboard brings cumulative shipments, an EWMA trend forecast, and daily shipment volume by product into one interface, alongside scenario controls for demand changes and logistics delays. Users can compare assumptions against transit and asset-cycle metrics to inform allocation decisions. The serial-level view separates the asset loop into inventory, outbound transit, time at the customer, and return transit, with manufacture dates, loop progress, and expected return timing. A registry provides product, customer, status, and project-defined compliance filters, connecting individual-container detail to the broader asset pool. Customer-level micro-simulation compares demand, observed dwell time, and documented loop time, then projects container availability over time for a specified allocation. This supports examining each customer’s demand and return cycle when planning capacity. A Sankey diagram visualizes the asset pool, project-defined compliance categories, and flows between available, in-transit, and customer-held assets. Compliance indicators reflect prototype configuration rather than a legal determination. Our team integrated AI decision support through an API so users could ask natural-language questions about demand, logistics, and policy changes. The screenshots use a hypothetical 20% export tariff to demonstrate recommendations for further simulation, customer outreach, and asset redeployment based on the dashboard snapshot. These are prototype scenario-analysis outputs. The responses do not establish that simulations were completed, recommendations were executed, or policy impacts were validated. The technical work included Python and SQL data processing, ETL pipelines, and a modular architecture, bringing the digital twin, simulation, and AI decision support into a demonstrable prototype. We used the prototype to compare how different allocation decisions affected container utilization and stockout risk under changes in demand and shipping times. The results describe simulated scenarios. This project would not have been possible without our team’s collaboration. Thank you to every teammate for your contributions and to our professors for their guidance and support. From our meetings to the business school’s public showcase, this was a shared achievement. After I published the MOBIUS capstone project on GitHub, an engineering team based in Osaka, Japan, contacted me directly. They had reviewed the Mobius-AI-for-Capstone-Project repository, praised its project structure, and invited me to an introductory call to explore a potential long-term partnership. This invitation showed me the value of turning a class project into a public portfolio piece: it gave an overseas team a way to understand my approach and opened a conversation about possible collaboration. The system-interface screenshots show the project prototype and simulations.</button>
-  <div class="apex-article-body" id="article-content" hidden><h3 data-astro-cid-q5fravpf>From container tracking to asset-allocation decisions</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>From January to May 2026, we worked as supply chain project consultants on a practical question. When demand changes, where should the team position empty containers to reduce shortages and keep more of the fleet in use?</p><h3 data-astro-cid-q5fravpf>Testing demand and logistics changes with what-if simulation</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The dashboard brings cumulative shipments, an EWMA trend forecast, and daily shipment volume by product into one interface, alongside scenario controls for demand changes and logistics delays. Users can compare assumptions against transit and asset-cycle metrics to inform allocation decisions.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Connecting each container’s journey through its serial number</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The serial-level view separates the asset loop into inventory, outbound transit, time at the customer, and return transit, with manufacture dates, loop progress, and expected return timing. A registry provides product, customer, status, and project-defined compliance filters, connecting individual-container detail to the broader asset pool.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-return-status-487242a09b85-845.webp" width="845" height="438" alt="Returnable-container status summary and serial registry with status, product, customer, and compliance filters." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Returnable-container status summary and serial registry with status, product, customer, and compliance filters.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Linking customer dwell time to fleet-wide flows</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Customer-level micro-simulation compares demand, observed dwell time, and documented loop time, then projects container availability over time for a specified allocation. This supports examining each customer’s demand and return cycle when planning capacity.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>A Sankey diagram visualizes the asset pool, project-defined compliance categories, and flows between available, in-transit, and customer-held assets. Compliance indicators reflect prototype configuration rather than a legal determination.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-customer-simulation-16bf90be82f3-845.webp" width="845" height="367" alt="Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-fleet-lifecycle-5940de82bf5a-849.webp" width="849" height="555" alt="Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Adding AI to scenario analysis</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Our team integrated AI decision support through an API so users could ask natural-language questions about demand, logistics, and policy changes. The screenshots use a hypothetical 20% export tariff to demonstrate recommendations for further simulation, customer outreach, and asset redeployment based on the dashboard snapshot.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>These are prototype scenario-analysis outputs. The responses do not establish that simulations were completed, recommendations were executed, or policy impacts were validated.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-ai-recommendations-1091a5beb841-838.webp" width="838" height="532" alt="Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-ai-scenario-chat-fb4fe5c9f3bf-846.webp" width="846" height="537" alt="AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Technical implementation and modeled outcomes</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The technical work included Python and SQL data processing, ETL pipelines, and a modular architecture, bringing the digital twin, simulation, and AI decision support into a demonstrable prototype.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>We used the prototype to compare how different allocation decisions affected container utilization and stockout risk under changes in demand and shipping times. The results describe simulated scenarios.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-simulation-dashboard-361b7c8eb010-838.webp" width="838" height="577" alt="Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Teamwork and the public showcase</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>This project would not have been possible without our team’s collaboration. Thank you to every teammate for your contributions and to our professors for their guidance and support. From our meetings to the business school’s public showcase, this was a shared achievement.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+ <div class="apex-article-body apex-about-details"><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>From our online meetings to the live demo at the business school’s public showcase, we built and presented the prototype together. I’m grateful to my teammates for their work and to our professors for their guidance throughout the project.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.8147668393782384" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/moses-lake-team-meeting-947f48550e25-960.webp" width="2802" height="1544" alt="An online collaboration meeting for the Moses Lake Capstone Project." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>An online collaboration meeting for the Moses Lake Capstone Project.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.2963604852686308" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/moses-lake-business-school-showcase-c144f9483a12-748.webp" width="748" height="577" alt="The team presenting the Moses Lake Capstone Project at the business school’s public showcase." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>The team presenting the Moses Lake Capstone Project at the business school’s public showcase.</figcaption>
   </figure>
- </div><h3 data-astro-cid-q5fravpf>An overseas collaboration opportunity through the capstone</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>After I published the MOBIUS capstone project on GitHub, an engineering team based in Osaka, Japan, contacted me directly. They had reviewed the Mobius-AI-for-Capstone-Project repository, praised its project structure, and invited me to an introductory call to explore a potential long-term partnership.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>This invitation showed me the value of turning a class project into a public portfolio piece: it gave an overseas team a way to understand my approach and opened a conversation about possible collaboration.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  </div>
+ </div></div>
+ <div class="apex-article-body apex-achievement-details"><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>After I published MOBIUS on GitHub, an engineering team in Osaka reached out. They highlighted the structure of the Mobius-AI-for-Capstone-Project repository and invited me to discuss a possible long-term collaboration. Their message showed me how sharing the implementation can help teams abroad understand how we approach a problem.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mobius-collaboration-email-zh.png" width="2120" height="1002" alt="An unsolicited collaboration invitation from an overseas engineering team. Sender email and booking link redacted." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>An unsolicited collaboration invitation from an overseas engineering team. Sender email and booking link redacted.</figcaption>
   </figure>
+  </div>
+ </div></div>
+ <section class="framer-58v0yv apex-article-section" id="apex-full-article" data-article="moses-lake-capstone" tabindex="-1" aria-labelledby="apex-article-heading">
+  <div class="framer-16p9p7i" data-framer-component-type="RichTextContainer">
+   <p id="apex-article-heading" role="heading" aria-level="3" class="framer-text framer-styles-preset-4mnsbq" style="--framer-text-color:#ffb800">Article</p>
+  </div>
+  <div class="apex-reveal is-folded">
+   <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="Read full article" aria-controls="article-content"></button>
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>From container tracking to asset-allocation decisions</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>From January to May 2026, we worked as supply chain project consultants on a practical question. When demand changes, where should the team position empty containers to reduce shortages and keep more of the fleet in use?</p><h3 data-astro-cid-q5fravpf>Testing demand and logistics changes with what-if simulation</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The dashboard brings cumulative shipments, an EWMA trend forecast, and daily shipment volume by product into one interface, alongside scenario controls for demand changes and logistics delays. Users can compare assumptions against transit and asset-cycle metrics to inform allocation decisions.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Connecting each container’s journey through its serial number</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The serial-level view separates the asset loop into inventory, outbound transit, time at the customer, and return transit, with manufacture dates, loop progress, and expected return timing. A registry provides product, customer, status, and project-defined compliance filters, connecting individual-container detail to the broader asset pool.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.0047732696897373" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing.</figcaption>
+  </figure><figure style="--photo-ratio:1.9292237442922375" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-return-status-487242a09b85-845.webp" width="845" height="438" alt="Returnable-container status summary and serial registry with status, product, customer, and compliance filters." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>Returnable-container status summary and serial registry with status, product, customer, and compliance filters.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Linking customer dwell time to fleet-wide flows</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Customer-level micro-simulation compares demand, observed dwell time, and documented loop time, then projects container availability over time for a specified allocation. This supports examining each customer’s demand and return cycle when planning capacity.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>A Sankey diagram visualizes the asset pool, project-defined compliance categories, and flows between available, in-transit, and customer-held assets. Compliance indicators reflect prototype configuration rather than a legal determination.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.302452316076294" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-customer-simulation-16bf90be82f3-845.webp" width="845" height="367" alt="Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation.</figcaption>
+  </figure><figure style="--photo-ratio:1.5297297297297296" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-fleet-lifecycle-5940de82bf5a-849.webp" width="849" height="555" alt="Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Adding AI to scenario analysis</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Our team integrated AI decision support through an API so users could ask natural-language questions about demand, logistics, and policy changes. The screenshots use a hypothetical 20% export tariff to demonstrate recommendations for further simulation, customer outreach, and asset redeployment based on the dashboard snapshot.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>These are prototype scenario-analysis outputs. The responses do not establish that simulations were completed, recommendations were executed, or policy impacts were validated.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.5751879699248121" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-ai-recommendations-1091a5beb841-838.webp" width="838" height="532" alt="Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario.</figcaption>
+  </figure><figure style="--photo-ratio:1.5754189944134078" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-ai-scenario-chat-fb4fe5c9f3bf-846.webp" width="846" height="537" alt="AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Technical implementation and modeled outcomes</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The technical work included Python and SQL data processing, ETL pipelines, and a modular architecture, bringing the digital twin, simulation, and AI decision support into a demonstrable prototype.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>We used the prototype to compare how different allocation decisions affected container utilization and stockout risk under changes in demand and shipping times. The results describe simulated scenarios.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-simulation-dashboard-361b7c8eb010-838.webp" width="838" height="577" alt="Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics.</figcaption>
+  </figure>
+  </div>
  </div><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The system-interface screenshots show the project prototype and simulations.</p></div>
+  </div>
  </section>
 </template>
  
@@ -1022,13 +1057,13 @@ a[data-apex-article].apex-tilt-photo {
  </div>
 </a></template>
  
- <script src="/_astro/portfolio.BLn_HGOt.js"></script><noscript>
+ <script src="/_astro/portfolio.DGM7rn2e.js"></script><noscript>
  
  <header class="top wrap">
   <a href="/#card-moses-lake-capstone" class="back">← Back to Experience</a>
   <div class="tools">
-   <nav class="languages" aria-label="Language options">
- <a href="/projects/moses-lake-capstone/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a href="/zh/projects/moses-lake-capstone/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中</a><a href="/ja/projects/moses-lake-capstone/" hreflang="ja" lang="ja" aria-label="日本語">日</a>
+   <nav class="languages" aria-label="Language options" data-astro-cid-mnehnta4>
+ <a href="/projects/moses-lake-capstone/" hreflang="en" lang="en" aria-label="English" aria-current="page" data-astro-cid-mnehnta4>EN</a><a href="/zh/projects/moses-lake-capstone/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" data-astro-cid-mnehnta4>中</a><a href="/ja/projects/moses-lake-capstone/" hreflang="ja" lang="ja" aria-label="日本語" data-astro-cid-mnehnta4>日</a>
 </nav>
    <details class="resume"><summary class="gold">Download CV</summary><a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a" download>English</a><a lang="zh-Hant" href="/assets/resume/CV_Jarvis_Lin_CN.pdf" download>中文</a><a lang="ja" href="/assets/resume/CV_Jarvis_Lin_JP.pdf" download>日本語</a></details>
 <script type="module">(()=>{let e=`a.framer-nnkAO`,t=document.getElementById(`resume-options`);if(!t)return;let n;function r(){for(let r of document.querySelectorAll(e))(r.closest(`.framer-2k6xga-container`)||r.parentElement).setAttribute(`data-cv-host`,``),r.getAttribute(`aria-controls`)!==t.id&&(r.setAttribute(`aria-controls`,t.id),r.setAttribute(`role`,`button`),r.setAttribute(`aria-expanded`,String(r===n)))}r(),new MutationObserver(r).observe(document.body,{childList:!0,subtree:!0});let i;function a(){!n&&i&&(i=null,t.hidden=!0)}t.addEventListener(`transitionend`,e=>{e.target===t&&e.propertyName===`height`&&a()});let o,s=matchMedia(`(any-hover: hover) and (any-pointer: fine)`);function c(e=!1){clearTimeout(o),n&&(n.setAttribute(`aria-expanded`,`false`),e&&n.focus({preventScroll:!0}),n=null,t.inert=!0,t.parentElement.removeAttribute(`data-cv-open`),t.removeAttribute(`data-open`),t.getAnimations().length||a())}function l(){if(!i)return;let e=i.getBoundingClientRect();!e.width||e.bottom<0||e.top>innerHeight?(c(),a()):t.style.setProperty(`--cap`,i.offsetHeight+`px`)}function u(e){let n=e.closest(`.framer-2k6xga-container`)||e.parentElement;n.setAttribute(`data-cv-host`,``),t.parentElement!==n&&n.append(t),i=e,t.inert=!1,t.hidden=!1;let r=e.getBoundingClientRect();t.dataset.side=r.bottom+135>innerHeight&&r.top>135?`above`:`below`,n.toggleAttribute(`data-cv-up`,t.dataset.side===`above`),l(),t.offsetHeight,n.setAttribute(`data-cv-open`,``),t.setAttribute(`data-open`,``)}function d(e,r){let o=n===e;if(c(),o)return;i&&i!==e&&a(),n=e;let s=e.querySelector(`p`);s&&(t.style.fontFamily=getComputedStyle(s).fontFamily);let l=document.documentElement.lang.split(`-`)[0];t.setAttribute(`aria-label`,{ja:`履歴書の言語`,zh:`履歷語言`}[l]||`Résumé language`),n.setAttribute(`aria-expanded`,`true`),u(e),r&&t.querySelector(`a`).focus({preventScroll:!0})}document.addEventListener(`pointerover`,r=>{if(r.pointerType!==`mouse`||!s.matches)return;let i=r.target.closest?.(e);(t.contains(r.target)||i)&&clearTimeout(o),i&&i!==n&&d(i,!1)}),document.addEventListener(`pointerout`,e=>{if(!n||e.pointerType!==`mouse`||!s.matches)return;let r=t.parentElement;r.contains(e.target)&&!r.contains(e.relatedTarget)&&(clearTimeout(o),o=setTimeout(()=>c(),100))}),window.addEventListener(`click`,r=>{let i=r.target.closest?.(e);if(i){if(r.preventDefault(),r.stopImmediatePropagation(),r.detail&&r.pointerType===`mouse`&&s.matches&&n===i)return;d(i,!r.detail)}else t.contains(r.target)?r.target.closest(`a`)&&c(!0):c()},!0),document.addEventListener(`keydown`,r=>{let i=r.target.closest?.(e);if(r.key===`Escape`&&n)r.preventDefault(),c(!0);else if(i&&[` `,`ArrowDown`].includes(r.key))r.preventDefault(),n?t.querySelector(`a`).focus():d(i,!0);else if(t.contains(r.target)&&[`ArrowUp`,`ArrowDown`].includes(r.key)){r.preventDefault();let e=[...t.querySelectorAll(`a`)];e[(e.indexOf(r.target)+(r.key===`ArrowUp`?-1:1)+e.length)%e.length].focus()}}),document.addEventListener(`focusin`,e=>{n&&!n.contains(e.target)&&!t.contains(e.target)&&c()}),window.addEventListener(`resize`,l),window.addEventListener(`scroll`,l,!0),window.addEventListener(`pagehide`,()=>c())})();</script>
@@ -1042,76 +1077,92 @@ a[data-apex-article].apex-tilt-photo {
  <img class="lead" style="object-fit:contain" src="/portfolio-assets/media/mobius-cover-40a04d7431dc.png" alt="" fetchpriority="high" data-astro-cid-6b726csw>
  <div class="reading" data-astro-cid-6b726csw>
   <h2 data-astro-cid-6b726csw>About The Project</h2><p data-astro-cid-6b726csw>My ASU capstone team developed MOBIUS, an AI decision-support prototype for Moses Lake Industries’ returnable drums and totes. We combined a digital twin, simulation, and operations research to evaluate allocation without adding RFID or GPS hardware.</p>
-  <h2 data-astro-cid-6b726csw>Achievements</h2><p data-astro-cid-6b726csw>Built a dashboard for testing demand and transit delays and tracking containers by serial number. Publishing the prototype also led to an introductory call invitation from an engineering team in Osaka.</p>
-  <h3 data-astro-cid-q5fravpf>From container tracking to asset-allocation decisions</h3><p data-astro-cid-q5fravpf>From January to May 2026, we worked as supply chain project consultants on a practical question. When demand changes, where should the team position empty containers to reduce shortages and keep more of the fleet in use?</p><h3 data-astro-cid-q5fravpf>Testing demand and logistics changes with what-if simulation</h3><p data-astro-cid-q5fravpf>The dashboard brings cumulative shipments, an EWMA trend forecast, and daily shipment volume by product into one interface, alongside scenario controls for demand changes and logistics delays. Users can compare assumptions against transit and asset-cycle metrics to inform allocation decisions.</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Connecting each container’s journey through its serial number</h3><p data-astro-cid-q5fravpf>The serial-level view separates the asset loop into inventory, outbound transit, time at the customer, and return transit, with manufacture dates, loop progress, and expected return timing. A registry provides product, customer, status, and project-defined compliance filters, connecting individual-container detail to the broader asset pool.</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-return-status-487242a09b85-845.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-return-status-487242a09b85-845.webp" width="845" height="438" alt="Returnable-container status summary and serial registry with status, product, customer, and compliance filters." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Returnable-container status summary and serial registry with status, product, customer, and compliance filters.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Linking customer dwell time to fleet-wide flows</h3><p data-astro-cid-q5fravpf>Customer-level micro-simulation compares demand, observed dwell time, and documented loop time, then projects container availability over time for a specified allocation. This supports examining each customer’s demand and return cycle when planning capacity.</p><p data-astro-cid-q5fravpf>A Sankey diagram visualizes the asset pool, project-defined compliance categories, and flows between available, in-transit, and customer-held assets. Compliance indicators reflect prototype configuration rather than a legal determination.</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-customer-simulation-16bf90be82f3-845.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-customer-simulation-16bf90be82f3-845.webp" width="845" height="367" alt="Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-fleet-lifecycle-5940de82bf5a-849.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-fleet-lifecycle-5940de82bf5a-849.webp" width="849" height="555" alt="Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Adding AI to scenario analysis</h3><p data-astro-cid-q5fravpf>Our team integrated AI decision support through an API so users could ask natural-language questions about demand, logistics, and policy changes. The screenshots use a hypothetical 20% export tariff to demonstrate recommendations for further simulation, customer outreach, and asset redeployment based on the dashboard snapshot.</p><p data-astro-cid-q5fravpf>These are prototype scenario-analysis outputs. The responses do not establish that simulations were completed, recommendations were executed, or policy impacts were validated.</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-ai-recommendations-1091a5beb841-838.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-ai-recommendations-1091a5beb841-838.webp" width="838" height="532" alt="Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-ai-scenario-chat-fb4fe5c9f3bf-846.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-ai-scenario-chat-fb4fe5c9f3bf-846.webp" width="846" height="537" alt="AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Technical implementation and modeled outcomes</h3><p data-astro-cid-q5fravpf>The technical work included Python and SQL data processing, ETL pipelines, and a modular architecture, bringing the digital twin, simulation, and AI decision support into a demonstrable prototype.</p><p data-astro-cid-q5fravpf>We used the prototype to compare how different allocation decisions affected container utilization and stockout risk under changes in demand and shipping times. The results describe simulated scenarios.</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-simulation-dashboard-361b7c8eb010-838.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-simulation-dashboard-361b7c8eb010-838.webp" width="838" height="577" alt="Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics.</figcaption>
-  </figure>
- </div><h3 data-astro-cid-q5fravpf>Teamwork and the public showcase</h3><p data-astro-cid-q5fravpf>This project would not have been possible without our team’s collaboration. Thank you to every teammate for your contributions and to our professors for their guidance and support. From our meetings to the business school’s public showcase, this was a shared achievement.</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <p data-astro-cid-q5fravpf>From our online meetings to the live demo at the business school’s public showcase, we built and presented the prototype together. I’m grateful to my teammates for their work and to our professors for their guidance throughout the project.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.8147668393782384" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/moses-lake-team-meeting-947f48550e25-960.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/moses-lake-team-meeting-947f48550e25-960.webp" width="2802" height="1544" alt="An online collaboration meeting for the Moses Lake Capstone Project." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>An online collaboration meeting for the Moses Lake Capstone Project.</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.2963604852686308" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/moses-lake-business-school-showcase-c144f9483a12-748.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/moses-lake-business-school-showcase-c144f9483a12-748.webp" width="748" height="577" alt="The team presenting the Moses Lake Capstone Project at the business school’s public showcase." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>The team presenting the Moses Lake Capstone Project at the business school’s public showcase.</figcaption>
   </figure>
- </div><h3 data-astro-cid-q5fravpf>An overseas collaboration opportunity through the capstone</h3><p data-astro-cid-q5fravpf>After I published the MOBIUS capstone project on GitHub, an engineering team based in Osaka, Japan, contacted me directly. They had reviewed the Mobius-AI-for-Capstone-Project repository, praised its project structure, and invited me to an introductory call to explore a potential long-term partnership.</p><p data-astro-cid-q5fravpf>This invitation showed me the value of turning a class project into a public portfolio piece: it gave an overseas team a way to understand my approach and opened a conversation about possible collaboration.</p><div data-astro-cid-q5fravpf>
+  </div>
+ </div>
+  <h2 data-astro-cid-6b726csw>Achievements</h2><p data-astro-cid-6b726csw>We built a dashboard that tracks containers by serial number and lets users compare how changes in demand and transit times affect allocation.</p>
+  <p data-astro-cid-q5fravpf>After I published MOBIUS on GitHub, an engineering team in Osaka reached out. They highlighted the structure of the Mobius-AI-for-Capstone-Project repository and invited me to discuss a possible long-term collaboration. Their message showed me how sharing the implementation can help teams abroad understand how we approach a problem.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <a href="/assets/experience/mobius-collaboration-email-zh.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mobius-collaboration-email-zh.png" width="2120" height="1002" alt="An unsolicited collaboration invitation from an overseas engineering team. Sender email and booking link redacted." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>An unsolicited collaboration invitation from an overseas engineering team. Sender email and booking link redacted.</figcaption>
   </figure>
+  </div>
+ </div>
+  <h3 data-astro-cid-q5fravpf>From container tracking to asset-allocation decisions</h3><p data-astro-cid-q5fravpf>From January to May 2026, we worked as supply chain project consultants on a practical question. When demand changes, where should the team position empty containers to reduce shortages and keep more of the fleet in use?</p><h3 data-astro-cid-q5fravpf>Testing demand and logistics changes with what-if simulation</h3><p data-astro-cid-q5fravpf>The dashboard brings cumulative shipments, an EWMA trend forecast, and daily shipment volume by product into one interface, alongside scenario controls for demand changes and logistics delays. Users can compare assumptions against transit and asset-cycle metrics to inform allocation decisions.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>What-if simulation interface for demand and logistics delays, showing cumulative shipments, an EWMA trend, and daily volume by product.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Connecting each container’s journey through its serial number</h3><p data-astro-cid-q5fravpf>The serial-level view separates the asset loop into inventory, outbound transit, time at the customer, and return transit, with manufacture dates, loop progress, and expected return timing. A registry provides product, customer, status, and project-defined compliance filters, connecting individual-container detail to the broader asset pool.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.0047732696897373" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>Serial-level container detail showing customer, manufacture date, loop stages, and expected return timing.</figcaption>
+  </figure><figure style="--photo-ratio:1.9292237442922375" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-return-status-487242a09b85-845.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-return-status-487242a09b85-845.webp" width="845" height="438" alt="Returnable-container status summary and serial registry with status, product, customer, and compliance filters." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>Returnable-container status summary and serial registry with status, product, customer, and compliance filters.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Linking customer dwell time to fleet-wide flows</h3><p data-astro-cid-q5fravpf>Customer-level micro-simulation compares demand, observed dwell time, and documented loop time, then projects container availability over time for a specified allocation. This supports examining each customer’s demand and return cycle when planning capacity.</p><p data-astro-cid-q5fravpf>A Sankey diagram visualizes the asset pool, project-defined compliance categories, and flows between available, in-transit, and customer-held assets. Compliance indicators reflect prototype configuration rather than a legal determination.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.302452316076294" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-customer-simulation-16bf90be82f3-845.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-customer-simulation-16bf90be82f3-845.webp" width="845" height="367" alt="Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>Customer-level demand and dwell-time analysis with an availability simulation for a dedicated container allocation.</figcaption>
+  </figure><figure style="--photo-ratio:1.5297297297297296" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-fleet-lifecycle-5940de82bf5a-849.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-fleet-lifecycle-5940de82bf5a-849.webp" width="849" height="555" alt="Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>Sankey view of the asset lifecycle; compliance labels reflect project conditions configured in the prototype.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Adding AI to scenario analysis</h3><p data-astro-cid-q5fravpf>Our team integrated AI decision support through an API so users could ask natural-language questions about demand, logistics, and policy changes. The screenshots use a hypothetical 20% export tariff to demonstrate recommendations for further simulation, customer outreach, and asset redeployment based on the dashboard snapshot.</p><p data-astro-cid-q5fravpf>These are prototype scenario-analysis outputs. The responses do not establish that simulations were completed, recommendations were executed, or policy impacts were validated.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.5751879699248121" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-ai-recommendations-1091a5beb841-838.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-ai-recommendations-1091a5beb841-838.webp" width="838" height="532" alt="Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>Prototype AI output proposing simulations and allocation responses to a hypothetical tariff scenario.</figcaption>
+  </figure><figure style="--photo-ratio:1.5754189944134078" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-ai-scenario-chat-fb4fe5c9f3bf-846.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-ai-scenario-chat-fb4fe5c9f3bf-846.webp" width="846" height="537" alt="AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>AI conversation prompted with a hypothetical 20% export tariff; this is not evidence of an actual policy or a completed impact estimate.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Technical implementation and modeled outcomes</h3><p data-astro-cid-q5fravpf>The technical work included Python and SQL data processing, ETL pipelines, and a modular architecture, bringing the digital twin, simulation, and AI decision support into a demonstrable prototype.</p><p data-astro-cid-q5fravpf>We used the prototype to compare how different allocation decisions affected container utilization and stockout risk under changes in demand and shipping times. The results describe simulated scenarios.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-simulation-dashboard-361b7c8eb010-838.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-simulation-dashboard-361b7c8eb010-838.webp" width="838" height="577" alt="Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>Additional what-if dashboard screenshot preserving the overall view of demand, logistics, and asset-cycle metrics.</figcaption>
+  </figure>
+  </div>
  </div><p data-astro-cid-q5fravpf>The system-interface screenshots show the project prototype and simulations.</p>
  </div>
  <h2 data-astro-cid-6b726csw>More Projects</h2><div class="cards" data-astro-cid-6b726csw><a class="apex-text-card apex-tilt-photo" id="card-yuki-personal-pc-studio" href="/projects/yuki-personal-pc-studio/" data-apex-article="yuki-personal-pc-studio" aria-label="Yuki Personal PC Studio" aria-describedby="caption-yuki-personal-pc-studio" data-astro-cid-y2vllrex>

@@ -214,7 +214,7 @@
     main>.wrap{background:rgba(0,0,0,.4);backdrop-filter:blur(40px);padding:0 4%}
   </style>
  </noscript>
-<link rel="stylesheet" href="/_astro/_..DUiQjIsa.css"></head>
+<link rel="stylesheet" href="/_astro/_..BLDRZtuM.css"></head>
 <body class="detail">
  <script id="portfolio-data" type="application/json">{"locale":"ja","activeId":"mrs-angel","dates":[],"active":{"id":"mrs-angel","title":"Mrs.Angel 台湾タピオカ専門店","category":"起業経験","about":"日本の大学に通っていた頃、大学内のタピオカ店のアルバイトに応募しました。経営者との会話で運営のアイデアを話すと、具体的な提案で説得してほしいと言われました。そこで、商品や運営方法の改善案を事業計画にまとめ、その後、店のマネージャーになりました。","achievement":"共同経営者と約6週間で開業準備を進め、開店後はシフト、決済、原材料、運営コストを管理しました。","cover":{"src":"/assets/responsive/cover-mrs-angel-b6e48a47100b-796.webp","fit":"cover"}},"resume":"/assets/resume/CV_Jarvis_Lin_JP.pdf","experienceUrl":"/ja/#section-3","sectionNames":["ホーム","自己紹介","経歴","スキル","リンク"],"contact":{"email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"Home":"ホーム","Summary":"自己紹介","Experience":"経歴","Skills":"スキル","Links":"リンク","Photos":"写真","Language options":"言語を選択","Languages":"言語","Open to work":"仕事のご相談を受付中","Business Learner":"ビジネスを学ぶ","JarvisLin":"Jarvis Lin","Jarvis Lin":"Jarvis Lin","Taipei, TW":"台湾・台北","Selected Projects":"主なプロジェクト","Special Projects":"協業・交流","Supply Chain Projects":"サプライチェーンのプロジェクト","Taiwan–Arizona Semiconductor Corridor Research":"台湾・アリゾナ半導体産業の調査","Independent Project":"自主研究","Supply ChainConsultant(Capstone)":"サプライチェーンコンサルタント（修士課程の実践プロジェクト）","Supply Chain Consultant(Capstone)":"サプライチェーンコンサルタント（修士課程の実践プロジェクト）","Founder":"創業者","Yuki Professional PC Studio Ecommerce":"Yuki カスタムPC工房","Mrs. Angel – Taiwanese Tapioca SpecialtyTaiwanese Fried Chicken in Kyodo":"台湾タピオカ専門店 Mrs.Angel／台湾悪魔鶏排 経堂店","Franchise & Campus Launch Project":"フランチャイズ加盟・大学内出店","CRISPY CHICKEN n' TOMATO, Kokushikan University":"CRISPY CHICKEN n’ TOMATO 国士舘大学店","Operation Manager":"店舗運営マネージャー","妍見語茶 at Kokushikan University":"国士舘大学｜妍見語茶","Part-Time Experience in Food Service, Sales, and Events":"飲食・販売・イベントでのアルバイト経験","Commercial Skills":"ビジネススキル","Business Development":"事業開発","Market Research & Analysis":"市場調査・分析","Client Relations":"顧客との関係構築","Cross-Functional Collaboration":"部門間の連携","Commercial Negotiation":"商談・交渉","Data Analysis (Excel / Power BI)":"データ分析（Excel／Power BI）","Trilingual Business Communication":"中国語・日本語・英語でのビジネスコミュニケーション","Chinese":"中国語","English":"英語","Japanese":"日本語","Education & Certificates":"学歴・資格","Master of Science - MS, Logistics,Supply Chain Management":"サプライチェーンマネジメント修士","Arizona State University — 2025/08~2026/05":"アリゾナ州立大学｜2025/08–2026/05","Bachelor of Business Administration":"経営学士","Kokushikan University — 2019/04~2023/03":"国士舘大学｜2019/04–2023/03","Download CV":"履歴書をダウンロード","About The Project":"プロジェクト概要","Achievements":"成果と学び","Live Project":"プロジェクトを見る","Read the full article":"全文を読む","Collapse article":"閉じる","More Projects":"その他のプロジェクト","Back to Experience":"経歴に戻る","Co-Founder":"共同創業者"},"paragraphs":{}}</script>
 	
@@ -313,13 +313,15 @@
 .apex-article-body > :last-child { margin-bottom: 0; }
 
 .apex-article-section { scroll-margin-top: 32px; }
-.apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
+.apex-about-details, .apex-achievement-details, .apex-article-section .apex-article-body { width: 100%; padding: 0; color: #fff; }
 .apex-article-gallery {
+  container-type: inline-size;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   margin: 0 0 20px;
 }
+.apex-article-gallery .photo-row { display: flex; flex-direction: column; gap: 18px; }
 .apex-article-gallery figure { min-width: 0; margin: 0; }
 .apex-article-gallery img {
   display: block;
@@ -433,26 +435,26 @@
   font-size: 24px;
   line-height: 1.35;
 }
+@property --article-fade { syntax: "<length>"; inherits: false; initial-value: 104px; }
+.apex-reveal { position: relative; width: 100%; min-width: 0; }
+.apex-reveal.is-folded {
+  height: 218px;
+  overflow: clip;
+  mask-image: linear-gradient(#000 calc(100% - var(--article-fade, 104px)), transparent);
+}
 .apex-inline-preview {
-  display: block; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; font: inherit; text-align: start;
-  position: relative;
-  height: 8.25em;
-  overflow: hidden;
-  color: #fff;
-  cursor: pointer;
-  mask-image: linear-gradient(to bottom, #000 0%, #000 40%, rgba(0,0,0,.7) 60%, rgba(0,0,0,.3) 80%, transparent 100%);
-  filter: none;
+  position: absolute; inset: 0; z-index: 1;
+  width: 100%; height: 100%; border: 0; padding: 0;
+  background: transparent; cursor: pointer;
 }
 .apex-inline-preview::after {
   content: "";
-  position: absolute;
-  inset: 3.3em 0 0;
-  pointer-events: none;
-  backdrop-filter: blur(3px);
-  mask-image: linear-gradient(transparent, #000);
+  position: absolute; inset: auto 0 0; height: 104px;
+  backdrop-filter: blur(4px);
+  mask-image: linear-gradient(transparent, #000 75%);
 }
-.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; }
-.apex-article-body[hidden], .apex-article-section[hidden] { display: none !important; }
+.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; outline-offset: -2px; }
+.apex-article-section[hidden] { display: none !important; }
 a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, [data-framer-name="Made in Framer"] { display: none !important; }
 .framer-q1fycs.apex-card-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) !important; gap: 20px !important; width: 100% !important; }
 .apex-framework-source { margin-top: 16px; }
@@ -496,15 +498,29 @@ a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, 
   padding: 0; border: 0; background: transparent; border-radius: 8px; cursor: zoom-in;
 }
 .apex-article-gallery .apex-figure-photo img { width: auto; max-width: 100%; }
+@container (min-width: 488px) {
+  .apex-article-gallery .photo-row { flex-direction: row; }
+  .apex-article-gallery figure:not(:only-child) {
+    flex: calc(10 * var(--photo-ratio)) 1 0px;
+  }
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo,
+  .apex-article-gallery figure:not(:only-child) .apex-figure-photo img {
+    width: 100%;
+    aspect-ratio: var(--photo-ratio);
+    max-height: 540px;
+    object-position: center;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   #apex-dock-language:not(.apex-article-language,.apex-dock-ready) { visibility: hidden; }
   #apex-dock-language.apex-dock-ready:not(.apex-article-language) {
     animation: apex-language-enter .85s cubic-bezier(.22,.65,.3,1) .5s backwards;
   }
 }
+/* Keep the backdrop visible while the glass button slides into view. */
 @keyframes apex-language-enter {
-  from { opacity: 0; transform: translateY(calc(50% + 130px)); }
-  to { opacity: 1; transform: translateY(50%); }
+  from { transform: translateY(calc(100% + var(--dock-language-bottom, 76px))); }
+  to { transform: translateY(50%); }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .apex-tilt-photo { transition: rotate .32s ease-out, transform .32s ease-out; }
@@ -710,89 +726,106 @@ a[data-apex-article].apex-tilt-photo {
 
 
  
- <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language">
- <button type="button" class="apex-language-trigger" aria-label="言語を選択" aria-controls="language-options" aria-expanded="false">
-  <span class="apex-language-symbol" aria-hidden="true"><b>A</b><b>文</b></span>
+ <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language" data-astro-cid-mnehnta4>
+ 
+ <button type="button" class="apex-language-trigger" aria-label="言語を選択" aria-controls="language-options" aria-expanded="false" data-astro-cid-mnehnta4>
+  <span class="apex-language-symbol" aria-hidden="true" data-astro-cid-mnehnta4><b data-astro-cid-mnehnta4>A</b><b data-astro-cid-mnehnta4>文</b></span>
  </button>
- <ul id="language-options" aria-label="言語" inert>
-  <li><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中</a></li><li><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="true">日</a></li><li><a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English">EN</a></li>
+ <ul id="language-options" aria-label="言語" inert data-astro-cid-mnehnta4>
+  <li data-astro-cid-mnehnta4><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" data-astro-cid-mnehnta4>中</a></li><li data-astro-cid-mnehnta4><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="true" data-astro-cid-mnehnta4>日</a></li><li data-astro-cid-mnehnta4><a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English" data-astro-cid-mnehnta4>EN</a></li>
  </ul>
 </div>
  
 
  <template id="project-reading">
  
+ 
+ 
  <section class="framer-58v0yv apex-article-section" id="apex-full-article" data-article="mrs-angel" tabindex="-1" aria-labelledby="apex-article-heading">
   <div class="framer-16p9p7i" data-framer-component-type="RichTextContainer">
    <p id="apex-article-heading" role="heading" aria-level="3" class="framer-text framer-styles-preset-4mnsbq" style="--framer-text-color:#ffb800">本文</p>
   </div>
-  <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="本文を読む" aria-controls="article-content">ポスター制作や商品改善の経験を積んだ後、経堂商店街での出店について話し合い、Mrs.Angel の準備と運営に参加しました。当時の経験記録では、構想から開店まで約1か月半でした。 営業を始めてから、開業は出発点にすぎないと知りました。シフト、POSや決済サービスの契約、原材料の調整、税務申告、損益計算まで、一つずつ対応する必要がありました。 秋になると売上が大きく落ちました。台湾でのタピオカの飲み方をそのまま日本に当てはめることはできず、季節によって受け入れられ方も変わると分かりました。芋圓などを追加して品ぞろえを見直し、早い段階で Uber Eats も導入しました。 その後、コロナ禍で来店客がさらに減少しました。早期にデリバリーを導入したことで、影響が拡大する前から一定の顧客を獲得できていたことが、店を支える重要な判断になりました。 初めて実際に関わった飲食事業でした。店を開く以上に難しかったのは、商品、人員、費用を日々調整し、需要の変化に対応して営業を続けることです。後に運営やサプライチェーンの課題を考える原点になりました。大学卒業後に台湾へ戻ってからは、2024年4月までリモートでUber Eatsの店舗設定や販促施策の見直しを続けました。 以下は後年の店舗とプラットフォームの記録です。2025〜2026年の統計を含むため、上記の大学時代の起業経験とは分けて掲載しています。</button>
-  <div class="apex-article-body" id="article-content" hidden><h3 data-astro-cid-q5fravpf>大学内のタピオカ店から</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="apex-reveal is-folded">
+   <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="本文を読む" aria-controls="article-content"></button>
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>大学内のタピオカ店から</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.3368740515933233" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-tea-drink-record-30af16accf05-881.webp" width="881" height="659" alt="タピオカドリンクの記録。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>タピオカドリンクの記録。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.7371349095966621" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-harvest-festival-2019-aa8306da3730-530.webp" width="530" height="719" alt="収穫祭への出店と当時のSNS投稿。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>収穫祭への出店と当時のSNS投稿。</figcaption>
   </figure>
- </div><h3 data-astro-cid-q5fravpf>アイデアを実際の店舗にする</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>ポスター制作や商品改善の経験を積んだ後、経堂商店街での出店について話し合い、Mrs.Angel の準備と運営に参加しました。当時の経験記録では、構想から開店まで約1か月半でした。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>営業を始めてから、開業は出発点にすぎないと知りました。シフト、POSや決済サービスの契約、原材料の調整、税務申告、損益計算まで、一つずつ対応する必要がありました。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>アイデアを実際の店舗にする</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>ポスター制作や商品改善の経験を積んだ後、経堂商店街での出店について話し合い、Mrs.Angel の準備と運営に参加しました。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>営業を始めてから、開業は出発点にすぎないと知りました。シフト、POSや決済サービスの契約、原材料の調整、税務申告、損益計算まで、一つずつ対応する必要がありました。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-kyodo-promotion.png" width="405" height="411" alt="経堂 Mrs.Angel のドリンク販促画像。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>経堂 Mrs.Angel のドリンク販促画像。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>季節の変化とコロナ禍</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>秋になると売上が大きく落ちました。台湾でのタピオカの飲み方をそのまま日本に当てはめることはできず、季節によって受け入れられ方も変わると分かりました。芋圓などを追加して品ぞろえを見直し、早い段階で Uber Eats も導入しました。</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>その後、コロナ禍で来店客がさらに減少しました。早期にデリバリーを導入したことで、影響が拡大する前から一定の顧客を獲得できていたことが、店を支える重要な判断になりました。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:0.5626740947075209" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-chicken-delivery-listings.png" width="404" height="718" alt="Mrs.Angel と台灣惡魔雞排が同じページに表示されたデリバリーサービス画面。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel と台灣惡魔雞排が同じページに表示されたデリバリーサービス画面。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.6541666666666667" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-uber-eats-launch.png" width="471" height="720" alt="Uber Eats の配送用品と販促物。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>Uber Eats の配送用品と販促物。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>開業は始まり、経営は日々の仕事</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>初めて実際に関わった飲食事業でした。店を開く以上に難しかったのは、商品、人員、費用を日々調整し、需要の変化に対応して営業を続けることです。後に運営やサプライチェーンの課題を考える原点になりました。大学卒業後に台湾へ戻ってからは、2024年4月までリモートでUber Eatsの店舗設定や販促施策の見直しを続けました。</p><h3 data-astro-cid-q5fravpf>その後のデリバリーサービスの記録</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>以下は後年の店舗とプラットフォームの記録です。2025〜2026年の統計を含むため、上記の大学時代の起業経験とは分けて掲載しています。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-platform-listing-0cf38b850b1c-578.webp" width="578" height="718" alt="後年のデリバリーサービス上の店舗画面。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>後年のデリバリーサービス上の店舗画面。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure>
+  </div><div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.1825192802056557" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-top-eats-0c0036b36541-849.webp" width="849" height="389" alt="2026年5月の評価期間が表示された Top Eats 画面。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>2026年5月の評価期間が表示された Top Eats 画面。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:2.2433862433862433" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-operations-2025-2026-53f45f9532f9-848.webp" width="848" height="378" alt="2025年5月1日〜2026年4月30日の運営統計。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>2025年5月1日〜2026年4月30日の運営統計。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>当時の記録</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.2405609492988134" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-products-4c2199db3222-960.webp" width="1150" height="927" alt="当時の Mrs.Angel のドリンク。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>当時の Mrs.Angel のドリンク。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.1788908765652952" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-storefront-0e32ec47365e-659.webp" width="659" height="559" alt="経堂商店街の店舗。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>経堂商店街の店舗。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.3379790940766552" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-interior-c9ca27397461-960.webp" width="1152" height="861" alt="Mrs.Angel の店内。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel の店内。</figcaption>
   </figure>
+  </div>
  </div></div>
+  </div>
  </section>
 </template>
  
@@ -1018,13 +1051,13 @@ a[data-apex-article].apex-tilt-photo {
  </div>
 </a></template>
  
- <script src="/_astro/portfolio.BLn_HGOt.js"></script><noscript>
+ <script src="/_astro/portfolio.DGM7rn2e.js"></script><noscript>
  
  <header class="top wrap">
   <a href="/ja/#card-mrs-angel" class="back">← 経歴に戻る</a>
   <div class="tools">
-   <nav class="languages" aria-label="言語を選択">
- <a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中</a><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page">日</a>
+   <nav class="languages" aria-label="言語を選択" data-astro-cid-mnehnta4>
+ <a href="/projects/mrs-angel/" hreflang="en" lang="en" aria-label="English" data-astro-cid-mnehnta4>EN</a><a href="/zh/projects/mrs-angel/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" data-astro-cid-mnehnta4>中</a><a href="/ja/projects/mrs-angel/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page" data-astro-cid-mnehnta4>日</a>
 </nav>
    <details class="resume"><summary class="gold">履歴書をダウンロード</summary><a lang="en" href="/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a" download>English</a><a lang="zh-Hant" href="/assets/resume/CV_Jarvis_Lin_CN.pdf" download>中文</a><a lang="ja" href="/assets/resume/CV_Jarvis_Lin_JP.pdf" download>日本語</a></details>
 <script type="module">(()=>{let e=`a.framer-nnkAO`,t=document.getElementById(`resume-options`);if(!t)return;let n;function r(){for(let r of document.querySelectorAll(e))(r.closest(`.framer-2k6xga-container`)||r.parentElement).setAttribute(`data-cv-host`,``),r.getAttribute(`aria-controls`)!==t.id&&(r.setAttribute(`aria-controls`,t.id),r.setAttribute(`role`,`button`),r.setAttribute(`aria-expanded`,String(r===n)))}r(),new MutationObserver(r).observe(document.body,{childList:!0,subtree:!0});let i;function a(){!n&&i&&(i=null,t.hidden=!0)}t.addEventListener(`transitionend`,e=>{e.target===t&&e.propertyName===`height`&&a()});let o,s=matchMedia(`(any-hover: hover) and (any-pointer: fine)`);function c(e=!1){clearTimeout(o),n&&(n.setAttribute(`aria-expanded`,`false`),e&&n.focus({preventScroll:!0}),n=null,t.inert=!0,t.parentElement.removeAttribute(`data-cv-open`),t.removeAttribute(`data-open`),t.getAnimations().length||a())}function l(){if(!i)return;let e=i.getBoundingClientRect();!e.width||e.bottom<0||e.top>innerHeight?(c(),a()):t.style.setProperty(`--cap`,i.offsetHeight+`px`)}function u(e){let n=e.closest(`.framer-2k6xga-container`)||e.parentElement;n.setAttribute(`data-cv-host`,``),t.parentElement!==n&&n.append(t),i=e,t.inert=!1,t.hidden=!1;let r=e.getBoundingClientRect();t.dataset.side=r.bottom+135>innerHeight&&r.top>135?`above`:`below`,n.toggleAttribute(`data-cv-up`,t.dataset.side===`above`),l(),t.offsetHeight,n.setAttribute(`data-cv-open`,``),t.setAttribute(`data-open`,``)}function d(e,r){let o=n===e;if(c(),o)return;i&&i!==e&&a(),n=e;let s=e.querySelector(`p`);s&&(t.style.fontFamily=getComputedStyle(s).fontFamily);let l=document.documentElement.lang.split(`-`)[0];t.setAttribute(`aria-label`,{ja:`履歴書の言語`,zh:`履歷語言`}[l]||`Résumé language`),n.setAttribute(`aria-expanded`,`true`),u(e),r&&t.querySelector(`a`).focus({preventScroll:!0})}document.addEventListener(`pointerover`,r=>{if(r.pointerType!==`mouse`||!s.matches)return;let i=r.target.closest?.(e);(t.contains(r.target)||i)&&clearTimeout(o),i&&i!==n&&d(i,!1)}),document.addEventListener(`pointerout`,e=>{if(!n||e.pointerType!==`mouse`||!s.matches)return;let r=t.parentElement;r.contains(e.target)&&!r.contains(e.relatedTarget)&&(clearTimeout(o),o=setTimeout(()=>c(),100))}),window.addEventListener(`click`,r=>{let i=r.target.closest?.(e);if(i){if(r.preventDefault(),r.stopImmediatePropagation(),r.detail&&r.pointerType===`mouse`&&s.matches&&n===i)return;d(i,!r.detail)}else t.contains(r.target)?r.target.closest(`a`)&&c(!0):c()},!0),document.addEventListener(`keydown`,r=>{let i=r.target.closest?.(e);if(r.key===`Escape`&&n)r.preventDefault(),c(!0);else if(i&&[` `,`ArrowDown`].includes(r.key))r.preventDefault(),n?t.querySelector(`a`).focus():d(i,!0);else if(t.contains(r.target)&&[`ArrowUp`,`ArrowDown`].includes(r.key)){r.preventDefault();let e=[...t.querySelectorAll(`a`)];e[(e.indexOf(r.target)+(r.key===`ArrowUp`?-1:1)+e.length)%e.length].focus()}}),document.addEventListener(`focusin`,e=>{n&&!n.contains(e.target)&&!t.contains(e.target)&&c()}),window.addEventListener(`resize`,l),window.addEventListener(`scroll`,l,!0),window.addEventListener(`pagehide`,()=>c())})();</script>
@@ -1038,72 +1071,86 @@ a[data-apex-article].apex-tilt-photo {
  <img class="lead" style="object-fit:cover" src="/assets/responsive/cover-mrs-angel-b6e48a47100b-796.webp" alt="" fetchpriority="high" data-astro-cid-6b726csw>
  <div class="reading" data-astro-cid-6b726csw>
   <h2 data-astro-cid-6b726csw>プロジェクト概要</h2><p data-astro-cid-6b726csw>日本の大学に通っていた頃、大学内のタピオカ店のアルバイトに応募しました。経営者との会話で運営のアイデアを話すと、具体的な提案で説得してほしいと言われました。そこで、商品や運営方法の改善案を事業計画にまとめ、その後、店のマネージャーになりました。</p>
+  
   <h2 data-astro-cid-6b726csw>成果と学び</h2><p data-astro-cid-6b726csw>共同経営者と約6週間で開業準備を進め、開店後はシフト、決済、原材料、運営コストを管理しました。</p>
+  
   <h3 data-astro-cid-q5fravpf>大学内のタピオカ店から</h3><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.3368740515933233" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-tea-drink-record-30af16accf05-881.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-tea-drink-record-30af16accf05-881.webp" width="881" height="659" alt="タピオカドリンクの記録。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>タピオカドリンクの記録。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.7371349095966621" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-harvest-festival-2019-aa8306da3730-530.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-harvest-festival-2019-aa8306da3730-530.webp" width="530" height="719" alt="収穫祭への出店と当時のSNS投稿。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>収穫祭への出店と当時のSNS投稿。</figcaption>
   </figure>
- </div><h3 data-astro-cid-q5fravpf>アイデアを実際の店舗にする</h3><p data-astro-cid-q5fravpf>ポスター制作や商品改善の経験を積んだ後、経堂商店街での出店について話し合い、Mrs.Angel の準備と運営に参加しました。当時の経験記録では、構想から開店まで約1か月半でした。</p><p data-astro-cid-q5fravpf>営業を始めてから、開業は出発点にすぎないと知りました。シフト、POSや決済サービスの契約、原材料の調整、税務申告、損益計算まで、一つずつ対応する必要がありました。</p><div data-astro-cid-q5fravpf>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>アイデアを実際の店舗にする</h3><p data-astro-cid-q5fravpf>ポスター制作や商品改善の経験を積んだ後、経堂商店街での出店について話し合い、Mrs.Angel の準備と運営に参加しました。</p><p data-astro-cid-q5fravpf>営業を始めてから、開業は出発点にすぎないと知りました。シフト、POSや決済サービスの契約、原材料の調整、税務申告、損益計算まで、一つずつ対応する必要がありました。</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <a href="/assets/experience/mrs-angel-kyodo-promotion.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-kyodo-promotion.png" width="405" height="411" alt="経堂 Mrs.Angel のドリンク販促画像。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>経堂 Mrs.Angel のドリンク販促画像。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>季節の変化とコロナ禍</h3><p data-astro-cid-q5fravpf>秋になると売上が大きく落ちました。台湾でのタピオカの飲み方をそのまま日本に当てはめることはできず、季節によって受け入れられ方も変わると分かりました。芋圓などを追加して品ぞろえを見直し、早い段階で Uber Eats も導入しました。</p><p data-astro-cid-q5fravpf>その後、コロナ禍で来店客がさらに減少しました。早期にデリバリーを導入したことで、影響が拡大する前から一定の顧客を獲得できていたことが、店を支える重要な判断になりました。</p><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:0.5626740947075209" data-astro-cid-q5fravpf>
    <a href="/assets/experience/mrs-angel-chicken-delivery-listings.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-chicken-delivery-listings.png" width="404" height="718" alt="Mrs.Angel と台灣惡魔雞排が同じページに表示されたデリバリーサービス画面。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel と台灣惡魔雞排が同じページに表示されたデリバリーサービス画面。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:0.6541666666666667" data-astro-cid-q5fravpf>
    <a href="/assets/experience/mrs-angel-uber-eats-launch.png" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/experience/mrs-angel-uber-eats-launch.png" width="471" height="720" alt="Uber Eats の配送用品と販促物。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>Uber Eats の配送用品と販促物。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>開業は始まり、経営は日々の仕事</h3><p data-astro-cid-q5fravpf>初めて実際に関わった飲食事業でした。店を開く以上に難しかったのは、商品、人員、費用を日々調整し、需要の変化に対応して営業を続けることです。後に運営やサプライチェーンの課題を考える原点になりました。大学卒業後に台湾へ戻ってからは、2024年4月までリモートでUber Eatsの店舗設定や販促施策の見直しを続けました。</p><h3 data-astro-cid-q5fravpf>その後のデリバリーサービスの記録</h3><p data-astro-cid-q5fravpf>以下は後年の店舗とプラットフォームの記録です。2025〜2026年の統計を含むため、上記の大学時代の起業経験とは分けて掲載しています。</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-platform-listing-0cf38b850b1c-578.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-platform-listing-0cf38b850b1c-578.webp" width="578" height="718" alt="後年のデリバリーサービス上の店舗画面。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>後年のデリバリーサービス上の店舗画面。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure>
+  </div><div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:2.1825192802056557" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-top-eats-0c0036b36541-849.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-top-eats-0c0036b36541-849.webp" width="849" height="389" alt="2026年5月の評価期間が表示された Top Eats 画面。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>2026年5月の評価期間が表示された Top Eats 画面。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:2.2433862433862433" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-operations-2025-2026-53f45f9532f9-848.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-operations-2025-2026-53f45f9532f9-848.webp" width="848" height="378" alt="2025年5月1日〜2026年4月30日の運営統計。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>2025年5月1日〜2026年4月30日の運営統計。</figcaption>
   </figure>
+  </div>
  </div><h3 data-astro-cid-q5fravpf>当時の記録</h3><div data-astro-cid-q5fravpf>
-  <figure data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.2405609492988134" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-products-4c2199db3222-960.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-products-4c2199db3222-960.webp" width="1150" height="927" alt="当時の Mrs.Angel のドリンク。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>当時の Mrs.Angel のドリンク。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.1788908765652952" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-storefront-0e32ec47365e-659.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-storefront-0e32ec47365e-659.webp" width="659" height="559" alt="経堂商店街の店舗。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>経堂商店街の店舗。</figcaption>
-  </figure><figure data-astro-cid-q5fravpf>
+  </figure><figure style="--photo-ratio:1.3379790940766552" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/mrs-angel-interior-c9ca27397461-960.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/mrs-angel-interior-c9ca27397461-960.webp" width="1152" height="861" alt="Mrs.Angel の店内。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
    <figcaption data-astro-cid-q5fravpf>Mrs.Angel の店内。</figcaption>
   </figure>
+  </div>
  </div>
  </div>
  <h2 data-astro-cid-6b726csw>その他のプロジェクト</h2><div class="cards" data-astro-cid-6b726csw><a class="apex-text-card apex-tilt-photo" id="card-taiwan-devil-chicken" href="/ja/projects/taiwan-devil-chicken/" data-apex-article="taiwan-devil-chicken" aria-label="台灣惡魔雞排 経堂店" aria-describedby="caption-taiwan-devil-chicken" data-astro-cid-y2vllrex>
