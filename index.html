@@ -440,25 +440,25 @@
   font-size: 24px;
   line-height: 1.35;
 }
+@property --article-fade { syntax: "<length>"; inherits: false; initial-value: 104px; }
+.apex-reveal { position: relative; width: 100%; min-width: 0; }
+#section-3 .apex-reveal.is-folded {
+  height: 218px;
+  overflow: clip;
+  mask-image: linear-gradient(#000 calc(100% - var(--article-fade, 104px)), transparent);
+}
 .apex-inline-preview {
-  display: block; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; font: inherit; text-align: start;
-  position: relative;
-  height: 8.25em;
-  overflow: hidden;
-  color: #fff;
-  cursor: pointer;
-  mask-image: linear-gradient(to bottom, #000 0%, #000 40%, rgba(0,0,0,.7) 60%, rgba(0,0,0,.3) 80%, transparent 100%);
-  filter: none;
+  position: absolute; inset: 0; z-index: 1;
+  width: 100%; height: 100%; border: 0; padding: 0;
+  background: transparent; cursor: pointer;
 }
 .apex-inline-preview::after {
   content: "";
-  position: absolute;
-  inset: 3.3em 0 0;
-  pointer-events: none;
-  backdrop-filter: blur(3px);
-  mask-image: linear-gradient(transparent, #000);
+  position: absolute; inset: auto 0 0; height: 104px;
+  backdrop-filter: blur(4px);
+  mask-image: linear-gradient(transparent, #000 75%);
 }
-.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; }
+.apex-inline-preview:focus-visible { outline: 2px solid #ffb800; outline-offset: -2px; }
 .apex-article-body[hidden], .apex-article-section[hidden] { display: none !important; }
 a[href*="lemonsqueezy.com"], a[href*="framer.com/"], #__framer-badge-container, [data-framer-name="Made in Framer"] { display: none !important; }
 .framer-q1fycs.apex-card-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) !important; gap: 20px !important; width: 100% !important; }
@@ -1005,9 +1005,11 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-arizona-networking-memoir" data-astro-cid-y2vllrex>Meals and conversations in Arizona about business and life.</span>
  </div>
 </a></div>
-    </section><section>
+    </section><section tabindex="-1">
      <h3>Supply Chain Projects</h3>
-     <div class="apex-card-grid"><a class="apex-text-card apex-tilt-photo" id="card-milk-tea-supply-chain" href="/projects/milk-tea-supply-chain/" data-apex-article="milk-tea-supply-chain" aria-label="Bubble Tea Shop Supply Chain" aria-describedby="caption-milk-tea-supply-chain" data-astro-cid-y2vllrex>
+     <div class="apex-reveal is-folded">
+       <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="Show all supply chain projects" aria-controls="supply-projects"></button>
+       <div id="supply-projects" class="apex-card-grid" inert><a class="apex-text-card apex-tilt-photo" id="card-milk-tea-supply-chain" href="/projects/milk-tea-supply-chain/" data-apex-article="milk-tea-supply-chain" aria-label="Bubble Tea Shop Supply Chain" aria-describedby="caption-milk-tea-supply-chain" data-astro-cid-y2vllrex>
  <div class="project-artwork" data-astro-cid-y2vllrex>
   <img class="apex-project-cover" src="/assets/responsive/cover-bubble-tea-supply-chain-08f2ba021c2b-960.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
@@ -1085,12 +1087,12 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-tony-chocolonely" data-astro-cid-y2vllrex>Ethical sourcing model versus financial and operational challenges.</span>
  </div>
 </a></div>
-    </section>
+    </div></section>
    </div>
   </template>
  
  <script src="/_astro/story.CWMAKXak.js"></script>
- <script src="/_astro/portfolio.DkVB7TZl.js"></script><noscript>
+ <script src="/_astro/portfolio.fae06447.js"></script><noscript>
  
  <header class="top wrap">
   <span class="status">Open to work</span>

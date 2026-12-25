@@ -658,7 +658,7 @@
       const preview = event.target.closest('button.apex-inline-preview');
       if (preview) {
         const body = document.getElementById(preview.getAttribute('aria-controls'));
-        if (body?.classList.contains('apex-article-body')) {
+        if (body?.matches('.apex-article-body, #supply-projects')) {
           event.stopImmediatePropagation();
           revealArticle(preview, body, event.detail === 0);
         }
