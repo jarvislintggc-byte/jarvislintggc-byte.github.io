@@ -225,6 +225,8 @@
     entranceFrame = requestAnimationFrame(waitForDock);
   }
 
+  // Set the SVG itself so mobile browsers need no CSS path support.
+  const cameraPath = 'M44 66H80L98 38H158L176 66H212Q232 66 232 86V198Q232 218 212 218H44Q24 218 24 198V86Q24 66 44 66Z M170 141A42 42 0 1 1 86 141A42 42 0 1 1 170 141Z';
   function updateDock(main) {
     const home = !activeId;
     control.classList.toggle('apex-article-language', !home);
@@ -248,6 +250,11 @@
       dock.querySelectorAll('a').forEach((link, index) => {
         if (sectionNames[index] && link.getAttribute('aria-label') !== sectionNames[index]) link.setAttribute('aria-label', sectionNames[index]);
         link.toggleAttribute('data-life-nav', index === 4);
+        if (index === 4) {
+          for (const path of link.querySelectorAll('[data-framer-name="Icon"] svg path')) {
+            if (path.getAttribute('d') !== cameraPath) path.setAttribute('d', cameraPath);
+          }
+        }
       });
     }
   }
@@ -508,28 +515,46 @@
   }
 
   let contacts;
+  const mobileContacts = matchMedia('(max-width:809px)');
   let bubbleObserver;
+  let contactVisibility;
   function mountContacts(main) {
     const group = main.querySelector('#section-1 [data-framer-name="links"]');
     const bubble = document.querySelector('.home-bubble-trigger');
     if (!group || !bubble || contacts === group) return;
     bubbleObserver?.disconnect();
+    contactVisibility?.disconnect();
     contacts = group;
+    const linkedin = group.querySelector('a[href*="linkedin.com/"]');
+    const fullLabel = linkedin?.textContent;
+    let inView = false;
     function syncContacts() {
-      const show = !bubble.hasAttribute('data-blurring');
+      if (group !== contacts) return;
+      const show = mobileContacts.matches ? inView : !bubble.hasAttribute('data-blurring');
       group.dataset.contactMotion = show ? 'shown' : 'hidden';
       if (show && !group.hasAttribute('data-contact-entered')) {
         group.setAttribute('data-contact-entered', '');
         turnContactLetters(group);
       }
     }
+    function adaptLayout() {
+      setText(linkedin, mobileContacts.matches ? 'LinkedIn · ' + contact.name : fullLabel);
+      syncContacts();
+    }
+    mobileContacts.onchange = adaptLayout;
+    // On phones, the name scrolls away before the contact links do.
+    contactVisibility = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      if (mobileContacts.matches) syncContacts();
+    }, {rootMargin:'0px 0px -84px 0px'});
     // Paint the translated layout before starting the staggered compositor animations.
     group.dataset.contactMotion = 'hidden';
     requestAnimationFrame(() => requestAnimationFrame(() => {
       if (!group.isConnected || contacts !== group) return;
       bubbleObserver = new MutationObserver(syncContacts);
       bubbleObserver.observe(bubble, {attributeFilter:['data-blurring']});
-      syncContacts();
+      contactVisibility.observe(group);
+      adaptLayout();
     }));
   }
 
