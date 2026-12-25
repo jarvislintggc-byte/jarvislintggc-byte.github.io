@@ -1,12 +1,12 @@
 import {renderPhotos} from './photos.mjs?v=sites-1';
-import {histories,renderHistory} from './history.mjs?v=sites-1';
+import {histories,renderHistory} from './history.mjs?v=sites-2';
 import {copy} from './map-copy.mjs';
 import {t,local} from './language.mjs';
 import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,LAYERS,COLORS} from './model.mjs?v=japan-1';
 import {mapExpansion} from './map-expansion.mjs';
 import {PhoenixScene} from './local-scene.mjs?v=review-1';
 import {campusDistanceKm} from './model.mjs?v=japan-1';
-import {renderCampus} from './campus.mjs?v=sites-1';
+import {renderCampus} from './campus.mjs?v=sites-2';
 const $=id=>document.getElementById(id);
 let state,scene,lastTrigger,listView;
 let sceneGeneration=0;

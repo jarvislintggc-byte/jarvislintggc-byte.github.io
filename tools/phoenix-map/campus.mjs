@@ -36,5 +36,5 @@ export function renderCampus(root, node) {
   }
   root.append(node('h3', '園區進度'), node('small', '2026 年 12 月 · 鳳凰城北部'));
   section('各廠進度與量產目標', phases, [campus, earnings, groundbreaking], true);
-  section('美國投資計畫（歷次公布總額）', investment, [...announcements, nist], false);
+  section('美國投資計畫（歷次公布總額）', investment.slice().reverse(), [...announcements, nist], false);
 }

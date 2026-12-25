@@ -266,24 +266,9 @@
 
 <!-- Apex experience content -->
 <style>
-/* The glass stays at the landing position while Framer moves the controls. */
-#dock-glass {
-  position:fixed; z-index:4; pointer-events:none; border-radius:999px;
-  background:rgb(255 255 255 / 10%);
-  -webkit-backdrop-filter:blur(18px);
-  backdrop-filter:blur(18px);
-}
-@media (prefers-reduced-motion:no-preference) {
-  #dock-glass:not([hidden]) { animation:dock-glass-enter 1.3s both; }
-  @keyframes dock-glass-enter {
-    0%, 55% { opacity:.01; }
-    100% { opacity:1; }
-  }
-}
-#main .framer-19ty9tu-container.apex-language-dock > nav {
-  background-color:transparent !important;
-  -webkit-backdrop-filter:none !important;
-  backdrop-filter:none !important;
+#main .framer-19ty9tu-container > nav {
+  backdrop-filter:blur(18px) !important;
+  -webkit-backdrop-filter:blur(18px) !important;
 }
 #section-1 [data-contact-motion] [data-framer-name="Frame 132"] {
   will-change:translate, opacity;
@@ -311,14 +296,8 @@ nav [data-life-nav] [data-framer-name="Icon"] svg path {
 @media (prefers-reduced-motion:no-preference) {
   #section-1 [data-contact-motion] p:has(+ .contact-turn) { opacity:0 }
   #section-1 .contact-turn {
-    position:absolute; inset:0; pointer-events:none; white-space:pre; color:white;
+    position:absolute; inset:0; width:100%; height:100%; pointer-events:none;
   }
-  #section-1 .contact-turn > span {
-    display:inline-block;
-    animation:contact-turn .56s cubic-bezier(.2,.75,.35,1) backwards;
-  }
-  #section-1 .contact-turn > span::before { content:attr(data-letter) }
-  @keyframes contact-turn { from {opacity:0; transform:rotateY(90deg)} }
   #section-1 [data-contact-motion]::before {
     content:""; position:absolute; inset:0 auto 0 -12px; width:3px;
     background:rgb(255 184 0 / .48); border-radius:2px;
@@ -874,7 +853,6 @@ a[data-apex-article].apex-tilt-photo {
   </style>
 
  
- <div id="dock-glass" aria-hidden="true" hidden></div>
  <div id="apex-dock-language" class="apex-dock-language apex-language-standalone" data-astro-cid-mnehnta4>
  <span class="language-hint" aria-hidden="true" data-astro-cid-mnehnta4>
   <span lang="zh-Hant" data-astro-cid-mnehnta4>中文</span> · <span lang="en" data-astro-cid-mnehnta4>English</span> · <span lang="ja" data-astro-cid-mnehnta4>日本語</span>
@@ -1181,7 +1159,7 @@ a[data-apex-article].apex-tilt-photo {
   </template>
  
  <script src="/_astro/story.BFK915Uc.js"></script>
- <script src="/_astro/portfolio.DGoP-MNi.js"></script><script>(() => {
+ <script src="/_astro/portfolio.BVPztX13.js"></script><script>(() => {
   if (!window.CSS?.highlights || !window.Highlight || !Intl.Segmenter) return;
   const motion = matchMedia('(prefers-reduced-motion: reduce), (forced-colors: active)');
   const style = document.createElement('style');

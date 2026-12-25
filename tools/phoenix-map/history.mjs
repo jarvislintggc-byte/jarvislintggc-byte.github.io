@@ -35,15 +35,26 @@ function sourceLabel(url,date,local){
   return '';
 }
 
+// Dates use YYYY, YYYY-MM or YYYY-MM-DD. Keep undated listings below dated events.
+export function newestFirst(events) {
+  return events.slice().sort(([a],[b])=>{
+    if(a===b)return 0;
+    if(a==='listing')return 1;
+    if(b==='listing')return -1;
+    return a>b ? -1 : 1;
+  });
+}
+
 export function renderHistory(root, node, events, local) {
   const section=node('details',undefined,'campus-section');
   section.open=true;
   section.append(node('summary',local('發展歷程','Development history','沿革')));
   const list=node('dl');
   const cited=new Map();
-  const keys=events.map(e=>sourceKey(e[4]));
+  const ordered=newestFirst(events);
+  const keys=ordered.map(e=>sourceKey(e[4]));
   const shared=new Set(keys.filter((key,i)=>keys.indexOf(key)!==i));
-  for (const [date,zh,en,ja,href] of events) {
+  for (const [date,zh,en,ja,href] of ordered) {
     const label=date==='listing' ? local('據點資料（未註日期）','Undated listing','拠点情報（日付記載なし）') : date;
     const entry=node('dd',local(zh,en,ja));
     const dateRow=node('dt',label,'event-date');

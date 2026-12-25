@@ -225,7 +225,6 @@
     entranceFrame = requestAnimationFrame(waitForDock);
   }
 
-  const dockGlass = document.getElementById('dock-glass');
   function updateDock(main) {
     const home = !activeId;
     control.classList.toggle('apex-article-language', !home);
@@ -242,20 +241,9 @@
       const style = getComputedStyle(wrapper);
       const shift = parseFloat(style.translate) || 0;
       followDockEntrance(wrapper);
-      // Use the layout box, independent of the animated translateY.
-      const width = wrapper.offsetWidth;
-      const height = wrapper.offsetHeight;
-      const bottom = style.bottom;
-      const right = wrapper.offsetLeft + width / 2 + shift;
-      if (dockGlass) {
-        dockGlass.style.left = (right - width) + 'px';
-        dockGlass.style.bottom = bottom;
-        dockGlass.style.width = width + 'px';
-        dockGlass.style.height = height + 'px';
-        dockGlass.hidden = false;
-      }
+      const right = wrapper.offsetLeft + wrapper.offsetWidth / 2 + shift;
       control.style.setProperty('--dock-language-left', Math.min(right + 6, document.documentElement.clientWidth - control.offsetWidth - 4) + 'px');
-      control.style.setProperty('--dock-language-bottom', parseFloat(bottom) + height / 2 + 'px');
+      control.style.setProperty('--dock-language-bottom', parseFloat(style.bottom) + wrapper.offsetHeight / 2 + 'px');
       // The selected desktop item loses its href while Framer switches variants.
       dock.querySelectorAll('a').forEach((link, index) => {
         if (sectionNames[index] && link.getAttribute('aria-label') !== sectionNames[index]) link.setAttribute('aria-label', sectionNames[index]);
@@ -438,30 +426,85 @@
     observer.observe(list);
   }
 
-  // Keep Framer's text nodes and clickable links intact. Only the first reveal
-  // needs a temporary visual layer for the letter turns.
+  // Paint four short-lived strips instead of compositing one layer per glyph.
+  // The original translated links remain in the document for input and focus.
   function turnContactLetters(group) {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const layers = [];
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    if (motion.matches) return;
+    const rows = [];
+    const ratio = Math.min(devicePixelRatio, 2);
     for (const paragraph of group.querySelectorAll('p')) {
       const text = paragraph.querySelector('a') || paragraph;
-      const letters = Array.from(text.textContent);
+      const label = text.textContent;
+      const letters = Array.from(label);
       if (!letters.length) continue;
-      const layer = document.createElement('span');
+      const style = getComputedStyle(text);
+      const {width, height} = paragraph.getBoundingClientRect();
+      if (!width || !height) continue;
+      const layer = document.createElement('canvas');
       layer.className = 'contact-turn';
       layer.setAttribute('aria-hidden', 'true');
-      layer.style.font = getComputedStyle(text).font;
+      layer.width = Math.ceil(width * ratio);
+      layer.height = Math.ceil(height * ratio);
+      const ctx = layer.getContext('2d');
+      if (!ctx) return;
+      const bitmap = document.createElement('canvas');
+      bitmap.width = layer.width;
+      bitmap.height = layer.height;
+      const ink = bitmap.getContext('2d');
+      if (!ink) return;
+      ink.scale(ratio, ratio);
+      ink.font = style.font;
+      ink.fillStyle = style.color;
+      const metrics = ink.measureText(label);
+      const ascent = metrics.fontBoundingBoxAscent ?? metrics.actualBoundingBoxAscent;
+      const descent = metrics.fontBoundingBoxDescent ?? metrics.actualBoundingBoxDescent;
+      const baseline = (height + ascent - descent) / 2;
+      ink.fillText(label, 0, baseline);
       const step = Math.min(72, 1240 / letters.length);
-      letters.forEach((letter, i) => {
-        const glyph = document.createElement('span');
-        glyph.dataset.letter = letter;
-        glyph.style.animationDelay = (i * step) + 'ms';
-        layer.append(glyph);
-      });
-      layers.push({paragraph, layer});
+      // Each boundary includes the preceding letters' kerning.
+      const edges = [0];
+      let prefix = '';
+      for (const letter of letters) {
+        prefix += letter;
+        edges.push(Math.round(ink.measureText(prefix).width * ratio));
+      }
+      rows.push({paragraph, layer, ctx, bitmap, edges, step});
     }
-    for (const {paragraph, layer} of layers) paragraph.after(layer);
-    setTimeout(() => layers.forEach(({layer}) => layer.remove()), 2100);
+    for (const {paragraph, layer} of rows) paragraph.after(layer);
+    const start = performance.now();
+    const duration = 560;
+    function draw(now) {
+      const elapsed = Math.max(0, now - start);
+      for (let i = rows.length - 1; i >= 0; i--) {
+        const {layer, ctx, bitmap, edges, step} = rows[i];
+        const count = edges.length - 1;
+        if (elapsed >= (count - 1) * step + duration || motion.matches ||
+            !layer.isConnected || group.dataset.contactMotion === 'hidden') {
+          layer.remove();
+          rows.splice(i, 1);
+          continue;
+        }
+        // Copy finished text in one pass, then scale the moving letters individually.
+        const first = Math.max(0, Math.ceil((elapsed - duration) / step));
+        const last = Math.min(count - 1, Math.floor(elapsed / step));
+        ctx.clearRect(0, 0, layer.width, layer.height);
+        ctx.globalAlpha = 1;
+        const h = layer.height;
+        if (first) ctx.drawImage(bitmap, 0, 0, edges[first], h, 0, 0, edges[first], h);
+        for (let j = first; j <= last; j++) {
+          const t = (elapsed - j * step) / duration;
+          const eased = 1 - (1 - t) ** 4;
+          const width = edges[j + 1] - edges[j];
+          const visible = width * Math.sin(eased * Math.PI / 2);
+          const x = edges[j] + (width - visible) / 2;
+          ctx.globalAlpha = eased;
+          ctx.drawImage(bitmap, edges[j], 0, width, h, x, 0, visible, h);
+        }
+      }
+      if (rows.length) requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
   }
 
   let contacts;
