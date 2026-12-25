@@ -1,10 +1,12 @@
+import {renderPhotos} from './photos.mjs?v=sites-1';
+import {histories,renderHistory} from './history.mjs?v=sites-1';
 import {copy} from './map-copy.mjs';
 import {t,local} from './language.mjs';
-import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,positionLabel,LAYERS,COLORS} from './model.mjs?v=languages-1';
-import {taiwanExpansion} from './taiwan-expansion.mjs?v=languages-1';
-import {PhoenixScene} from './local-scene.mjs?v=languages-1';
-import {campusDistanceKm} from './model.mjs?v=languages-1';
-import {renderCampus} from './campus.mjs?v=languages-1';
+import {normalizeSeed,applyExpansion,isCasaQuery,ExplorerState,segmentLabel,statusLabel,LAYERS,COLORS} from './model.mjs?v=japan-1';
+import {mapExpansion} from './map-expansion.mjs';
+import {PhoenixScene} from './local-scene.mjs?v=review-1';
+import {campusDistanceKm} from './model.mjs?v=japan-1';
+import {renderCampus} from './campus.mjs?v=sites-1';
 const $=id=>document.getElementById(id);
 let state,scene,lastTrigger,listView;
 let sceneGeneration=0;
@@ -31,17 +33,20 @@ function setExplorer(open,focus=false){
 function renderList(){
   const visible=state.visible;
   const origin=state.filters.nearCampus && state.records.find(r=>r.id==='co:tsmc')?.position;
-  $('count').textContent=String(state.records.length).padStart(2,'0');
-  const n=visible.length, pending=visible.filter(r=>!r.position).length;
-  $('result-label').textContent=local(`${n} 個結果 · ${pending} 個尚未定位`,`${n} results · ${pending} unmapped`,`${n}件中${pending}件は位置未確定`);
+  const japan=state.filters.layer==='japan';
+  $('count').textContent=String(japan ? state.records.filter(r=>r.japanese).length : state.records.length).padStart(2,'0');
+  $('count').setAttribute('aria-label',japan?local('日商據點與計畫','Japanese sites and projects','日系企業の拠点・計画'):t('全部資料筆數'));
+  const n=visible.length;
+  $('result-label').textContent=local(n+' 個結果',n+(n===1?' result':' results'),n+'件');
+  if(japan)$('result-label').textContent=local('日商 · '+n+' 筆','Japan · '+n+' results','日系企業 · '+n+'件');
   if(origin)$('result-label').textContent=`圖內 ${visible.length} 處 · 依距台積電園區遠近排列`;
   const fragment=document.createDocumentFragment();
   for(const r of visible){
     const b=node('button',undefined,'result');b.dataset.id=r.id;b.setAttribute('aria-label',local('查看 ','View ','詳細：')+t(r.name));
     const dot=node('span',undefined,'dot');dot.style.background=COLORS[r.layer];dot.setAttribute('aria-hidden','true');
     const content=node('span');content.append(node('strong',r.name));
-    const category = r.segment ? segmentLabel(r.segment) : LAYERS[r.layer];
-    const location = positionLabel(r);
+    const category = r.status==='background'?statusLabel(r.status):r.segment ? segmentLabel(r.segment) : LAYERS[r.layer];
+    const location = r.address.match(/\b(Chandler|Mesa|Tempe|Phoenix|Glendale|Avondale|Scottsdale|Queen Creek|Casa Grande|Gilbert)\b/i)?.[0] || r.city;
     const distance=origin ? `直線約 ${campusDistanceKm(origin,r.position).toFixed(1)} 公里` : '';
     content.append(node('small', [category, location, distance].filter(Boolean).map(t).join(' · ')));
     b.append(dot,content,node('span','↗','arrow'));b.addEventListener('click',()=>{lastTrigger=b;select(r.id,true);});fragment.append(b);
@@ -60,21 +65,21 @@ function hideDetail(focus=true){
   if(focus)(lastTrigger?.isConnected?lastTrigger:$('search')).focus();
   $('explorer-panel').scrollTop=0;
 }
-function renderDetail(r,focus=false){
-  const root=$('detail-content');root.replaceChildren();root.append(node('h2',r.name));
-  if(r.city==='Casa Grande')root.append(node('p',positionLabel(r),'description'));
+function renderDetail(r,focus=false,photoIndex=0){
+  const root=$('detail-content');root.replaceChildren();
+  renderPhotos(root,r,node,local,photoIndex);
+  if(r.japanese)root.append(node('span',local('日商','Japanese company','日系企業'),'badge'));
   if(r.segment)root.append(node('span',segmentLabel(r.segment),'badge'));
   if(r.status)root.append(node('span',statusLabel(r.status),'badge'));
-  root.append(node('p',r.description||'此據點的詳細介紹尚待補充。','description'));
+  root.append(node('p',r.description,'description'));
   if(r.id==='co:tsmc')renderCampus(root,node);
-  const dl=node('dl');
-  const geoNote=!r.position?'沒有可用座標；不在地圖上推測位置。':r.geoTier==='office_only'?'僅代表辦公室位置，不能解讀為工廠或製造設施。':r.geoTier==='approximate'?'概略位置；不能解讀為設施的精確位置。':'沿用既有座標，精確位置仍待確認。';
-  for(const [label,value] of [['地址',r.address||'尚未記錄'],...(r.position && r.geoTier === 'verified' ? [] : [['位置依據',r.geoNote||geoNote]]),['資料日期',r.asOf],['證據狀態',r.evidence||(r.tier==='verified'?'原資料標示已驗證':r.tier==='inference'?'推論，需與事實區分':'待確認')]]){dl.append(node('dt',label),node('dd',value));}
-  root.append(dl);
-  root.append(node('h3','資料來源'));
-  if(r.sources.length){const list=node('ul');for(const s of r.sources){const li=node('li'),a=node('a',s.label+' ↗');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);list.append(li);}root.append(list);}
-  else root.append(node('p','原始資料未附可開啟的來源連結。','description'));
-  root.append(node('p','地理位置與產業分類不代表已建立合作、客戶或供應關係。營運狀態以來源與最新公告為準。','caveat'));
+  else if(histories[r.id])renderHistory(root,node,histories[r.id],local);
+  if(r.address || r.city){
+    const dl=node('dl');
+    const label=r.address ? '地址' : local('地區','Area','地域');
+    dl.append(node('dt',label),node('dd',r.address||r.city));
+    root.append(dl);
+  }
   $('detail').hidden=false;$('back-list').hidden=false;$('detail').scrollTop=0;$('explorer-panel').scrollTop=0;
   reveal(root,16);
   if(focus)$('back-list').focus();
@@ -114,14 +119,14 @@ async function startScene(){
 async function readJson(url){const response=await fetch(url,{signal:AbortSignal.timeout(12000)});if(!response.ok)throw new Error('資料載入失敗');return response.json();}
 async function init(){
   try{
-    const data=await readJson('./data.json');state=new ExplorerState(applyExpansion(normalizeSeed(data.seed),taiwanExpansion));
+    const data=await readJson('./data.json');state=new ExplorerState(applyExpansion(normalizeSeed(data.seed),mapExpansion));
     for(const row of state.records){
       const names=copy[row.name];
+      if(histories[row.id])row.aliases=[row.aliases,...histories[row.id].flatMap(event=>event.slice(event[0]==='listing'?1:0,4))].join(' ');
       if(names)row.aliases=[row.aliases,names.en,names.ja].filter(Boolean).join(' ');
     }
     function refreshLanguage(){
-      $('data-date').textContent=t('資料日期')+' '+(data.seed.meta?.data_date||t('未記錄'));
-      $('provenance-note').textContent=t(data.provenance.integrity==='verified'?'沿用既有地圖版本；未重新核實個別據點。':'開發預覽：使用本機備份資料，尚待與正式版本核對。');
+      $('data-date').textContent=local('發展歷程 · 2026 年 12 月','History · December 2026','沿革 · 2026年12月');
       for(const [field,label] of [['segment',segmentLabel],['status',statusLabel]]){
         const select=$(field), previous=select.value;
         select.replaceChildren(select.options[0]);
@@ -137,7 +142,8 @@ async function init(){
       if(state.selectedId && !$('detail').hidden){
         const expanded=[...$('detail').querySelectorAll('details')].map(d=>d.open);
         const top=$('detail').scrollTop;
-        renderDetail(state.records.find(r=>r.id===state.selectedId));
+        const index=Number($('detail').querySelector('.site-photos')?.dataset.index||0);
+        renderDetail(state.records.find(r=>r.id===state.selectedId),false,index);
         $('detail').querySelectorAll('details').forEach((d,i)=>d.open=expanded[i]);
         $('detail').scrollTop=top;
       }
@@ -157,6 +163,7 @@ async function init(){
   $('clear-filters').addEventListener('click',()=>{$('search').value='';$('segment').value='all';$('status').value='all';document.querySelectorAll('[data-layer]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.layer==='all')));filter({query:'',layer:'all',status:'all',segment:'all'});});
   $('back-list').addEventListener('click',()=>{hideDetail();});
   $('retry').addEventListener('click',()=>void startScene());
+  if(new URLSearchParams(location.search).get('layer')==='japan')document.querySelector('[data-layer="japan"]').click();
   void startScene();
 }
 $('panel-close').addEventListener('click',()=>{setExplorer(false,true);});

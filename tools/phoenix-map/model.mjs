@@ -4,19 +4,10 @@ export const SEGMENTS = {
   components:'零組件', fab_engineering_facilities:'廠務與工程',
   components_modules_distribution:'零組件、模組與通路',specialized_logistics_hazmat:'特殊物流與危險品運輸'
 };
-export const STATUS = {closed:'已歇業',former_site:'歷史據點',opened:'已開設',operating:'營運中',facility:'設施據點',delayed:'延後／調整',announced:'已宣布',construction:'建設中',groundbreaking:'已動土',land_acquired_delayed:'已購地／進度延後',open:'營業中',temporarily_closed:'暫停營業',registered_only:'法人已成立，據點待查',unverified:'待查證'};
+export const STATUS = {background:'企業背景',closed:'已歇業',former_site:'歷史據點',opened:'已開設',operating:'營運中',facility:'設施據點',delayed:'延後／調整',announced:'已宣布',construction:'建設中',groundbreaking:'已動土',land_acquired_delayed:'已購地／進度延後',open:'營業中',temporarily_closed:'暫停營業',registered_only:'法人已成立',evaluating:'評估中'};
 export const segmentLabel=value=>SEGMENTS[value]||'其他產業';
 export const statusLabel=value=>STATUS[value]||'其他狀態';
-export function positionLabel(record){
-  if(record.city==='Casa Grande'){
-    if(!record.position)return 'Casa Grande · 僅定位至城市';
-    return record.geoTier==='parcel'?'Casa Grande · 地籍中心':'Casa Grande · 廠址';
-  }
-  if(!record.position)return record.geoTier==='outside'?'超出地圖範圍':'尚未定位';
-  if(record.geoTier==='geocoded')return '門牌定位';
-  return {verified:'',office_only:'僅辦公室位置',approximate:'概略位置',unconfirmed:'位置待確認'}[record.geoTier]??'位置待確認';
-}
-export const LAYERS = {all:'全部據點',supply:'半導體',commerce:'商業',institutions:'機構與校園'};
+export const LAYERS = {all:'全部據點',supply:'半導體',japan:'日商',commerce:'商業',institutions:'機構與校園'};
 export const COLORS = {supply:'#315e55',commerce:'#9dc3b2',institutions:'#9dbbdc'};
 export function validPosition(lat,lng) {
   return typeof lat==='number'&&typeof lng==='number'&&Number.isFinite(lat)&&Number.isFinite(lng)&&Math.abs(lat)<=90&&Math.abs(lng)<=180;
@@ -36,10 +27,9 @@ export function normalizeSeed(seed) {
         layer,segment:row.primary_segment||'',status:row.status||row.store_status||'',
         city:row.location||row.district||'',address:row.basic_profile?.address||row.address||'',
         position:validPosition(row.lat,row.lng)?[row.lng,row.lat]:null,
-        geoTier:row.geo_tier||'unconfirmed',tier:row.tier||'pending',
-        description:row.detail_zh||row.note_zh||row.flag_zh||'',
-        sources:links.filter((v,i,a)=>a.findIndex(x=>x.url===v.url)===i),
-        asOf:row.detail_as_of||seed.meta?.data_date||'未記錄',raw:row});
+
+        description:row.detail_zh||'',
+        sources:links.filter((v,i,a)=>a.findIndex(x=>x.url===v.url)===i)});
     }
   }
   add(seed.semiconductor_layer?.companies,'co','supply');
@@ -55,7 +45,7 @@ export function applyExpansion(records,{additions,updates}) {
       .filter((source,index,all)=>all.findIndex(item=>item.url===source.url)===index)};
   }
   return records.map(record=>updates[record.id]?merge(record,updates[record.id]):record)
-    .concat(additions.map(fields=>merge({sources:[],position:null,geoTier:'unconfirmed'},fields)));
+    .concat(additions.map(fields=>merge({sources:[],position:null},fields)));
 }
 const searchable=value=>String(value||'').normalize('NFKC').toLocaleLowerCase().trim();
 export function campusDistanceKm(origin, point) {
@@ -70,8 +60,17 @@ export function isCasaQuery(query){
 export function filterRecords(rows,{query='',layer='all',status='all',segment='all',nearCampus=false}={}) {
   const q=searchable(query);
   const cityOnly=isCasaQuery(q);
-  const filtered = rows.filter(r=>(layer==='all'||r.layer===layer)&&(status==='all'||r.status===status)&&
-    (segment==='all'||r.segment===segment)&&(cityOnly ? r.city==='Casa Grande' : !q||searchable(`${r.name} ${r.city} ${r.address} ${r.description} ${r.aliases||''}`).includes(q)));
+  // A short company code such as TOK would otherwise match every mention of Tokyo.
+  const code = ['tok','tel','jx'].includes(q) ? new RegExp('\\b'+q+'\\b','i') : null;
+  function matches(row) {
+    if(cityOnly)return row.city==='Casa Grande';
+    if(!q)return true;
+    const terms=searchable([row.name,row.city,row.address,row.description,row.aliases].join(' '));
+    return code ? code.test(terms) : terms.includes(q);
+  }
+  const filtered = rows.filter(r=>(layer==='all'||r.layer===layer||(layer==='japan'&&r.japanese))&&(status==='all'||r.status===status)&&
+    (segment==='all'||r.segment===segment)&&matches(r));
+  if(layer==='japan')filtered.sort((a,b)=>Number(b.id.startsWith('jp:'))-Number(a.id.startsWith('jp:')));
   if (!nearCampus) return filtered;
   const campus = rows.find(r=>r.id==='co:tsmc');
   if (!campus?.position) return [];
