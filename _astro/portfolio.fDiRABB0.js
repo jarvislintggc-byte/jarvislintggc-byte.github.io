@@ -263,7 +263,7 @@
   const mouseHover = matchMedia('(hover: hover) and (pointer: fine)');
   let rimFrame = 0;
   let pointerX, pointerY;
-  const rimButtons = () => document.querySelectorAll('.apex-language-trigger');
+  const rimButtons = () => document.querySelectorAll('.apex-language-trigger, .project-launch, .project-pending');
   function clearRims() {
     cancelAnimationFrame(rimFrame);
     rimFrame = 0;
@@ -289,6 +289,7 @@
     if (!rimFrame) rimFrame = requestAnimationFrame(paintRims);
   }, { passive: true });
   window.addEventListener('blur', clearRims);
+  window.addEventListener('scroll', clearRims, {passive:true});
   mouseHover.addEventListener('change', clearRims);
   document.addEventListener('visibilitychange', () => { if (document.hidden) clearRims(); });
   document.addEventListener('pointerout', event => { if (!event.relatedTarget) clearRims(); });
@@ -474,7 +475,10 @@
     setText(strong, active.achievement);
     const covers = [...details.parentElement.children].filter(node =>
       node.matches('.framer-12640pj, .ssr-variant:has(.framer-12640pj)'));
+    const action = document.getElementById('project-cover-action');
     for (const cover of covers) {
+      const frame = cover.querySelector('.framer-12640pj') ?? cover;
+      if (action && !frame.querySelector('.project-launch, .project-pending')) frame.append(action.content.cloneNode(true));
       const isAcjCover = active.id === 'arizona-chip-journey';
       cover.classList.toggle('acj-detail-cover', isAcjCover);
       const imageArticle = isAcjCover
@@ -506,8 +510,6 @@
     if (legacy) legacy.hidden = true;
     details.parentElement.classList.add('apex-project-layout');
     const panel = document.getElementById('project-reading').content.cloneNode(true);
-    const action = panel.querySelector('.apex-project-action');
-    if (action) details.before(action);
     const intro = panel.querySelector('.apex-about-details');
     const outcome = panel.querySelector('.apex-achievement-details');
     if (intro) details.querySelector('.framer-rzjrs3').after(intro);

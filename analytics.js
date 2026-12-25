@@ -48,7 +48,7 @@
       clicked(link);
     } else if (link.pathname === '/tools/phoenix-map/') {
       send('點選鳳凰城地圖');
-    } else if (link.matches('.apex-project-action')) {
+    } else if (link.matches('.project-launch')) {
       send('點選作品外部連結');
     } else if (link.protocol === 'mailto:') send('點選電子郵件');
     else if (link.protocol === 'tel:') send('點選電話');
