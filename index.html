@@ -440,6 +440,23 @@
   font-size: 24px;
   line-height: 1.35;
 }
+.supply-arrow {
+  position: absolute; z-index: 2; bottom: 46px; left: 50%; margin-left: -22px;
+  box-sizing: border-box; pointer-events: none; border-radius: 50%;
+  background: #ffb800; color: #211708; box-shadow: 0 4px 16px #0007;
+  transition: background-color .2s, scale .2s;
+}
+.apex-inline-preview:is(:hover,:focus-visible) .supply-arrow { background: #ffd05c; scale: 1.09; }
+.apex-inline-preview[aria-expanded="true"] .supply-arrow { opacity: 0; transition: opacity .16s; }
+@media (prefers-reduced-motion: no-preference) {
+  .supply-arrow { animation: supply-hop 1.95s infinite; }
+  @keyframes supply-hop {
+    0%, 52%, 100% { transform: translateY(0); }
+    15% { transform: translateY(9px) scale(1.06,.94); }
+    28% { transform: translateY(-3px); }
+    39% { transform: translateY(3px); }
+  }
+}
 @property --article-fade { syntax: "<length>"; inherits: false; initial-value: 104px; }
 .apex-reveal { position: relative; width: 100%; min-width: 0; }
 #section-3 .apex-reveal.is-folded {
@@ -1008,7 +1025,7 @@ a[data-apex-article].apex-tilt-photo {
     </section><section tabindex="-1">
      <h3>Supply Chain Projects</h3>
      <div class="apex-reveal is-folded">
-       <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="Show all supply chain projects" aria-controls="supply-projects"></button>
+       <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="Show all supply chain projects" aria-controls="supply-projects"><svg class="supply-arrow" aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" fill="none"><path d="M22 12v19m-8-8 8 8 8-8" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
        <div id="supply-projects" class="apex-card-grid" inert><a class="apex-text-card apex-tilt-photo" id="card-milk-tea-supply-chain" href="/projects/milk-tea-supply-chain/" data-apex-article="milk-tea-supply-chain" aria-label="Bubble Tea Shop Supply Chain" aria-describedby="caption-milk-tea-supply-chain" data-astro-cid-y2vllrex>
  <div class="project-artwork" data-astro-cid-y2vllrex>
   <img class="apex-project-cover" src="/assets/responsive/cover-bubble-tea-supply-chain-08f2ba021c2b-960.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
