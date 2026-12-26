@@ -1,4 +1,4 @@
-(()=>{const articles={"arizona-chip-journey":{"title":"台灣晶片之旅","event":"點閱文章_台灣晶片之旅"},"arizona-innovation-map":{"title":"亞利桑那創新地圖","event":"點閱文章_亞利桑那創新地圖"},"verdeclean-tsmc-rfp-translation":{"title":"與 VerdeClean 台積電 AZ 廠的 RFP 翻譯合作","event":"點閱文章_與_VerdeClean_台積電_AZ_廠的_RFP_翻譯合作"},"industry-learning":{"title":"產業學習","event":"點閱文章_產業學習"},"moses-lake-capstone":{"title":"Möbius｜循環容器追蹤","event":"點閱文章_Möbius_循環容器追蹤"},"yuki-personal-pc-studio":{"title":"Yuki Personal PC Studio","event":"點閱文章_Yuki_Personal_PC_Studio"},"alt":{"title":"AYT","event":"點閱文章_AYT"},"mrs-angel":{"title":"Mrs.Angel 台灣珍珠奶茶專賣店","event":"點閱文章_Mrs_Angel_台灣珍珠奶茶專賣店"},"taiwan-devil-chicken":{"title":"台灣惡魔雞排經堂店","event":"點閱文章_台灣惡魔雞排經堂店"},"crispy-chicken-tomato-kokushikan":{"title":"CRISPY CHICKEN n' TOMATO｜國士館大學店","event":"點閱文章_CRISPY_CHICKEN_n_TOMATO_國士館大學店"},"yan-jian-yu-cha":{"title":"妍見語茶","event":"點閱文章_妍見語茶"},"part-time-experiences":{"title":"餐飲打工與家教經歷","event":"點閱文章_餐飲打工與家教經歷"},"arizona-networking-memoir":{"title":"Arizona networking 回憶錄","event":"點閱文章_Arizona_networking_回憶錄"},"milk-tea-supply-chain":{"title":"奶茶店供應鏈","event":"點閱文章_奶茶店供應鏈"},"black-smith-case-study":{"title":"Black Smith 個案研究","event":"點閱文章_Black_Smith_個案研究"},"on-running":{"title":"On Running 專案","event":"點閱文章_On_Running_專案"},"cosic-inventory-control":{"title":"Cosic 庫存控制與實際產業研究","event":"點閱文章_Cosic_庫存控制與實際產業研究"},"fleet-carbon-profitability":{"title":"CMA CGM","event":"點閱文章_CMA_CGM"},"pelican-stores":{"title":"Pelican Stores","event":"點閱文章_Pelican_Stores"},"tony-chocolonely":{"title":"Tony Chocolonely","event":"點閱文章_Tony_Chocolonely"}};
+(()=>{const articles={"arizona-chip-journey":{"title":"台灣晶片之旅","event":"點閱文章_台灣晶片之旅"},"arizona-innovation-map":{"title":"亞利桑那創新地圖","event":"點閱文章_亞利桑那創新地圖"},"verdeclean-tsmc-rfp-translation":{"title":"與 VerdeClean 台積電 AZ 廠的 RFP 翻譯合作","event":"點閱文章_與_VerdeClean_台積電_AZ_廠的_RFP_翻譯合作"},"industry-learning":{"title":"產業學習","event":"點閱文章_產業學習"},"moses-lake-capstone":{"title":"Moses Lake Capstone 專案","event":"點閱文章_Moses_Lake_Capstone_專案"},"yuki-personal-pc-studio":{"title":"Yuki Personal PC Studio","event":"點閱文章_Yuki_Personal_PC_Studio"},"alt":{"title":"AYT","event":"點閱文章_AYT"},"mrs-angel":{"title":"Mrs.Angel 台灣珍珠奶茶專賣店","event":"點閱文章_Mrs_Angel_台灣珍珠奶茶專賣店"},"taiwan-devil-chicken":{"title":"台灣惡魔雞排經堂店","event":"點閱文章_台灣惡魔雞排經堂店"},"crispy-chicken-tomato-kokushikan":{"title":"CRISPY CHICKEN n' TOMATO｜國士館大學店","event":"點閱文章_CRISPY_CHICKEN_n_TOMATO_國士館大學店"},"yan-jian-yu-cha":{"title":"妍見語茶","event":"點閱文章_妍見語茶"},"part-time-experiences":{"title":"餐飲打工與家教經歷","event":"點閱文章_餐飲打工與家教經歷"},"arizona-networking-memoir":{"title":"Arizona networking 回憶錄","event":"點閱文章_Arizona_networking_回憶錄"},"milk-tea-supply-chain":{"title":"奶茶店供應鏈","event":"點閱文章_奶茶店供應鏈"},"black-smith-case-study":{"title":"Black Smith 個案研究","event":"點閱文章_Black_Smith_個案研究"},"on-running":{"title":"On Running 專案","event":"點閱文章_On_Running_專案"},"cosic-inventory-control":{"title":"Cosic 庫存控制與實際產業研究","event":"點閱文章_Cosic_庫存控制與實際產業研究"},"fleet-carbon-profitability":{"title":"CMA CGM","event":"點閱文章_CMA_CGM"},"pelican-stores":{"title":"Pelican Stores","event":"點閱文章_Pelican_Stores"},"tony-chocolonely":{"title":"Tony Chocolonely","event":"點閱文章_Tony_Chocolonely"}};
 (() => {
   if (window.__jarvisGA4 || location.hostname !== 'jarvislintggc-byte.github.io') return;
   const portfolio = JSON.parse(document.getElementById('portfolio-data')?.textContent || 'null');
@@ -16,6 +16,8 @@
   window.gtag('config', 'G-DEMTM27END', {
     page_title: pageTitle,
     content_group: group,
+    // Keep the map's deep link, query string and referrer out of page metadata.
+    ...(isMap ? {page_location:'https://jarvislintggc-byte.github.io/tools/phoenix-map/', page_referrer:''} : {}),
     allow_google_signals: false,
     allow_ad_personalization_signals: false
   });
@@ -23,6 +25,28 @@
   tag.async = true;
   tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-DEMTM27END';
   document.head.appendChild(tag);
+
+  // Count each milestone once per page. A retry, resize or BFCache restoration
+  // must not count a second load or turn time spent reading into load latency.
+  function mapEvent(name, timing = false) {
+    const lang = document.documentElement.lang;
+    window.gtag('event', 'phoenix_' + name, {
+      map_mode: document.body.classList.contains('directory-only') ? 'directory' : '3d',
+      map_language: ['zh-Hant','ja','en'].includes(lang) ? lang : 'other',
+      ...(timing ? {load_ms:Math.round(performance.now())} : {})
+    });
+  }
+  if (isMap) {
+    const milestones = new Set(['directory_ready','directory_error','map_ready','map_fallback','tile_failure']);
+    let initialMap = false;
+    document.addEventListener('phoenixmetric', e => {
+      const name = e.detail?.event;
+      if (!milestones.delete(name)) return;
+      if (name === 'directory_ready') initialMap = !document.body.classList.contains('directory-only');
+      if (name === 'map_fallback') initialMap = false;
+      mapEvent(name, name === 'directory_ready' || (name === 'map_ready' && initialMap));
+    });
+  }
 
   // Use readable names for new actions. A click is not proof of a completed download or message.
   const clicked = link => {
@@ -39,7 +63,9 @@
     const link = event.target.closest?.('a[href]');
     if (!link) return;
     const send = name => window.gtag('event', name, {content_name:title});
-    if (link.matches('#resume-options a[download]')) {
+    if (isMap && link.matches('#detail-content a[href]') && link.protocol === 'https:' && link.origin !== location.origin) {
+      mapEvent('source_click');
+    } else if (link.matches('#resume-options a[download]')) {
       const cv = {en:'CV_English','zh-Hant':'CV_中文',ja:'CV_日本語'}[link.lang];
       if (cv) send(cv);
     } else if (link.matches('#apex-dock-language a[hreflang]')) {
@@ -60,7 +86,7 @@
 
 // Track the existing article reader and photo viewer without changing page_view totals.
 (() => {
-  if (!window.__jarvisGA4 || window.__portfolioEvents) return;
+  if (!window.__jarvisGA4 || window.__portfolioEvents || location.pathname.startsWith('/tools/phoenix-map/')) return;
   window.__portfolioEvents = true;
   const query = selector => document.querySelector(selector);
   const emit = (name, params) => window.gtag('event', name, params);

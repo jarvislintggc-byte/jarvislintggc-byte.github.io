@@ -215,9 +215,9 @@
     main>.wrap{background:rgba(0,0,0,.4);backdrop-filter:blur(40px);padding:0 4%}
   </style>
  </noscript>
-<link rel="stylesheet" href="/_astro/_..4dd8addb.css"></head>
-<body class="detail">
- <script id="portfolio-data" type="application/json">{"locale":"en","activeId":"moses-lake-capstone","dates":[],"active":{"id":"moses-lake-capstone","title":"Möbius · Container tracking","category":"Special Projects","about":"Moses Lake Industries had about $20 million invested in reusable packaging and still ran short of drums. With shipments and returns spread across Excel sheets, it was hard to tell which drums would be back in time.","achievement":"My team at Arizona State University built Möbius from those records. Users can look up a container by serial number, check its estimated return date and see how changes in demand or transit time affect the number of containers needed.","cover":{"src":"/portfolio-assets/media/mobius-cover-40a04d7431dc.png","fit":"contain","background":"#000"}},"resume":"/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a","experienceUrl":"/#section-3","sectionNames":["Home","Summary","Experience","Skills","Life"],"contact":{"name":"Jarvis Lin","email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"JarvisLin":"Jarvis Lin"},"paragraphs":{}}</script>
+<link rel="stylesheet" href="/_astro/_..1tHis4A4.css"></head>
+<body class="detail" data-project="moses-lake-capstone">
+ <script id="portfolio-data" type="application/json">{"locale":"en","activeId":"moses-lake-capstone","dates":[],"active":{"id":"moses-lake-capstone","title":"Möbius · Container tracking","category":"Special Projects","about":"My team and I developed Möbius for Moses Lake Industries (MLI) as our supply chain management capstone at Arizona State University.","achievement":"With shipments fixed at 100 drums a day, an extra week at customer sites raised the estimated fleet requirement by 692 drums.","cover":{"src":"/portfolio-assets/media/mobius-cover-40a04d7431dc.png","fit":"contain","background":"#000"}},"resume":"/assets/resume/CV_Jarvis_Lin_EN.pdf?v=d5841b5a","experienceUrl":"/#section-3","sectionNames":["Home","Summary","Experience","Skills","Life"],"contact":{"name":"Jarvis Lin","email":"jarvislintggc@gmail.com","phone":"+886 981-246-124","linkedin":"https://www.linkedin.com/in/jarvis-lin-42071b344/"},"uiLabels":{"JarvisLin":"Jarvis Lin"},"paragraphs":{}}</script>
 	
 	<!-- Start of bodyStart -->
     
@@ -708,7 +708,7 @@ a[data-apex-article].apex-tilt-photo {
  
  <div id="apex-dock-language" class="apex-dock-language apex-language-standalone apex-article-language" data-astro-cid-mnehnta4>
  
- <button type="button" class="apex-language-trigger" aria-label="Language options" aria-controls="language-options" aria-expanded="false" data-astro-cid-mnehnta4>
+ <button type="button" class="apex-language-trigger" data-magnetic aria-label="Language options" aria-controls="language-options" aria-expanded="false" data-astro-cid-mnehnta4>
   <span class="apex-language-symbol" aria-hidden="true" data-astro-cid-mnehnta4><b data-astro-cid-mnehnta4>A</b><b data-astro-cid-mnehnta4>文</b></span>
  </button>
  <ul id="language-options" aria-label="Languages" inert data-astro-cid-mnehnta4>
@@ -723,19 +723,14 @@ a[data-apex-article].apex-tilt-photo {
  </a>
 </template>
 <template id="project-reading">
- <div class="apex-article-body apex-about-details"><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>I started my first model with a question. If we ship 100 drums a day, how many do we need to avoid running out on 99% of days?</p></div>
- <div class="apex-article-body apex-achievement-details"><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+ <div class="apex-article-body apex-about-details"><h3 data-astro-cid-q5fravpf>Turnaround times and shipping restrictions</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>MLI ships to customers worldwide. A drum can take several months to return, sometimes more than half a year. Geopolitical conditions can also affect shipping requirements. In our project, some markets accepted chemical drums only up to 4.25 years old.</p><h3 data-astro-cid-q5fravpf>Shortages and idle inventory</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>When empty drums came back too late, MLI had to buy new ones to fill orders. Shipment volumes varied from week to week and quarter to quarter. When demand fell and the older drums came back, the extras sat in the warehouse, tying up cash, taking up space and requiring staff time.</p><h3 data-astro-cid-q5fravpf>What MLI asked us</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The drums couldn’t carry GPS trackers, and the warehouse had no RFID readers. Could we use existing records alone to estimate where the drums were, when they would return and how many MLI needed on hand?</p><h3 data-astro-cid-q5fravpf>How we built Möbius</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Warehouse staff recorded shipments and returns by hand in Excel files with different formats. We standardized those records and built an interactive dashboard to estimate each drum’s stage in the cycle, look up its expected return date and simulate shortages. The local version also uses AI to help investigate unusual orders from key customers.</p></div>
+ <div class="apex-article-body apex-achievement-details"><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Our target was to fill demand on at least 99% of days, allowing at most three days of shortages in a 365-day year. The model estimated that we needed 1,976 drums if customers held them for an average of 10 days, and 2,668 if they held them for 17. Each estimate is the median of five simulation runs.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>A quick calculation explains the gap. At 100 drums a day, seven extra days tie up roughly 700 more drums at customer sites. Before placing a purchase order, I’d check how many drums we could recover through earlier pickups and size the purchase to cover the remaining gap.</p><h3 data-astro-cid-q5fravpf>An invitation from an engineering team in Osaka</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>After I published Möbius on GitHub, the lead of a nine-person engineering team in Osaka, Japan, reached out. The team lead praised the way we structured the project and invited me to a 20–30 minute call to discuss a potential long-term partnership.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
-  <figure style="--photo-ratio:2.0047732696897373" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Estimated return date by serial number" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+    <img src="/assets/experience/mobius-collaboration-email-zh.png" width="2120" height="1002" alt="Email from an engineering team in Osaka inviting me to discuss a long-term collaboration after reviewing the Möbius repository." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
-   <figcaption data-astro-cid-q5fravpf>Estimated return date by serial number</figcaption>
-  </figure><figure style="--photo-ratio:1.4660869565217391" data-astro-cid-q5fravpf>
-   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="Simulating higher demand and shipping delays" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </button>
-   <figcaption data-astro-cid-q5fravpf>Simulating higher demand and shipping delays</figcaption>
+   <figcaption data-astro-cid-q5fravpf>The original invitation with a Chinese translation. The sender’s details and booking link are redacted.</figcaption>
   </figure>
   </div>
  </div></div>
@@ -743,11 +738,35 @@ a[data-apex-article].apex-tilt-photo {
   <div class="framer-16p9p7i" data-framer-component-type="RichTextContainer">
    <p id="apex-article-heading" role="heading" aria-level="3" class="framer-text framer-styles-preset-4mnsbq" style="--framer-text-color:#ffb800">Article</p>
   </div>
-  <div class="apex-reveal is-folded">
-   <button type="button" class="apex-inline-preview" aria-expanded="false" aria-label="Read full article" aria-controls="article-content"></button>
-   <div class="apex-article-body" id="article-content" inert><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The prototype uses estimated data and shows simulated results.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="folded-preview">
+ <div class="apex-reveal is-folded">
+  
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>Estimating return dates without GPS</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>The warehouse spreadsheets showed when drums shipped and in what quantities. We had no scan history for individual drums in transit. We used Python and pandas to standardize dates and match shipments to routes by finished product number, falling back to the customer name when needed.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Each route has three time windows covering outbound transit, time at the customer and return transit. We sorted shipment quantities into those windows by days since dispatch, then assigned the estimated stages to the customer’s serial numbers. This gives planners an estimate of how many drums are still out. Warehouse receipts confirm actual returns.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>For MLI-3895, a 148-day cycle starting February 10 puts the expected return on July 8. Even if the drum is ready for a July 10 shipment, it is already 5.1 years old. We would exclude it from an order with a 4.25-year age limit.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Estimated return date by serial number" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>MLI-3895 is due back July 8. Amber marks a drum that exceeds the project’s age threshold.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Sizing the fleet with Monte Carlo simulation</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Our Python model updates each drum’s status daily as it moves from the warehouse to outbound transit, the customer site, return transit and inspection. Each transit leg takes a randomly sampled two to five days. Time at the customer varies around the chosen average. Cleaning and inspection take another one to three days before a drum is available again.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>Every drum starts in the warehouse, which inflates initial availability. We let the model run for 100 days before counting shortages over the next 365. A binary search tests the midpoint of the remaining fleet size range each time. More than three shortage days sends the search higher. Otherwise, we test a smaller fleet to estimate the minimum that meets the target.</p><h3 data-astro-cid-q5fravpf>Did a large order or a slow return cause the shortage?</h3><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>A 100-drum order might be routine for one customer and a spike for another. We grouped orders by customer and product, then calculated how many standard deviations each quantity was above its group mean. A Z-score above 2 flags the order for review.</p><p class="framer-text framer-styles-preset-11u1l4t" data-astro-cid-q5fravpf>In the local version, the AI assistant can compare the selected customer’s order history, flagged orders and turnaround times. I can check whether unusually large orders clustered just before a shortage. If shipment volume held steady while returns slowed, I’d start by confirming pickup dates with the customer.</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="Simulating higher demand and shipping delays" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>The top chart compares cumulative shipments with an exponentially weighted moving average (EWMA) trend. The lower chart shows daily shipments by product.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>From team meetings to the business school showcase</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.8147448015122873" data-astro-cid-q5fravpf>
+   <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-team-meeting-947f48550e25-960.webp" width="960" height="529" alt="Our capstone team meeting on Microsoft Teams." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </button>
+   <figcaption data-astro-cid-q5fravpf>An online meeting for the Moses Lake Industries capstone</figcaption>
+  </figure><figure style="--photo-ratio:1.2963604852686308" data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/moses-lake-business-school-showcase-c144f9483a12-748.webp" width="748" height="577" alt="Our team demonstrating Möbius at the business school" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
@@ -755,13 +774,22 @@ a[data-apex-article].apex-tilt-photo {
   </figure>
   </div>
  </div></div>
-  </div>
+  
+ </div>
+ <button type="button" class="apex-inline-preview" aria-expanded="false" aria-controls="article-content">
+  <span class="preview-cue">
+   <span class="preview-glass" data-magnetic><span>View more</span></span>
+  </span>
+  <svg aria-hidden="true" width="26" height="32" viewBox="0 0 26 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M3 3l10 7 10-7"></path><path d="M3 12l10 7 10-7"></path><path d="M3 21l10 7 10-7"></path>
+  </svg>
+ </button>
+</div>
  </section>
 </template>
  
  <template id="related-projects"><a class="apex-text-card apex-tilt-photo" id="card-arizona-chip-journey" href="/projects/arizona-chip-journey/" data-apex-article="arizona-chip-journey" aria-label="Taiwan Chip Journey" aria-describedby="caption-arizona-chip-journey" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/experience/taiwan-chip-journey.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/experience/taiwan-chip-journey.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -771,8 +799,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-arizona-chip-journey" data-astro-cid-y2vllrex>Follow a wafer through chip design, fabrication and testing in Taiwan.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-arizona-innovation-map" href="/projects/arizona-innovation-map/" data-apex-article="arizona-innovation-map" aria-label="Arizona Innovation Map" aria-describedby="caption-arizona-innovation-map" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/portfolio-assets/media/e3cc4ec70aa470038dec9f846221621eacb79ffc.jpg" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/portfolio-assets/media/e3cc4ec70aa470038dec9f846221621eacb79ffc.jpg" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -792,8 +819,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-verdeclean-tsmc-rfp-translation" data-astro-cid-y2vllrex>English–Mandarin business document translation and collaboration records.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-industry-learning" href="/projects/industry-learning/" data-apex-article="industry-learning" aria-label="Industry Learning" aria-describedby="caption-industry-learning" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/responsive/industry-learning-mou-signing-ce4e8852835f-812.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/responsive/industry-learning-mou-signing-ce4e8852835f-812.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -803,8 +829,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-industry-learning" data-astro-cid-y2vllrex>What Taiwan–Arizona exchanges taught me about local trust, site selection and factory operations.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-yuki-personal-pc-studio" href="/projects/yuki-personal-pc-studio/" data-apex-article="yuki-personal-pc-studio" aria-label="Yuki Personal PC Studio" aria-describedby="caption-yuki-personal-pc-studio" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/responsive/cover-yuki-studio-40642fc69d12-596.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/responsive/cover-yuki-studio-40642fc69d12-596.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -814,8 +839,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-yuki-personal-pc-studio" data-astro-cid-y2vllrex>My first e-commerce venture, and the one I am proudest of.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-mrs-angel" href="/projects/mrs-angel/" data-apex-article="mrs-angel" aria-label="Mrs.Angel Taiwanese Bubble Tea Shop" aria-describedby="caption-mrs-angel" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/responsive/cover-mrs-angel-b6e48a47100b-796.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/responsive/cover-mrs-angel-b6e48a47100b-796.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -825,8 +849,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-mrs-angel" data-astro-cid-y2vllrex>My first hands-on food-service venture taught me that starting a business is easier than running one.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-taiwan-devil-chicken" href="/projects/taiwan-devil-chicken/" data-apex-article="taiwan-devil-chicken" aria-label="Taiwanese Fried Chicken in Kyodo" aria-describedby="caption-taiwan-devil-chicken" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/experience/kyodo-chicken-cover.png" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/experience/kyodo-chicken-cover.png" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -836,8 +859,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-taiwan-devil-chicken" data-astro-cid-y2vllrex>My business partner secured an agreement with a fried chicken distributor to open a second Uber Eats delivery outlet.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-crispy-chicken-tomato-kokushikan" href="/projects/crispy-chicken-tomato-kokushikan/" data-apex-article="crispy-chicken-tomato-kokushikan" aria-label="CRISPY CHICKEN n' TOMATO, Kokushikan University Branch" aria-describedby="caption-crispy-chicken-tomato-kokushikan" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/portfolio-assets/media/afc0151d5055ced3c32179e264c4d9a845fa9201.png" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/portfolio-assets/media/afc0151d5055ced3c32179e264c4d9a845fa9201.png" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -847,8 +869,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-crispy-chicken-tomato-kokushikan" data-astro-cid-y2vllrex>Bringing a well-known Korean fried chicken brand to a university cafeteria.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-alt" href="/projects/alt/" data-apex-article="alt" aria-label="AYT" aria-describedby="caption-alt" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/responsive/cover-ayt-clean-697.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/responsive/cover-ayt-clean-697.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -858,8 +879,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-alt" data-astro-cid-y2vllrex>Lessons from a failed high-end personal shopping venture: a business model that works in one industry may not transfer to another.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-arizona-networking-memoir" href="/projects/arizona-networking-memoir/" data-apex-article="arizona-networking-memoir" aria-label="Arizona Networking Memoirs" aria-describedby="caption-arizona-networking-memoir" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/responsive/cover-arizona-networking-memoir-212622ad74e4-666.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain;--apex-cover-fill:#ffffff" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/responsive/cover-arizona-networking-memoir-212622ad74e4-666.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain;--apex-cover-fill:#ffffff" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -869,8 +889,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-arizona-networking-memoir" data-astro-cid-y2vllrex>Meals and conversations in Arizona about business and life.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-milk-tea-supply-chain" href="/projects/milk-tea-supply-chain/" data-apex-article="milk-tea-supply-chain" aria-label="Bubble Tea Shop Supply Chain" aria-describedby="caption-milk-tea-supply-chain" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/responsive/cover-bubble-tea-supply-chain-08f2ba021c2b-960.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/responsive/cover-bubble-tea-supply-chain-08f2ba021c2b-960.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -881,7 +900,7 @@ a[data-apex-article].apex-tilt-photo {
  </div>
 </a></template>
  
- <script src="/_astro/portfolio.DHyDeZ2w.js"></script>
+ <script src="/_astro/portfolio.4KID4r1o.js"></script>
  <noscript>
  
  <header class="top wrap">
@@ -905,27 +924,45 @@ a[data-apex-article].apex-tilt-photo {
  </a>
  </div>
  <div class="reading" data-astro-cid-6b726csw>
-  <h2 data-astro-cid-6b726csw>About The Project</h2><p data-astro-cid-6b726csw>Moses Lake Industries had about $20 million invested in reusable packaging and still ran short of drums. With shipments and returns spread across Excel sheets, it was hard to tell which drums would be back in time.</p>
-  <p data-astro-cid-q5fravpf>I started my first model with a question. If we ship 100 drums a day, how many do we need to avoid running out on 99% of days?</p>
-  <h2 data-astro-cid-6b726csw>Achievements</h2><p data-astro-cid-6b726csw>My team at Arizona State University built Möbius from those records. Users can look up a container by serial number, check its estimated return date and see how changes in demand or transit time affect the number of containers needed.</p>
-  <div data-astro-cid-q5fravpf>
+  <h2 data-astro-cid-6b726csw>About The Project</h2><p data-astro-cid-6b726csw>My team and I developed Möbius for Moses Lake Industries (MLI) as our supply chain management capstone at Arizona State University.</p>
+  <h3 data-astro-cid-q5fravpf>Turnaround times and shipping restrictions</h3><p data-astro-cid-q5fravpf>MLI ships to customers worldwide. A drum can take several months to return, sometimes more than half a year. Geopolitical conditions can also affect shipping requirements. In our project, some markets accepted chemical drums only up to 4.25 years old.</p><h3 data-astro-cid-q5fravpf>Shortages and idle inventory</h3><p data-astro-cid-q5fravpf>When empty drums came back too late, MLI had to buy new ones to fill orders. Shipment volumes varied from week to week and quarter to quarter. When demand fell and the older drums came back, the extras sat in the warehouse, tying up cash, taking up space and requiring staff time.</p><h3 data-astro-cid-q5fravpf>What MLI asked us</h3><p data-astro-cid-q5fravpf>The drums couldn’t carry GPS trackers, and the warehouse had no RFID readers. Could we use existing records alone to estimate where the drums were, when they would return and how many MLI needed on hand?</p><h3 data-astro-cid-q5fravpf>How we built Möbius</h3><p data-astro-cid-q5fravpf>Warehouse staff recorded shipments and returns by hand in Excel files with different formats. We standardized those records and built an interactive dashboard to estimate each drum’s stage in the cycle, look up its expected return date and simulate shortages. The local version also uses AI to help investigate unusual orders from key customers.</p>
+  <h2 data-astro-cid-6b726csw>Achievements</h2><p data-astro-cid-6b726csw>With shipments fixed at 100 drums a day, an extra week at customer sites raised the estimated fleet requirement by 692 drums.</p>
+  <p data-astro-cid-q5fravpf>Our target was to fill demand on at least 99% of days, allowing at most three days of shortages in a 365-day year. The model estimated that we needed 1,976 drums if customers held them for an average of 10 days, and 2,668 if they held them for 17. Each estimate is the median of five simulation runs.</p><p data-astro-cid-q5fravpf>A quick calculation explains the gap. At 100 drums a day, seven extra days tie up roughly 700 more drums at customer sites. Before placing a purchase order, I’d check how many drums we could recover through earlier pickups and size the purchase to cover the remaining gap.</p><h3 data-astro-cid-q5fravpf>An invitation from an engineering team in Osaka</h3><p data-astro-cid-q5fravpf>After I published Möbius on GitHub, the lead of a nine-person engineering team in Osaka, Japan, reached out. The team lead praised the way we structured the project and invited me to a 20–30 minute call to discuss a potential long-term partnership.</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
-  <figure style="--photo-ratio:2.0047732696897373" data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Estimated return date by serial number" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <a href="/assets/experience/mobius-collaboration-email-zh.png" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/experience/mobius-collaboration-email-zh.png" width="2120" height="1002" alt="Email from an engineering team in Osaka inviting me to discuss a long-term collaboration after reviewing the Möbius repository." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
-   <figcaption data-astro-cid-q5fravpf>Estimated return date by serial number</figcaption>
-  </figure><figure style="--photo-ratio:1.4660869565217391" data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="Simulating higher demand and shipping delays" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
-   </a>
-   <figcaption data-astro-cid-q5fravpf>Simulating higher demand and shipping delays</figcaption>
+   <figcaption data-astro-cid-q5fravpf>The original invitation with a Chinese translation. The sender’s details and booking link are redacted.</figcaption>
   </figure>
   </div>
  </div>
-  <p data-astro-cid-q5fravpf>The prototype uses estimated data and shows simulated results.</p><div data-astro-cid-q5fravpf>
+  <h3 data-astro-cid-q5fravpf>Estimating return dates without GPS</h3><p data-astro-cid-q5fravpf>The warehouse spreadsheets showed when drums shipped and in what quantities. We had no scan history for individual drums in transit. We used Python and pandas to standardize dates and match shipments to routes by finished product number, falling back to the customer name when needed.</p><p data-astro-cid-q5fravpf>Each route has three time windows covering outbound transit, time at the customer and return transit. We sorted shipment quantities into those windows by days since dispatch, then assigned the estimated stages to the customer’s serial numbers. This gives planners an estimate of how many drums are still out. Warehouse receipts confirm actual returns.</p><p data-astro-cid-q5fravpf>For MLI-3895, a 148-day cycle starting February 10 puts the expected return on July 8. Even if the drum is ready for a July 10 shipment, it is already 5.1 years old. We would exclude it from an order with a 4.25-year age limit.</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="Estimated return date by serial number" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>MLI-3895 is due back July 8. Amber marks a drum that exceeds the project’s age threshold.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>Sizing the fleet with Monte Carlo simulation</h3><p data-astro-cid-q5fravpf>Our Python model updates each drum’s status daily as it moves from the warehouse to outbound transit, the customer site, return transit and inspection. Each transit leg takes a randomly sampled two to five days. Time at the customer varies around the chosen average. Cleaning and inspection take another one to three days before a drum is available again.</p><p data-astro-cid-q5fravpf>Every drum starts in the warehouse, which inflates initial availability. We let the model run for 100 days before counting shortages over the next 365. A binary search tests the midpoint of the remaining fleet size range each time. More than three shortage days sends the search higher. Otherwise, we test a smaller fleet to estimate the minimum that meets the target.</p><h3 data-astro-cid-q5fravpf>Did a large order or a slow return cause the shortage?</h3><p data-astro-cid-q5fravpf>A 100-drum order might be routine for one customer and a spike for another. We grouped orders by customer and product, then calculated how many standard deviations each quantity was above its group mean. A Z-score above 2 flags the order for review.</p><p data-astro-cid-q5fravpf>In the local version, the AI assistant can compare the selected customer’s order history, flagged orders and turnaround times. I can check whether unusually large orders clustered just before a shortage. If shipment volume held steady while returns slowed, I’d start by confirming pickup dates with the customer.</p><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="Simulating higher demand and shipping delays" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>The top chart compares cumulative shipments with an exponentially weighted moving average (EWMA) trend. The lower chart shows daily shipments by product.</figcaption>
+  </figure>
+  </div>
+ </div><h3 data-astro-cid-q5fravpf>From team meetings to the business school showcase</h3><div data-astro-cid-q5fravpf>
+  <div class="photo-row" data-astro-cid-q5fravpf>
+  <figure style="--photo-ratio:1.8147448015122873" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/moses-lake-team-meeting-947f48550e25-960.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/moses-lake-team-meeting-947f48550e25-960.webp" width="960" height="529" alt="Our capstone team meeting on Microsoft Teams." loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   </a>
+   <figcaption data-astro-cid-q5fravpf>An online meeting for the Moses Lake Industries capstone</figcaption>
+  </figure><figure style="--photo-ratio:1.2963604852686308" data-astro-cid-q5fravpf>
    <a href="/assets/responsive/moses-lake-business-school-showcase-c144f9483a12-748.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
     <img src="/assets/responsive/moses-lake-business-school-showcase-c144f9483a12-748.webp" width="748" height="577" alt="Our team demonstrating Möbius at the business school" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
@@ -935,8 +972,7 @@ a[data-apex-article].apex-tilt-photo {
  </div>
  </div>
  <h2 data-astro-cid-6b726csw>More Projects</h2><div class="cards" data-astro-cid-6b726csw><a class="apex-text-card apex-tilt-photo" id="card-arizona-chip-journey" href="/projects/arizona-chip-journey/" data-apex-article="arizona-chip-journey" aria-label="Taiwan Chip Journey" aria-describedby="caption-arizona-chip-journey" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/assets/experience/taiwan-chip-journey.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/assets/experience/taiwan-chip-journey.webp" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>
@@ -946,8 +982,7 @@ a[data-apex-article].apex-tilt-photo {
   <span id="caption-arizona-chip-journey" data-astro-cid-y2vllrex>Follow a wafer through chip design, fabrication and testing in Taiwan.</span>
  </div>
 </a><a class="apex-text-card apex-tilt-photo" id="card-arizona-innovation-map" href="/projects/arizona-innovation-map/" data-apex-article="arizona-innovation-map" aria-label="Arizona Innovation Map" aria-describedby="caption-arizona-innovation-map" data-astro-cid-y2vllrex>
- <div class="project-artwork" data-astro-cid-y2vllrex>
-  <img class="apex-project-cover" src="/portfolio-assets/media/e3cc4ec70aa470038dec9f846221621eacb79ffc.jpg" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
+ <div class="project-artwork" data-astro-cid-y2vllrex="true"><img class="apex-project-cover" src="/portfolio-assets/media/e3cc4ec70aa470038dec9f846221621eacb79ffc.jpg" loading="lazy" decoding="async" alt="" style="object-fit:cover;--apex-cover-fill:#111" data-astro-cid-y2vllrex>
  </div>
  <svg class="project-arrow" aria-hidden="true" focusable="false" viewBox="0 0 256 256" width="26" height="26" fill="currentColor">
   <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"></path>

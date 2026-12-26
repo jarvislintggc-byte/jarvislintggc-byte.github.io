@@ -273,7 +273,7 @@
   const mouseHover = matchMedia('(hover: hover) and (pointer: fine)');
   let rimFrame = 0, rimActive = false;
   let pointerX, pointerY;
-  const rimButtons = () => document.querySelectorAll('.apex-language-trigger, .project-launch, .project-pending');
+  const rimButtons = () => document.querySelectorAll('[data-magnetic], .project-launch, .project-pending');
   function clearRims() {
     cancelAnimationFrame(rimFrame);
     rimFrame = 0;
@@ -285,14 +285,23 @@
     rimFrame = 0;
     rimActive = true;
     for (const button of rimButtons()) {
-      const rect = button.getBoundingClientRect();
+      // Measure the stationary wrapper so the magnetic pull cannot feed back into itself.
+      const magnetic = button.hasAttribute('data-magnetic');
+      const rect = (magnetic ? button.parentElement : button).getBoundingClientRect();
       if (!rect.width) continue;
       const dx = Math.max(rect.left - pointerX, 0, pointerX - rect.right);
       const dy = Math.max(rect.top - pointerY, 0, pointerY - rect.bottom);
       const strength = Math.max(0, 1 - Math.hypot(dx, dy) / 115);
-      const angle = Math.atan2(pointerY - rect.top - rect.height / 2, pointerX - rect.left - rect.width / 2);
       button.style.setProperty('--rim-strength', strength.toFixed(3));
-      if (strength && !button.classList.contains('apex-language-trigger')) button.style.setProperty('--rim-angle', (angle * 180 / Math.PI + 90).toFixed(1) + 'deg');
+      if (!strength) continue;
+      const x = pointerX - rect.left - rect.width / 2;
+      const y = pointerY - rect.top - rect.height / 2;
+      button.style.setProperty('--rim-angle', (Math.atan2(y, x) * 180 / Math.PI + 90).toFixed(1) + 'deg');
+      if (magnetic) {
+        const pull = 6 / Math.max(54, Math.hypot(x, y));
+        button.style.setProperty('--pull-x', (x * pull).toFixed(2) + 'px');
+        button.style.setProperty('--pull-y', (y * pull).toFixed(2) + 'px');
+      }
     }
   }
   window.addEventListener('pointermove', event => {
@@ -706,7 +715,18 @@
       if (!activeId) mountContacts(main);
       updateDock(main);
       registerPhotos();
-      if (!activeId) document.documentElement.classList.add("portfolio-ready");
+      if (!activeId && !document.documentElement.classList.contains('portfolio-ready')) {
+        const root = document.documentElement;
+        root.classList.add('portfolio-ready');
+        if (matchMedia('screen and (forced-colors: none) and (prefers-reduced-motion: no-preference)').matches) {
+          // Share the heading's image request so slow connections don't shorten the writing time.
+          const signature = new Image();
+          root.classList.add('signature-loading');
+          signature.onload = () => root.classList.replace('signature-loading', 'signature-ready');
+          signature.onerror = () => root.classList.remove('signature-loading');
+          signature.src = '/assets/brand/jarvis-lin-signature.svg#write';
+        }
+      }
     }
   }
 
@@ -789,7 +809,6 @@
         {height: middle + 'px', '--article-fade': '104px', offset: .58, easing: 'cubic-bezier(.45,.1,.35,1)'},
         {height: end + 'px', '--article-fade': '0px'}
       ], {duration: 820, fill: 'forwards'});
-      button.animate([{opacity: 1, offset: .65}, {opacity: 0}], 820);
       await slide.finished.catch(() => {});
       slide.cancel();
     }
