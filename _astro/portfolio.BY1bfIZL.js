@@ -632,9 +632,9 @@
         // Start once per cover so expanding the article won't restart the timer.
         if (launch) setTimeout(() => launch.setAttribute('data-resting', ''), 5000);
       }
-      const isAcjCover = active.id === 'arizona-chip-journey';
-      cover.classList.toggle('acj-detail-cover', isAcjCover);
-      const imageArticle = isAcjCover
+      const isTaiwanCover = active.id === 'taiwan-chip-journey';
+      cover.classList.toggle('tcj-detail-cover', isTaiwanCover);
+      const imageArticle = isTaiwanCover
         ? { ...active, cover: { ...active.cover, fit: 'contain' } }
         : active;
       cover.querySelectorAll('img').forEach(image => updateCover(image, imageArticle));
