@@ -590,7 +590,7 @@
     const about = detailParagraph(details.querySelector('.framer-rzjrs3'));
     setText(about, active.about);
     const attribution = about.parentElement.querySelector('.apex-framework-source');
-    if (active.id === 'ecosystem-study' && !attribution) {
+    if (active.id === 'industry-learning' && !attribution) {
       const source = document.createElement('p');
       source.className = 'apex-framework-source framer-text';
       const link = document.createElement('a');
@@ -600,7 +600,7 @@
       link.textContent = local('架構來源：亞利桑那貿易投資處處長 徐竹先 ↗', 'Framework shared by Steve Hsu, Arizona Trade & Investment Office – Taiwan ↗', '枠組みの出典：アリゾナ州貿易・投資事務所（台湾）の徐竹先氏 ↗');
       source.append(link);
       about.after(source);
-    } else if (active.id !== 'ecosystem-study') {
+    } else if (active.id !== 'industry-learning') {
       attribution?.remove();
     }
     const achievement = detailParagraph(details.querySelector('.framer-ebeb9p'));

@@ -3,6 +3,7 @@
  const paths={"en":"/projects/arizona-innovation-map/","zh-Hant":"/zh/projects/arizona-innovation-map/","ja":"/ja/projects/arizona-innovation-map/"}
  const lang=query.get('lang')
  let target=paths[Object.hasOwn(paths,lang)?lang:"en"]
- const article=query.get('article')
- if(["arizona-chip-journey","arizona-innovation-map","ecosystem-study","industry-learning","moses-lake-capstone","yuki-personal-pc-studio","alt","mrs-angel","taiwan-devil-chicken","crispy-chicken-tomato-kokushikan","yan-jian-yu-cha","part-time-experiences","verdeclean-tsmc-rfp-translation","arizona-networking-memoir","milk-tea-supply-chain","black-smith-case-study","on-running","cosic-inventory-control","fleet-carbon-profitability","pelican-stores","tony-chocolonely"].includes(article)) target=target.split('/projects/')[0]+'/projects/'+article+'/'
+ const requested=query.get('article')
+ const article=requested==='ecosystem-study'?'industry-learning':requested
+ if(["arizona-chip-journey","arizona-innovation-map","verdeclean-tsmc-rfp-translation","industry-learning","moses-lake-capstone","yuki-personal-pc-studio","alt","mrs-angel","taiwan-devil-chicken","crispy-chicken-tomato-kokushikan","yan-jian-yu-cha","part-time-experiences","arizona-networking-memoir","milk-tea-supply-chain","black-smith-case-study","on-running","cosic-inventory-control","fleet-carbon-profitability","pelican-stores","tony-chocolonely"].includes(article)) target=target.split('/projects/')[0]+'/projects/'+article+'/'
  location.replace(target)</script><a href="/projects/arizona-innovation-map/">Jarvis Lin ↗</a>
