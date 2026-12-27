@@ -152,15 +152,19 @@
   window.addEventListener('scroll', clearPhoto, true);
   tiltMedia.addEventListener('change', clearPhoto);
 
-  function bindLanguageControl(control) {
+  // Both glass menus use the same hover, touch, keyboard and hint behavior.
+  function bindDockMenu(control) {
     const button = control.querySelector('button');
     const options = control.querySelector('ul');
     const expand = open => {
       if (open === control.hasAttribute('data-expanded')) return;
       if (open) {
-        dismissLanguageHint();
-        const room = document.documentElement.clientWidth - control.getBoundingClientRect().left - 8;
-        control.style.setProperty('--language-offset', Math.min(0, room - parseFloat(getComputedStyle(control).getPropertyValue('--language-open-width'))) + 'px');
+        dismissDockHints();
+        if (control.id === 'apex-dock-language') {
+          const room = document.documentElement.clientWidth - control.getBoundingClientRect().left - 8;
+          const width = parseFloat(getComputedStyle(control).getPropertyValue('--language-open-width'));
+          control.style.setProperty('--language-offset', Math.min(0, room - width) + 'px');
+        }
       }
       control.toggleAttribute('data-expanded', open);
       button.setAttribute('aria-expanded', String(open));
@@ -169,6 +173,11 @@
     control.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') expand(true); });
     control.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') expand(false); });
     button.addEventListener('click', event => expand(event.pointerType === 'mouse' || options.inert));
+    options.addEventListener('click', event => {
+      if (!event.target.closest('button')) return;
+      if (options.contains(document.activeElement)) button.focus({preventScroll:true});
+      expand(false);
+    });
     control.addEventListener('focusout', event => { if (!control.contains(event.relatedTarget)) expand(false); });
     control.addEventListener('keydown', event => {
       if (event.key === 'Escape') { expand(false); button.focus(); }
@@ -178,37 +187,39 @@
   }
 
   const control = document.getElementById('apex-dock-language');
+  const winterMenu = document.getElementById('winter-switch');
+  const dockMenus = [control, winterMenu].filter(Boolean);
   let hintScheduled = false;
   let hintTimer;
-  function dismissLanguageHint() {
+  function dismissDockHints() {
     clearTimeout(hintTimer);
-    control.removeAttribute('data-hint');
+    dockMenus.forEach(menu => menu.removeAttribute('data-hint'));
     document.removeEventListener('keydown', onHintKey);
   }
   function onHintKey(event) {
-    if (event.key === 'Escape') dismissLanguageHint();
+    if (event.key === 'Escape') dismissDockHints();
   }
-  function showLanguageHint() {
+  function showDockHints() {
     if (hintScheduled || activeId || document.hidden) return;
     hintScheduled = true;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     hintTimer = setTimeout(() => {
       if (document.hidden) { hintScheduled = false; return; }
-      if (control.hasAttribute('data-expanded')) return;
-      control.setAttribute('data-hint', '');
+      if (dockMenus.some(menu => menu.hasAttribute('data-expanded'))) return;
+      dockMenus.forEach(menu => menu.setAttribute('data-hint', ''));
       document.addEventListener('keydown', onHintKey);
-      hintTimer = setTimeout(dismissLanguageHint, 4000);
+      hintTimer = setTimeout(dismissDockHints, 4000);
     }, reduced ? 0 : 1015);
   }
   // Replay on each visit, including restores from the back/forward cache.
   window.addEventListener('pagehide', () => {
-    dismissLanguageHint();
+    dismissDockHints();
     hintScheduled = false;
   });
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && control.classList.contains('apex-dock-ready')) showLanguageHint();
+    if (!document.hidden && control.classList.contains('apex-dock-ready')) showDockHints();
   });
-  bindLanguageControl(control);
+  dockMenus.forEach(bindDockMenu);
 
   let entranceFrame = 0;
   let entranceDock;
@@ -229,7 +240,7 @@
         return;
       }
       control.classList.add('apex-dock-ready');
-      showLanguageHint();
+      showDockHints();
     }
     entranceFrame = requestAnimationFrame(waitForDock);
   }
@@ -534,6 +545,7 @@
 
   let contacts;
   const mobileContacts = matchMedia('(max-width:809px)');
+  const scrollingContacts = matchMedia('(max-width:809px), (max-height:620px)');
   let bubbleObserver;
   let contactVisibility;
   function mountContacts(main) {
@@ -548,7 +560,7 @@
     let inView = false;
     function syncContacts() {
       if (group !== contacts) return;
-      const show = mobileContacts.matches ? inView : !bubble.hasAttribute('data-blurring');
+      const show = scrollingContacts.matches ? inView : !bubble.hasAttribute('data-blurring');
       group.dataset.contactMotion = show ? 'shown' : 'hidden';
       if (show && !group.hasAttribute('data-contact-entered')) {
         group.setAttribute('data-contact-entered', '');
@@ -560,10 +572,11 @@
       syncContacts();
     }
     mobileContacts.onchange = adaptLayout;
-    // On phones, the name scrolls away before the contact links do.
+    scrollingContacts.onchange = syncContacts;
+    // On phones and in short windows, the name scrolls away before the links.
     contactVisibility = new IntersectionObserver(([entry]) => {
       inView = entry.isIntersecting;
-      if (mobileContacts.matches) syncContacts();
+      if (scrollingContacts.matches) syncContacts();
     }, {rootMargin:'0px 0px -84px 0px'});
     // Paint the translated layout before starting the staggered compositor animations.
     group.dataset.contactMotion = 'hidden';

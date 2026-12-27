@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 208" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <path id="crown" d="M23 126 C25 94 43 53 70 32 Q88 18 111 18 Q158 6 181 34 C209 47 221 70 233 98 Q242 121 261 135 L240 155 Q214 151 195 128 L193 147 Z"/>
+    <path id="spoke" d="M0 0 V-12 M-4-9 L0-6 4-9"/>
+    <g id="flake" stroke="#fff7dc" stroke-width="2.3">
+      <use href="#spoke"/><use href="#spoke" transform="rotate(60)"/><use href="#spoke" transform="rotate(120)"/>
+      <use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(240)"/><use href="#spoke" transform="rotate(300)"/>
+    </g>
+    <path id="puff" d="M234 170 Q226 155 238 148 C236 139 249 132 256 137 Q269 130 277 141 C288 139 297 152 291 161 Q300 173 289 180 C288 193 273 197 267 193 Q252 203 243 191 Q229 190 234 170Z"/>
+    <path id="brim" d="M13 118 C10 109 21 100 30 102 Q37 95 47 97 Q52 93 62 96 Q71 91 79 94 C93 89 98 96 105 94 Q118 89 129 97 Q138 94 149 99 Q159 96 168 103 Q178 101 184 107 C195 106 203 113 202 122 Q210 128 206 137 Q211 148 202 152 Q201 163 188 163 Q184 168 171 162 Q156 164 149 157 Q137 160 130 154 Q117 157 111 152 Q101 155 91 151 Q76 154 69 151 Q56 156 47 153 C37 158 26 160 21 154 C10 153 6 144 9 136 Q3 126 13 118Z"/>
+  </defs>
+  <use href="#crown" fill="#f04743" stroke="#fff8e2" stroke-width="9"/>
+  <path d="M45 100 Q83 44 113 44 Q82 50 66 97 M133 98 Q158 72 144 47 Q169 81 163 100Z" fill="#ff7860"/>
+  <path d="M111 18 C135 23 166 53 164 85 Q159 71 153 70 C160 86 145 85 114 95 L169 112 L194 129 Q166 100 177 81 Q189 82 204 109 Q183 54 160 40 C138 19 127 19 111 18 M193 115 Q228 143 253 136 L240 155 Q213 146 193 132" fill="#b6243b"/>
+  <use href="#crown" stroke="#45223b" stroke-width="3.2"/>
+  <path d="M191 130 Q168 98 181 80 M177 82 Q184 80 190 86 M126 21 Q150 28 161 51" stroke="#64253d" stroke-width="3"/>
+  <path d="M48 67 Q60 43 85 33 M93 31 l6 -2 M204 76 l10 15" stroke="#ffc5a8" stroke-width="3.2"/>
+  <g transform="rotate(1 94 68)">
+    <use href="#flake" transform="translate(69 73) scale(.88)"/>
+    <use href="#flake" transform="translate(106 68) scale(1.23)"/>
+    <use href="#flake" transform="translate(142 73) scale(.82)"/>
+    <path d="M50 80l2-9 4 6 -5 5z M84 71l4-6 3 6-4 5z M122 69l3-5 3 6 -3 5z M157 78 l3-5 3 6 -3 5z" fill="#ffcf80"/>
+  </g>
+  <use href="#puff" fill="#fff6de" stroke="#fff8e8" stroke-width="10"/>
+  <path fill="#ccdeed" d="M233 157q12 27 24 20 20 13 34-17l-5 24-24 11-24-9z"/>
+  <use href="#puff" stroke="#3a2742" stroke-width="3.3"/>
+  <path d="M277 162 q-1 9-6 9 m-23-15q1-5 8-6" stroke="#dbbfae" stroke-width="2.2"/>
+  <use href="#brim" fill="#fff6de" stroke="#fff8e8" stroke-width="9"/>
+  <path fill="#ccdcea" d="M9 130 Q19 142 31 137 Q44 141 53 136 Q61 140 76 133 Q81 137 93 135 Q103 140 113 134 Q126 142 138 139 Q148 145 157 141 Q178 153 183 141 Q202 145 204 123 Q211 161 186 163 L155 157 99 150 72 150 22 154 Q8 150 9 130"/>
+  <use href="#brim" stroke="#3a2742" stroke-width="3.4"/>
+  <path d="M26 121q4-7 10-6 M79 128q7 4 11-2 M132 113 q7-3 12 2 M186 139q5-1 5-5" stroke="#e4c5ad" stroke-width="2.1"/>
+  <path d="M67 112 Q55 109 55 94 Q47 95 35 92 L41 103 Q39 106 40 109 Q57 119 67 112 M66 111 Q64 100 71 91 L78 92 Q80 89 88 87 L85 98 Q90 100 90 101 Q84 112 66 111" fill="#338875" stroke="#253543" stroke-width="2.4"/>
+  <path d="M48 101l12 6 M78 98l-10 9" stroke="#9fd3a2" stroke-width="2"/>
+  <g fill="#ed3e3b" stroke="#68253a" stroke-width="2.3"><circle cx="60" cy="112" r="6"/><circle cx="72" cy="110" r="6"/><circle cx="67" cy="120" r="6"/></g>
+  <g fill="#fff"><circle cx="58" cy="110" r="1.7"/><circle cx="69" cy="108" r="1.5"/><circle cx="65" cy="118" r="1.5"/></g>
+</svg>

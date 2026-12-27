@@ -1,0 +1,228 @@
+/* Keep the portrait and hat behind the intro and scroll filters. */
+#main :is(.framer-1cbw161, .framer-12yx6jv) [data-framer-background-image-wrapper][data-winter] {
+  overflow: hidden;
+  pointer-events: none;
+  background: #161217;
+  isolation: isolate;
+}
+[data-winter] .winter-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.winter-plate {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1450px;
+  height: 1085px;
+  transform-origin: 0 0;
+}
+.winter-photo, .winter-light, .winter-hat, .winter-flakes, .winter-art {
+  position: absolute;
+  display: block;
+  inset: 0;
+  pointer-events: none;
+}
+.winter-photo { background: var(--portrait) center / 100% 100% no-repeat; }
+.winter-hat {
+  transform-origin: 0 0;
+  background: center / 100% 100% no-repeat;
+}
+[data-winter="a"] .winter-hat {
+  width: 1774px;
+  height: 887px;
+  background-image: url("./velvet.webp");
+  transform: translate(856px,278px) rotate(-24deg) scale(.213,calc(.224 * var(--height,1))) translate(-718px,-635px);
+  filter: drop-shadow(2px 18px 15px #2107096b) brightness(.91);
+}
+[data-winter="a"] .winter-light {
+  background: radial-gradient(ellipse 920px 720px at 966px 335px, transparent 44%, rgba(25,8,6,.18) 83%, rgba(31,4,6,.36)),
+    radial-gradient(ellipse at 14% 14%, rgba(157,54,19,.18), transparent 45%);
+}
+[data-winter="b"] .winter-hat {
+  background-image: url("./sketch.svg");
+  width: 304px;
+  height: 208px;
+  transform: translate(856px,281px) rotate(-24deg) scale(1.08,calc(1.10 * var(--height,1))) translate(-104px,-151px);
+  filter: drop-shadow(2px 6px 4px #08162c69);
+}
+/* Midnight blue stage lighting, keeping the original skin, shirt and stole. */
+[data-winter="b"] .winter-plate {
+  background: radial-gradient(ellipse 42% 65% at 71% 38%, #8adef0 2%, #39659f 40%, #162f5a 72%, #08152e 100%);
+}
+[data-winter="b"] .winter-photo {
+  background-color: #4076b6;
+  background-blend-mode: luminosity;
+  opacity: .88;
+}
+[data-winter="b"] .winter-light {
+  background: var(--portrait) center / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1450 1085'%3E%3Cfilter id='f'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3Cpath filter='url(%23f)' d='M771 311 Q760 286 778 253 L844 207 910 205 951 222 Q956 230 957 256 Q964 281 977 303 L1023 338 1046 331 1059 351 1071 357 1107 379 Q1140 403 1159 439 Q1186 482 1173 510 L1168 563 1164 626 1168 649 1153 702 Q1154 744 1134 776 L1120 774 Q1119 812 1114 831 L1128 914 1128 950 1112 1085 803 1085 Q792 1052 808 1001 L828 962 833 933 851 893 860 888 879 795 887 745 900 673 906 659 914 497 934 446 949 434 936 426 934 412 944 403 937 400 Q908 435 892 420 L884 414 874 412 861 399 848 401 841 396 839 381 831 366 816 360 809 347 790 341 Z'/%3E%3C/svg%3E") center / 100% 100%;
+  filter: saturate(.9);
+}
+[data-winter="b"] .winter-hat::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  top: 32px;
+  width: 46px;
+  height: 44px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 44'%3E%3Cpath d='M31 17Q29 10 24 3M21 26Q13 21 5 20M17 36L8 39' stroke='%23ffcf6c' stroke-width='3.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+#main .winter-flakes, [data-winter] .winter-art {
+  width: 100%;
+  height: 100%;
+}
+@media(max-width:809px) {
+  html[data-season]:not([data-season="original"]) .story-entrance .story-note {
+    width: clamp(101px,32vw,151px);
+    right: 65%;
+    top: clamp(84px,10.4svh,108px);
+  }
+}
+@media(max-width:380px) and (max-height:740px) {
+  html[data-season]:not([data-season="original"]) .story-entrance .story-note { width: 29vw; right: 68%; top: 81px; }
+}
+@media(max-width:809px) and (max-height:769px) {
+  html[data-season] #main [data-framer-name="Download CV Button Container"] {top:17px}
+  html[data-season] #main #section-1 .framer-rlexde {top:-15px}
+}
+@media(max-height:610px) and (max-width:420px) {
+  html[data-season] #main:not(:lang(en)) #section-1 [data-framer-name="Name and Role"] h3 { font-size:min(5.15vw,18px) }
+  html[data-season]:not([data-season="original"]) .story-entrance .story-note { top:76px }
+}
+@media print, (forced-colors:active) {
+  .winter-switch, .winter-hat, .winter-art, .winter-flakes { display:none!important; }
+}
+
+/* Share the language button's glass, magnetic rim and hint next to the résumé. */
+#main [data-framer-name="Download CV Button Container"]:has(> #winter-switch) {
+  flex-direction:row;
+  justify-content:flex-end;
+  align-items:center;
+  gap:clamp(14px,1.25vw,22px);
+}
+#main [data-framer-name="Download CV Button Container"]:has(#winter-switch[data-expanded]) {z-index:11!important}
+#main #winter-switch {
+  --button-width:68px;
+  --button-height:48px;
+  --option-width:89px;
+  --original-width:64px;
+  --options-width:calc(2 * var(--option-width) + var(--original-width) + 8px);
+  --language-open-width:calc(var(--button-width) + var(--options-width));
+  position:relative;
+  inset:auto;
+  transform:none;
+  flex:none;
+  width:var(--button-width);
+  height:var(--button-height);
+  overflow:visible;
+  pointer-events:auto;
+}
+#main #winter-switch:lang(en) {--option-width:110px;--original-width:80px}
+#main #winter-switch:lang(ja) {--option-width:110px;--original-width:72px}
+#main #winter-switch[hidden], #winter-switch [hidden] {display:none!important}
+#main #winter-switch > button {
+  width:100%;
+  height:100%;
+  border-radius:999px;
+  padding:0;
+  color:inherit;
+  z-index:1;
+}
+#main #winter-switch:not([data-hint]) > button {animation:none}
+#main #winter-switch > button svg {filter:drop-shadow(0 1px 2px #160b0859)}
+#main #winter-switch ul {
+  left:auto;
+  right:0;
+  height:100%;
+  gap:0;
+  padding:0 4px;
+  background:rgb(30 24 25 / 58%);
+}
+#main #winter-switch:not([data-expanded]) ul {width:100%}
+#main #winter-switch[data-expanded]::before {inset:0 0 0 auto}
+#main #winter-switch li:first-child {margin-left:0}
+#main #winter-switch:not([data-expanded]) li {transform:translateX(7px)}
+#main #winter-switch li button {
+  display:grid;
+  place-items:center;
+  width:var(--option-width);
+  height:calc(var(--button-height) - 8px);
+  border:0;
+  padding:0;
+  border-radius:999px;
+  cursor:pointer;
+  background:transparent;
+  color:white;
+  font:650 14px/1 system-ui,sans-serif;
+  white-space:nowrap;
+}
+#main #winter-switch li button[data-style="original"] {width:var(--original-width)}
+#main #winter-switch li button[aria-pressed=true] {background:white;color:#47351f}
+#main #winter-switch li button:is(:hover,:focus-visible) {background:#fff4d9;color:#47351f}
+#main #winter-switch li button:focus-visible {outline:2px solid #ffb800;outline-offset:-3px}
+#main #winter-switch .language-hint {bottom:calc(50% - 19px);right:calc(100% + 14px)}
+#main #winter-switch .language-hint::after {bottom:calc(50% - 6px);right:-5px}
+#main:not(:has(~ #apex-dock-language.apex-dock-ready)) #winter-switch {visibility:hidden}
+@media(prefers-reduced-motion:no-preference) {
+  #main:has(~ #apex-dock-language.apex-dock-ready) #winter-switch {
+    animation:winter-arrive 595ms cubic-bezier(.22,.65,.3,1) 350ms backwards;
+  }
+  @keyframes winter-arrive {from{opacity:0;transform:translateY(-100px)}}
+}
+/* Open downwards when growing to the left would cover the job status. */
+@media(max-width:1040px) {
+  #main #winter-switch {--language-open-width:var(--options-width)}
+  #main #winter-switch ul {
+    top:calc(100% + 10px);
+    left:50%;
+    right:auto;
+    translate:-50% 0;
+    background:rgb(30 24 25 / 80%);
+  }
+  #main #winter-switch[data-expanded]::before {inset:100% 0 auto;width:100%;height:12px;border-radius:0}
+  #main #winter-switch .language-hint {inset:calc(100% + 12px) auto auto 50%;translate:-50% 0}
+  #main #winter-switch .language-hint::after {inset:-5px auto auto calc(50% - 6px)}
+}
+@media(max-width:520px) {
+  html[data-season] #main {
+    --cv-width:clamp(110px,34vw,160px);
+    --header-edge:clamp(12px,10vw - 23px,20px);
+  }
+  html[data-season]:lang(ja) #main {--cv-width:clamp(146px,40vw,184px)}
+  #main [data-framer-name="Download CV Button Container"]:has(> #winter-switch) {gap:8px}
+  html[data-season] #main [data-framer-name="Download CV Button Container"] {padding-right:var(--header-edge)}
+  #main #winter-switch {--button-width:48px}
+  #main #winter-switch:is(:lang(en),:lang(ja),:lang(zh-Hant)) {--option-width:min(104px,50vw - 79px)}
+  #main #winter-switch > button svg {width:26px}
+  #main #winter-switch li button {font-size:clamp(12px,3.6vw,14px)}
+  #main #winter-switch .language-hint {translate:-17% 0}
+  #main #winter-switch .language-hint::after {left:calc(17% - 6px)}
+  html[data-season] #main [data-cv-host] a.framer-nnkAO[aria-controls="resume-options"] {
+    min-width:var(--cv-width);
+    padding-inline:5px;
+    gap:6px;
+  }
+  html[data-season] #main a.framer-nnkAO[aria-controls="resume-options"] p {font-size:clamp(13px,3.55vw,15px)!important}
+  html[data-season]:lang(ja) #main a.framer-nnkAO[aria-controls="resume-options"] p {font-size:clamp(12px,3.15vw,15px)!important}
+  html[data-season] #main #section-1 .framer-rlexde {gap:7px;height:31px}
+  /* Keep 35px for the status dot and left edge, 48px for the snowflake and two 8px gaps. */
+  html[data-season] #main #section-1 [data-framer-name="Open to work"] {
+    max-width:calc(100vw - var(--header-edge) - var(--cv-width) - 99px);
+  }
+  html[data-season] #main #section-1 [data-framer-name="Open to work"] p {
+    font-size:clamp(13px,4.05vw,18px)!important;
+    white-space:normal;
+    text-wrap:balance;
+    line-height:1.25!important;
+  }
+  html[data-season]:lang(ja) #main #section-1 [data-framer-name="Open to work"] p {font-size:clamp(12px,6.25vw - 12px,18px)!important}
+}
+@media(max-height:620px) and (min-width:810px) {
+  html[data-season] #main #section-1,
+  html[data-season] #main #section-1 [data-framer-name="Container"] {min-height:620px}
+}
