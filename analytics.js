@@ -161,7 +161,14 @@
     const visible = !viewer && rect && rect.top < bottom && rect.bottom > Math.max(0,story?.getBoundingClientRect().top || 0);
     tick(article, visible, now);
     if (article && visible) {
-      const percent = (bottom - rect.top + 1) * 100 / rect.height;
+      let percent = (bottom - rect.top + 1) * 100 / rect.height;
+      if (story) {
+        // Each chapter is one part of the story, even when its text fits without scrolling.
+        const chapters = [...reader.querySelectorAll('.story-chapter')];
+        const current = chapters.findIndex(chapter => !chapter.hidden);
+        const fraction = Math.min(1, (reader.scrollTop + reader.clientHeight + 1) / reader.scrollHeight);
+        if (current >= 0) percent = (current + fraction) * 100 / chapters.length;
+      }
       for (const level of [25,50,75,100]) {
         if (level > article.depth && percent >= level) {
           article.depth = level;
