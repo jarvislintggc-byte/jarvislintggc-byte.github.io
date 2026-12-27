@@ -85,7 +85,7 @@ export function createTileQueue(onTileError=()=>{}) {
 
 export async function buildRealCity({signal,onProgress=()=>{},onTile=()=>{},onTileError=()=>{}}={}){
  async function asset(name,requestSignal=signal){
-   const version=name==='islands.json.gz'?'?v=3901e5aa88ad':'';
+   const version=name==='islands.json.gz'?'?v=2c4cf7f1de1e':'';
    const response=await fetch(new URL('./geodata/'+name+version,import.meta.url),{signal:requestSignal});
    if(!response.ok)throw Error('真實地理資料未能載入：'+name);
    return name.endsWith('.gz')?new Response(response.body.pipeThrough(new DecompressionStream('gzip'))):response;

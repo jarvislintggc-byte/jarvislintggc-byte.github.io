@@ -1,11 +1,11 @@
 import {t,local} from './language.mjs?v=explorer-1';
 import * as THREE from './vendor/three.module.js';
 import {OrbitControls} from './vendor/addons/controls/OrbitControls.js';
-import {buildRealCity} from './real-city.mjs?v=atlas-2';
+import {buildRealCity} from './real-city.mjs?v=az-local-1';
 import {project,placePins,displayZ,CASA_SHIFT} from './city-model.mjs?v=islands-5';
 import {CITIES,MOUNTAINS,AIRPORT} from './city-data.mjs';
 import {COLORS,hasPin} from './model.mjs?v=explorer-1';
-import {coLocated} from './catalog.mjs?v=photos-1';
+import {coLocated} from './catalog.mjs?v=az-local-1';
 import {locationLabel} from './view-utils.mjs?v=locations-1';
 const casaGrande={id:'casa-grande',name:'卡薩格蘭德',en:'CASA GRANDE',position:[-111.75,32.885]};
 const cities=[...CITIES,casaGrande];
@@ -101,7 +101,7 @@ export class PhoenixScene {
     try{
       await city.loadTraffic();
       if(this.destroyed)return;
-      const {buildRealTraffic}=await import('./real-traffic.mjs?v=atlas-2');
+      const {buildRealTraffic}=await import('./real-traffic.mjs?v=az-local-1');
       if(this.destroyed)return;
       this.infrastructure=buildRealTraffic(city);
       this.world.add(this.infrastructure.group);

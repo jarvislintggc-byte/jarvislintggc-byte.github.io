@@ -100,8 +100,6 @@ html[lang=ja] .directory-only .masthead .identity strong { font-size:clamp(13px,
 .directory-only .sidebar .detail .site-context { font-size:14px; line-height:1.75; }
 .directory-only .detail .site-context p { margin-block:8px; }
 .directory-only .detail .site-context a { display:inline-block; padding-block:5px; }
-.directory-only .detail .site-photos .photo-window { border-radius:12px; }
-.directory-only .detail .photo-window:not(.panorama) button { width:44px; height:44px; }
 .directory-only .detail .campus-section summary { padding-block:6px; }
 .directory-only .detail .campus-section a { padding-block:5px; }
 .directory-only .category-dock { flex:none; }

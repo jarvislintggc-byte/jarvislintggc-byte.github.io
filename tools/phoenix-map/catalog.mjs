@@ -1,5 +1,5 @@
 // The map and Astro read the same ID-keyed collection, independent of the display order.
-import data from './data.json?v=photos-2' with {type:'json'};
+import data from './data.json?v=az-local-1' with {type:'json'};
 import {indexEntities} from './entities.mjs?v=origins-1';
 export const records=Object.entries(data).map(([id,site])=>({id,...site}));
 export const {companies,sites,facilities,projects}=indexEntities(records);

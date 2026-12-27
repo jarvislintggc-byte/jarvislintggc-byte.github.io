@@ -1,5 +1,5 @@
 import {t,local} from './language.mjs?v=explorer-1';
-import {byId} from './catalog.mjs?v=photos-1';
+import {byId} from './catalog.mjs?v=az-local-1';
 import {segmentLabel,LAYERS,COLORS,campusDistanceKm,hasPin} from './model.mjs?v=explorer-1';
 import {$,node,locationLabel} from './view-utils.mjs?v=locations-1';
 

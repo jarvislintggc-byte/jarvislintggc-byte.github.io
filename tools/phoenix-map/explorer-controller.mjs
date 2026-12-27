@@ -1,11 +1,11 @@
 import {local,locale,t} from './language.mjs?v=explorer-1';
-import {byId,latestMonth} from './catalog.mjs?v=photos-1';
+import {byId,latestMonth} from './catalog.mjs?v=az-local-1';
 import {LAYERS,defaultFilters} from './model.mjs?v=explorer-1';
 import {readMapUrl,writeMapUrl} from './url-state.mjs?v=explorer-1';
 import {createPanel} from './panel.mjs?v=locations-1';
 import {bindFilters,renderFilters} from './filter-view.mjs?v=locations-1';
-import {createList} from './list-view.mjs?v=photos-1';
-import {showDetail,closeDetail} from './detail-view.mjs?v=photos-1';
+import {createList} from './list-view.mjs?v=az-local-1';
+import {showDetail,closeDetail} from './detail-view.mjs?v=gallery-1';
 import {renderInsights} from './insights.mjs?v=locations-1';
 import {$,reveal} from './view-utils.mjs?v=locations-1';
 

@@ -1,0 +1,7 @@
+/* Generated from src/config/phoenix-gallery.json with pnpm phoenix:gallery */
+.site-photos{
+  --gallery-ratio:calc(16 / 9);
+  --gallery-fit:contain;
+  --gallery-logo-inset:10%;
+  --gallery-radius:10px;
+}

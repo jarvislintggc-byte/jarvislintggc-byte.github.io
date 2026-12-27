@@ -32,6 +32,10 @@ export function renderPhotoSources(root,record,node,local){
     const title=photoLabel(shot,local);
     source.setAttribute('aria-label',shot.credit+' · '+title);
     item.append(node('span',title,'source-caption'),source);
+    if(shot.locator){
+      const label=shot.locator.boundary?local('地籍界線','Parcel boundary','地番境界'):local('門牌定位','Address point','住所の位置');
+      item.append(' · ',link(node,label+' ↗',shot.locator.source));
+    }
     const terms=photoTerms(shot);
     if(terms){
       const rights=['PD','NAIP'].includes(shot.license)?local('公有領域','Public domain','パブリックドメイン'):shot.license;
@@ -44,6 +48,29 @@ export function renderPhotoSources(root,record,node,local){
   root.append(section);
 }
 
+function markLocation(photo,locator){
+  if(!locator)return;
+  const {boundary,point}=locator;
+  if(boundary){
+    const ns='http://www.w3.org/2000/svg';
+    const svg=document.createElementNS(ns,'svg'),ring=document.createElementNS(ns,'polygon');
+    svg.setAttribute('class','photo-locator parcel-boundary');
+    svg.setAttribute('aria-hidden','true');
+    svg.setAttribute('viewBox','0 0 1000 1000');
+    svg.setAttribute('preserveAspectRatio','none');
+    ring.setAttribute('points',boundary.map(p=>p.join(',')).join(' '));
+    svg.append(ring);
+    photo.append(svg);
+  }else{
+    const dot=document.createElement('span');
+    dot.className='photo-locator address-point';
+    dot.setAttribute('aria-hidden','true');
+    dot.style.left=point[0]/10+'%';
+    dot.style.top=point[1]/10+'%';
+    photo.append(dot);
+  }
+}
+
 export function renderPhotos(root,record,node,local,start=0) {
   const heading=node('h2',record.name);
   root.append(heading);
@@ -53,6 +80,7 @@ export function renderPhotos(root,record,node,local,start=0) {
   heading.replaceChildren(name);
   const frame=node('figure',undefined,'site-photos');
   const photo=node('div',undefined,'photo-window');
+  const media=node('div',undefined,'photo-media');
   const caption=node('figcaption');
   const previous=node('button','‹'), next=node('button','›');
   const count=node('span',undefined,'photo-count');
@@ -60,18 +88,20 @@ export function renderPhotos(root,record,node,local,start=0) {
   previous.type=next.type='button';
   previous.setAttribute('aria-label',local('上一張照片','Previous photo','前の写真'));
   next.setAttribute('aria-label',local('下一張照片','Next photo','次の写真'));
-  photo.append(previous,count,next);
+  photo.append(media,previous,count,next);
   frame.append(photo,caption);
   function show(index) {
     const i=(index+files.length)%files.length;
     frame.dataset.index=i;
-    const img=node('img'),{file,credit:author,ratio,logo}=files[i];
+    const img=node('img'),{file,credit:author,ratio,logo,locator}=files[i];
     if(logo)photo.dataset.logo=logo;
     else delete photo.dataset.logo;
     const [width,height]=ratio?.split('/') || [];
-    photo.classList.toggle('panorama',Number(width)/Number(height)>3 && files.length>1);
-    photo.style.aspectRatio=ratio==='portrait' ? '1 / 1' : ratio || '';
-    if(ratio==='portrait')img.style.objectFit='contain';
+    photo.classList.toggle('panorama',Number(width)/Number(height)>3);
+    photo.classList.toggle('portrait',ratio==='portrait');
+    // Map coordinates are relative to the visible image, excluding the margins.
+    if(locator)media.style.setProperty('--image-ratio',String(Number(width)/Number(height)));
+    else media.style.removeProperty('--image-ratio');
     const label=photoLabel(files[i],local);
     img.alt=label;
     img.onerror=()=>{
@@ -80,8 +110,8 @@ export function renderPhotos(root,record,node,local,start=0) {
       if(files.length)show(i%files.length);
       else {frame.remove();heading.replaceChildren(name.textContent);}
     };
-    photo.querySelector('img')?.remove();
-    photo.prepend(img);
+    media.replaceChildren(img);
+    markLocation(media,locator);
     img.src='./photos/'+file;
     caption.replaceChildren(node('span',label));
     const credit=node('span',undefined,'photo-credit');

@@ -743,15 +743,141 @@
         "logo": "dark"
       },
       {
-        "file": "co-lcy-site.webp",
+        "file": "az-co-lcy-map.webp",
         "caption": {
-          "zh": "2025 · 李長榮半導體材料發表會（台灣）",
-          "en": "2025 · LCY semiconductor materials launch in Taiwan",
-          "ja": "2025年 · 李長榮の半導体材料発表会（台湾）"
+          "zh": "Casa Grande · 李長榮電子材料用地。黃線為地號 503-48-1260 的範圍（2023 年航照）",
+          "en": "Casa Grande · LCY Electronic Materials land. Yellow outline shows parcel 503-48-1260 (2023 aerial).",
+          "ja": "Casa Grande · LCY 電子材料の用地。黄色の線は地番 503-48-1260 の境界（2023年の航空写真）"
         },
-        "credit": "全能源 EnergyOMNI",
+        "credit": "USDA NAIP / AZGeo",
         "license": "press",
-        "source": "https://www.energy-omni.com/news/article/608Zh6bsw9ZY6QpE"
+        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer/exportImage?bbox=-12444647.685,3877855.852,-12443903.361,3878390.762&bboxSR=3857&imageSR=3857&size=1120,805&format=jpg&f=image",
+        "ratio": "1120/805",
+        "locator": {
+          "source": "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%27503481260%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
+          "boundary": [
+            [
+              907,
+              94
+            ],
+            [
+              903,
+              600
+            ],
+            [
+              888,
+              600
+            ],
+            [
+              537,
+              596
+            ],
+            [
+              520,
+              597
+            ],
+            [
+              503,
+              599
+            ],
+            [
+              487,
+              603
+            ],
+            [
+              471,
+              609
+            ],
+            [
+              455,
+              617
+            ],
+            [
+              439,
+              626
+            ],
+            [
+              424,
+              637
+            ],
+            [
+              410,
+              649
+            ],
+            [
+              396,
+              663
+            ],
+            [
+              384,
+              678
+            ],
+            [
+              372,
+              694
+            ],
+            [
+              361,
+              712
+            ],
+            [
+              351,
+              731
+            ],
+            [
+              342,
+              751
+            ],
+            [
+              334,
+              771
+            ],
+            [
+              327,
+              793
+            ],
+            [
+              321,
+              815
+            ],
+            [
+              317,
+              838
+            ],
+            [
+              313,
+              861
+            ],
+            [
+              311,
+              884
+            ],
+            [
+              311,
+              907
+            ],
+            [
+              93,
+              903
+            ],
+            [
+              99,
+              96
+            ],
+            [
+              587,
+              94
+            ],
+            [
+              907,
+              93
+            ],
+            [
+              907,
+              94
+            ]
+          ]
+        }
       }
     ],
     "sources": [
@@ -852,6 +978,55 @@
         "license": "press",
         "source": "https://www.topco-global.com/en/about/overview",
         "logo": "light"
+      },
+      {
+        "file": "az-co-topco-map.webp",
+        "caption": {
+          "zh": "Casa Grande · 崇越服務基地用地。黃線為地號 503-48-0160 的範圍（2023 年航照）",
+          "en": "Casa Grande · Topco service site. Yellow outline shows parcel 503-48-0160 (2023 aerial).",
+          "ja": "Casa Grande · 崇越のサービス拠点用地。黄色の線は地番 503-48-0160 の境界（2023年の航空写真）"
+        },
+        "credit": "USDA NAIP / AZGeo",
+        "license": "press",
+        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer/exportImage?bbox=-12444741.189,3878283.077,-12444044.422,3878883.738&bboxSR=3857&imageSR=3857&size=1120,966&format=jpg&f=image",
+        "ratio": "1120/966",
+        "locator": {
+          "source": "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%27503480160%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
+          "boundary": [
+            [
+              765,
+              499
+            ],
+            [
+              761,
+              905
+            ],
+            [
+              240,
+              906
+            ],
+            [
+              231,
+              907
+            ],
+            [
+              238,
+              98
+            ],
+            [
+              238,
+              96
+            ],
+            [
+              769,
+              93
+            ],
+            [
+              765,
+              499
+            ]
+          ]
+        }
       }
     ],
     "sources": [
@@ -1035,6 +1210,18 @@
         "license": "press",
         "source": "https://www.micb2b.com/global/overseas/usa/",
         "logo": "light"
+      },
+      {
+        "file": "az-co-marketech.webp",
+        "caption": {
+          "zh": "帆宣美國團隊在台積電鳳凰城 Fab 21 專案研討會簡報",
+          "en": "Marketech USA presenting at a TSMC Phoenix Fab 21 project workshop",
+          "ja": "TSMC フェニックス Fab 21 のプロジェクト研修会で発表する帆宣米国法人"
+        },
+        "credit": "Marketech International Corporation USA",
+        "license": "press",
+        "source": "https://www.linkedin.com/posts/marketech-international-corporation-usa_micu-tsmc-semiconductorindustry-activity-7438004606170767360-Rk9L",
+        "ratio": "800/600"
       }
     ],
     "sources": [
@@ -1223,6 +1410,18 @@
         "license": "press",
         "source": "https://www.ctci.com/www/ctci2022/page.aspx?C=0106&L=EN",
         "logo": "light"
+      },
+      {
+        "file": "az-co-ctci.webp",
+        "caption": {
+          "zh": "中鼎美國鳳凰城團隊在聖文生會參與志工服務（2021 年 12 月）",
+          "en": "CTCI Americas employees volunteering at St. Vincent de Paul in Phoenix, December 2021",
+          "ja": "フェニックスで聖ヴィンセンシオ・ア・パウロ会の活動に参加する中鼎米国法人の社員（2021年12月）"
+        },
+        "credit": "CTCI Americas / CTCI Group",
+        "license": "press",
+        "source": "https://www.ctci.com/esg/EN/006/Citizen/article-01.html",
+        "ratio": "969/495"
       }
     ],
     "sources": [
@@ -1309,6 +1508,55 @@
         "license": "press",
         "source": "https://www.jhgases.com.tw/en/new-company-logo-announcement/",
         "logo": "light"
+      },
+      {
+        "file": "az-co-jing-he-map.webp",
+        "caption": {
+          "zh": "Casa Grande · 京和科技購地。黃線為地號 503-56-001B 的範圍（2023 年航照）",
+          "en": "Casa Grande · Jing He Science land. Yellow outline shows parcel 503-56-001B (2023 aerial).",
+          "ja": "Casa Grande · 京和科技の取得用地。黄色の線は地番 503-56-001B の境界（2023年の航空写真）"
+        },
+        "credit": "USDA NAIP / AZGeo",
+        "license": "press",
+        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer/exportImage?bbox=-12445133.147,3877060.425,-12444532.112,3877418.183&bboxSR=3857&imageSR=3857&size=1120,667&format=jpg&f=image",
+        "ratio": "1120/667",
+        "locator": {
+          "source": "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%2750356001B%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
+          "boundary": [
+            [
+              904,
+              176
+            ],
+            [
+              907,
+              841
+            ],
+            [
+              97,
+              827
+            ],
+            [
+              93,
+              215
+            ],
+            [
+              94,
+              215
+            ],
+            [
+              94,
+              159
+            ],
+            [
+              904,
+              176
+            ],
+            [
+              904,
+              176
+            ]
+          ]
+        }
       }
     ],
     "sources": [
@@ -1336,7 +1584,7 @@
     ],
     "originBasis": "supplier-tw",
     "name": {
-      "zh": "YAHO System Technology 垚鋐開發",
+      "zh": "YAHO System Technology 垚鋐系統科技",
       "en": "YAHO System Technology",
       "ja": "YAHO System Technology"
     },
@@ -1344,13 +1592,12 @@
     "segment": "fab_engineering_facilities",
     "status": "operating",
     "city": "Phoenix",
-    "address": "26339 N 20th Ave, Phoenix, AZ 85085",
+    "address": "19601 N Black Canyon Hwy, Suite 102, Phoenix, AZ 85027",
     "position": [
-      -112.103049,
-      33.723838
+      -112.112692,
+      33.665107
     ],
     "precision": "address",
-    "addressKind": "registered",
     "description": {
       "zh": "垚鋐為晶圓廠整合氣體和化學管路，並安裝製程設備。",
       "en": "YAHO installs fab gas lines, chemical piping and process equipment.",
@@ -1396,11 +1643,25 @@
         "license": "press",
         "source": "https://www.zcstcl.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-co-yaho-system-technology.webp",
+        "caption": {
+          "zh": "垚鋐在鳳凰城的美國據點與入口招牌",
+          "en": "YAHO’s Phoenix location and entrance sign",
+          "ja": "垚鋐のフェニックス拠点と入口の看板"
+        },
+        "credit": "YAHO System Technology",
+        "license": "press",
+        "source": "https://www.zcstcl.com/career/jobs",
+        "ratio": "1400/1050"
       }
     ],
     "sources": [
+      "https://www.zcstcl.com/career/jobs",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CCB_ADDR_SRCH/FeatureServer/0/query?where=ADDRESS1%20LIKE%20%2719601%20N%20BLACK%25%27&outFields=ADDRESS1&outSR=4326&f=json",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27209-16-021%27&outFields=APN%2CADDRESS%2CCITY&outSR=4326&f=pjson",
       "https://www.bizprofile.net/az/phoenix/yaho-system-technology-inc",
-      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27210-04-643%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
       "https://static.bizprofile.net/az/6/9/7/8/6/5/6978658.pdf",
       "https://www.semi.org/en/resources/member-directory/yaho-system-technology-co-ltd",
       "https://www.buildzoom.com/contractor/yaho-system-technology-inc",
@@ -1408,14 +1669,15 @@
     ],
     "review": {
       "date": "2026-12-27",
-      "source": "https://www.bizprofile.net/az/phoenix/yaho-system-technology-inc",
+      "source": "https://www.zcstcl.com/career/jobs",
       "note": {
-        "zh": "YAHO 在州年報登記的營業地址位於住宅用地。僅供核對公司登記，請勿前往洽公。",
-        "en": "YAHO’s Arizona filing lists a residential property as its business address. For registration reference only. No visitor access is indicated.",
-        "ja": "州の年次報告書に記載された営業住所は住宅用地です。登記情報の確認用ですので、訪問はお控えください。"
+        "zh": "圖釘標示垚鋐官網列出的美國工作地點。州年報登記的地址另在他處。",
+        "en": "The pin marks the Phoenix work location listed by YAHO. The company’s registered address is separate.",
+        "ja": "ピンは垚鋐の公式採用情報に掲載された米国の勤務地です。州の登記住所とは異なります。"
       }
     },
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "aliases": "垚鋐開發"
   },
   "co:cica-huntek": {
     "companyId": "cica-huntek",
@@ -1685,6 +1947,18 @@
         "license": "press",
         "source": "https://www.megaunion-tw.com/en/",
         "logo": "light"
+      },
+      {
+        "file": "az-co-mega-union.webp",
+        "caption": {
+          "zh": "兆聯美國子公司 MU Aqua 在鳳凰城的辦公室外觀",
+          "en": "The Phoenix office of MU Aqua, Mega Union’s U.S. subsidiary",
+          "ja": "兆聯の米国子会社 MU Aqua のフェニックス事務所外観"
+        },
+        "credit": "Mega Union Technology Inc.",
+        "license": "press",
+        "source": "https://www.megaunion-tw.com/en/about/global",
+        "ratio": "1400/869"
       }
     ],
     "sources": [
@@ -1778,6 +2052,18 @@
         "license": "press",
         "source": "https://www.yankey.com/english/",
         "logo": "light"
+      },
+      {
+        "file": "co-yankey-site.jpg",
+        "caption": {
+          "zh": "洋基美國公司登記營業地址的 G 棟外觀（鳳凰城）",
+          "en": "Building G at Yankey Engineering USA’s registered business address in Phoenix",
+          "ja": "洋基工程米国法人の登記上の事業所所在地にある G 棟（フェニックス）"
+        },
+        "credit": "Showcase",
+        "license": "press",
+        "source": "https://www.showcase.com/23275-n-19th-ave-phoenix-az-85027/31303531/",
+        "ratio": "2048/1365"
       }
     ],
     "sources": [
@@ -1856,6 +2142,18 @@
         "license": "press",
         "source": "https://www.aseglobal.com/about/",
         "logo": "light"
+      },
+      {
+        "file": "az-co-ase.webp",
+        "caption": {
+          "zh": "日月光團隊在亞利桑那州 Fountain Hills 的 DPC 2024 展位合影",
+          "en": "ASE’s DPC 2024 booth in Fountain Hills, Arizona",
+          "ja": "アリゾナ州ファウンテンヒルズの DPC 2024 会場で撮影した ASE の展示ブースとチーム"
+        },
+        "credit": "ASE Global",
+        "license": "press",
+        "source": "https://www.linkedin.com/posts/aseglobal_arizona-heterogeneousintegration-advancedpackaging-activity-7178984610951827456-2Guu",
+        "ratio": "800/600"
       }
     ],
     "sources": [
@@ -2028,6 +2326,18 @@
         "license": "press",
         "source": "https://www.ttsb.gov.tw/media/4324/05-%E8%90%AC%E6%B5%B7%E8%88%AA%E9%81%8B-2020%E8%88%B9%E8%88%B6%E8%88%AA%E8%A1%8C%E8%B3%87%E6%96%99%E7%B4%80%E9%8C%84%E5%99%A8.pdf#page=1",
         "logo": "light"
+      },
+      {
+        "file": "az-co-wan-hai-lines.webp",
+        "caption": {
+          "zh": "萬海航運在 Scottsdale 購置的 Perimeter Center 辦公大樓（交易時的外觀）",
+          "en": "Perimeter Center in Scottsdale, shown when Wan Hai Lines acquired the office building",
+          "ja": "萬海航運がスコッツデールで取得したオフィスビル Perimeter Center（取得当時）"
+        },
+        "credit": "Irgens",
+        "license": "press",
+        "source": "https://irgens.com/shipping-giant-buys-perimeter-center-building-for-u-s-headquarters/",
+        "ratio": "1400/996"
       }
     ],
     "sources": [
@@ -5726,6 +6036,18 @@
         "license": "press",
         "source": "https://us.hermes-epitek.com/about/",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-hermes.webp",
+        "caption": {
+          "zh": "漢民科技鳳凰城辦公室所在的 2453 West Parkside 廠辦外觀",
+          "en": "2453 West Parkside, the building housing Hermes-Epitek’s Phoenix office",
+          "ja": "漢民科技フェニックス事務所が入る2453 West Parksideの外観"
+        },
+        "credit": "Toda Corporation",
+        "license": "press",
+        "source": "https://www.toda.co.jp/english/about_us/pdf/20230331_Acquisition%20of%202453%20West%20Parkside_web.pdf#page=1",
+        "ratio": "1400/877"
       }
     ],
     "sources": [
@@ -5811,6 +6133,18 @@
         "license": "press",
         "source": "https://propersyscorp.com/contact-us/",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-propersys.webp",
+        "caption": {
+          "zh": "鳳凰城鹿谷園區，前方掛有 PRS 招牌的 A1 棟為 Propersys 總部所在",
+          "en": "Propersys headquarters in Deer Valley, Phoenix, in building A1 with the PRS sign in the foreground",
+          "ja": "フェニックス市ディアバレーのPropersys本社。手前のPRSの看板がある建物がA1棟"
+        },
+        "credit": "Westcore / AZ Big Media",
+        "license": "press",
+        "source": "https://azbigmedia.com/real-estate/westcore-buys-deer-valley-industrial-campus-for-90-7-million/",
+        "ratio": "1366/768"
       }
     ],
     "sources": [
@@ -5877,6 +6211,18 @@
         "license": "press",
         "source": "https://www.us-welmade.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-welmade.webp",
+        "caption": {
+          "zh": "Welmade 在鳳凰城鹿谷承租的廠辦大樓外觀",
+          "en": "The building housing Welmade in Deer Valley, Phoenix",
+          "ja": "フェニックス市ディアバレーでWelmadeが入居する産業用ビルの外観"
+        },
+        "credit": "MadridMedia / NAI Horizon",
+        "license": "press",
+        "source": "https://madrid-media.com/news-updates/nai-horizon-facilitates-long-term-lease-for-supplier-of-cleanroom-equipment-in-deer-valley/",
+        "ratio": "1200/628"
       }
     ],
     "sources": [
@@ -5900,13 +6246,13 @@
     "segment": "components",
     "status": "facility",
     "city": "Tempe",
-    "address": "2507 W Erie Dr, Suite 101, Tempe, AZ 85282",
+    "address": "2450 W 12th St, Suites 2 & 3, Tempe, AZ 85281",
     "position": [
-      -111.975559,
-      33.396782
+      -111.976999,
+      33.416291
     ],
     "precision": "address",
-    "aliases": "Pan Jit Americas 2450 W 12th St Suites 2 & 3",
+    "aliases": "Pan Jit Americas 2507 W Erie Dr Suite 101",
     "description": {
       "zh": "強茂在 Tempe 設有半導體元件業務據點。",
       "en": "Panjit’s Tempe location serves its semiconductor components business.",
@@ -5960,20 +6306,33 @@
         "license": "press",
         "source": "https://www.panjit.com.tw/en/About/Milestone",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-panjit.webp",
+        "caption": {
+          "zh": "坦佩 Hohokam 商務園區入口。強茂美洲辦公室位於右側標有 2450 的建築",
+          "en": "Entrance to Hohokam Business Park in Tempe. PANJIT Americas is in the building marked 2450 on the right.",
+          "ja": "テンピ市のHohokamビジネスパーク入口。右側の「2450」と表示された建物にPANJIT Americasが入居。"
+        },
+        "credit": "BKM Management Company",
+        "license": "press",
+        "source": "https://properties.bkmmanagementco.com/p/commercial-real-estate-listings/Tempe-AZ-85282/hohokam",
+        "ratio": "1400/934"
       }
     ],
     "sources": [
+      "https://www.panjit.com.tw/en/Contact",
+      "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272450%27%20AND%20StDir%3D%27W%27%20AND%20StName%20LIKE%20%2712%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
       "https://www.panjit.com.tw/upload/2025_05_2612/20250526161538l2my6szLC2.pdf#page=90"
     ],
     "historyChecked": "2026-12-27",
-    "historicAddress": true,
     "review": {
       "date": "2026-12-27",
       "source": "https://www.panjit.com.tw/en/Contact",
       "note": {
-        "zh": "地圖與航照對應 2023 年名錄中的 Erie Drive 地址。公司現列聯絡地址為 2450 W 12th St, Suites 2 & 3, Tempe。",
-        "en": "The map and aerial show the Erie Drive address in the 2023 directory. PANJIT now lists 2450 W 12th St, Suites 2 & 3, Tempe as its contact address.",
-        "ja": "地図と航空写真は2023年の名簿に載ったErie Driveの所在地です。公式サイトの現連絡先は2450 W 12th St, Suites 2 & 3, Tempeです。"
+        "zh": "圖釘標示強茂美洲公司官網列出的聯絡地址。2023 年名錄所列的歷史地址為 2507 W Erie Dr, Suite 101，搬遷日期未確認。",
+        "en": "The pin marks the current PANJIT Americas contact address. Historical address in the 2023 directory · 2507 W Erie Dr, Suite 101. The move date is unknown.",
+        "ja": "ピンは強茂の公式サイトにある米国法人の連絡先です。2023年の名簿にある過去の所在地は 2507 W Erie Dr, Suite 101 です。移転日は不明です。"
       }
     }
   },
@@ -6049,6 +6408,18 @@
         "license": "press",
         "source": "https://www.wpgholdings.com/branches/search/en/Americas_Arizona_0",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-wpg.webp",
+        "caption": {
+          "zh": "大聯大在坦佩的辦公室所在大樓，999 E Playa del Norte Dr",
+          "en": "The building housing WPG Americas in Tempe, 999 E Playa del Norte Dr",
+          "ja": "テンピ市のWPG Americas営業所が入るビル（999 E Playa del Norte Dr）"
+        },
+        "credit": "Irgens",
+        "license": "press",
+        "source": "https://irgens.com/properties/999-playa-del-norte/",
+        "ratio": "1280/871"
       }
     ],
     "sources": [
@@ -6121,6 +6492,25 @@
         "license": "press",
         "source": "https://www.nanyapcb.com.tw/nypcb/chinese/index.aspx",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-nanya-pcb-map.webp",
+        "caption": {
+          "zh": "Nan Ya PCB · Tempe · 1761 E McNair Dr, Suite 101（2026 年航照，黃點為門牌位置）",
+          "en": "Nan Ya PCB · Tempe · 1761 E McNair Dr, Suite 101 (2026 aerial, address marked in yellow)",
+          "ja": "Nan Ya PCB · Tempe · 1761 E McNair Dr, Suite 101（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12458045.707,3941963.411,-12457923.707,3942047.549&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%271761%27%20AND%20StDir%3D%27E%27%20AND%20UPPER(StName)%20LIKE%20%27MCNA%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            500,
+            381
+          ]
+        }
       }
     ],
     "sources": [
@@ -6194,6 +6584,25 @@
         "license": "press",
         "source": "https://www.chromaate.com/en/",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-chroma-map.webp",
+        "caption": {
+          "zh": "Chroma ATE · Chandler · 2915 N Nevada St（2026 年航照，黃點為門牌位置）",
+          "en": "Chroma ATE · Chandler · 2915 N Nevada St (2026 aerial, address marked in yellow)",
+          "ja": "Chroma ATE · Chandler · 2915 N Nevada St（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12449351.814,3941611.187,-12449185.814,3941725.67&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272915%27%20AND%20StDir%3D%27N%27%20AND%20UPPER(StName)%20LIKE%20%27NEVA%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            530,
+            483
+          ]
+        }
       }
     ],
     "sources": [
@@ -6354,6 +6763,18 @@
         "license": "press",
         "source": "https://www.matek.com/en/",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-ma-tek.webp",
+        "caption": {
+          "zh": "閎康科技團隊在鳳凰城 ISTFA 2023 的展位，2023 年 11 月",
+          "en": "The MA-tek team at its ISTFA 2023 booth in Phoenix, November 2023",
+          "ja": "フェニックスで開催されたISTFA 2023の閎康科技ブース（2023年11月）"
+        },
+        "credit": "MA-tek",
+        "license": "press",
+        "source": "https://www.matek.com/en/news-detail/187/",
+        "ratio": "975/643"
       }
     ],
     "sources": [
@@ -6818,6 +7239,18 @@
         "license": "press",
         "source": "https://en.enr.com.tw/news-detail/show-1686052.htm",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-er-engineering.webp",
+        "caption": {
+          "zh": "錢德勒市 The Alexander 公共大廳，鈦昇科技商務聯絡處位於這棟大樓",
+          "en": "The shared lobby of The Alexander, the building at E&R’s business address in Chandler",
+          "ja": "チャンドラー市の鈦昇科技の連絡先ビル「The Alexander」の共用ロビー"
+        },
+        "credit": "Säzän Group",
+        "license": "press",
+        "source": "https://sazan.com/projects/the-alexander/",
+        "ratio": "1024/505"
       }
     ],
     "sources": [
@@ -7164,6 +7597,18 @@
         "license": "press",
         "source": "https://www.brillian.com.tw/Contact.html",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-brillian.webp",
+        "caption": {
+          "zh": "華景電通鳳凰城辦公室入口的玻璃門",
+          "en": "Glass entrance door at Brillian USA’s Phoenix office",
+          "ja": "華景電通（Brillian USA）フェニックス事務所のガラスの入口"
+        },
+        "credit": "Brillian USA",
+        "license": "press",
+        "source": "https://www.brillianglobal.com/About.html",
+        "ratio": "1400/888"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -7233,6 +7678,18 @@
         "license": "press",
         "source": "https://www.yuchens.com/contactus/?lang=en",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-acme.webp",
+        "caption": {
+          "zh": "宇辰系統美國聯絡處所在的 LeCota 辦公樓，鳳凰城東貝爾路 706 號",
+          "en": "The LeCota office building at 706 E Bell Road, ACME Control System’s contact address in Phoenix",
+          "ja": "フェニックス市のACME Control Systemの連絡先、706 E Bell RoadのLeCotaオフィスビル"
+        },
+        "credit": "TenantBase",
+        "license": "press",
+        "source": "https://www.tenantbase.com/us/building/242019",
+        "ratio": "1000/563"
       }
     ],
     "sources": [
@@ -7550,6 +8007,25 @@
         "license": "press",
         "source": "https://www.wholetech.com.tw/wholetech/views/about/about.php?lang=en",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-wholetech-map.webp",
+        "caption": {
+          "zh": "Wholetech · Phoenix · 2868 W Deer Valley Dr（2026 年航照，黃點為門牌位置）",
+          "en": "Wholetech · Phoenix · 2868 W Deer Valley Dr (2026 aerial, address marked in yellow)",
+          "ja": "Wholetech · Phoenix · 2868 W Deer Valley Dr（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12481358.81,3986440.549,-12481206.81,3986545.377&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272868%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27DEER%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            349,
+            462
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -7617,6 +8093,18 @@
         "license": "press",
         "source": "https://www.trusval.com.tw/en/contact_s4",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-trusval.webp",
+        "caption": {
+          "zh": "鳳凰城鹿谷園區前景第 5 棟。攝於 2025 年 4 月，信紘科技後來承租其中部分空間",
+          "en": "Building 5 in the foreground at Deer Valley Business Campus, Phoenix, in April 2025, before Trusval’s lease",
+          "ja": "フェニックス市のディアバレー・ビジネス・キャンパス5号棟（手前）。信紘科技の入居前、2025年4月"
+        },
+        "credit": "List Logix / Deer Valley Business Campus",
+        "license": "press",
+        "source": "https://vimeo.com/1076551218",
+        "ratio": "1400/788"
       }
     ],
     "sources": [
@@ -8007,6 +8495,18 @@
         "license": "press",
         "source": "https://www.topco-global.com/en/about/overview",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-topco-phoenix.webp",
+        "caption": {
+          "zh": "崇越團隊在鳳凰城 SEMICON West 2025 的展位合影",
+          "en": "The Topco team at its SEMICON West 2025 booth in Phoenix",
+          "ja": "フェニックスで開催された SEMICON West 2025 の崇越ブース"
+        },
+        "credit": "Topco Scientific / CNA",
+        "license": "press",
+        "source": "https://www.cna.com.tw/news/afe/202510080042.aspx",
+        "ratio": "1024/713"
       }
     ],
     "sources": [
@@ -8092,6 +8592,171 @@
         "license": "press",
         "source": "https://www.chemtradelogistics.com/news/chemtrade-announces-joint-venture-with-kanto-group/",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-kanto-jv-map.webp",
+        "caption": {
+          "zh": "Casa Grande · 合資計畫原選址，計畫暫緩。黃線為地號 503-48-0170 的範圍（2023 年航照）",
+          "en": "Casa Grande · Original site of the paused joint venture. Yellow outline shows parcel 503-48-0170 (2023 aerial).",
+          "ja": "Casa Grande · 合弁計画の当初の予定地（計画保留中）。黄色の線は地番 503-48-0170 の境界（2023年の航空写真）"
+        },
+        "credit": "USDA NAIP / AZGeo",
+        "license": "press",
+        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer/exportImage?bbox=-12444279.563,3878283.924,-12443547.152,3878886.036&bboxSR=3857&imageSR=3857&size=1120,921&format=jpg&f=image",
+        "ratio": "1120/921",
+        "locator": {
+          "source": "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%27503480170%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
+          "boundary": [
+            [
+              903,
+              501
+            ],
+            [
+              903,
+              512
+            ],
+            [
+              903,
+              517
+            ],
+            [
+              900,
+              904
+            ],
+            [
+              821,
+              905
+            ],
+            [
+              419,
+              906
+            ],
+            [
+              93,
+              907
+            ],
+            [
+              97,
+              502
+            ],
+            [
+              112,
+              502
+            ],
+            [
+              136,
+              501
+            ],
+            [
+              160,
+              499
+            ],
+            [
+              211,
+              494
+            ],
+            [
+              237,
+              492
+            ],
+            [
+              263,
+              490
+            ],
+            [
+              288,
+              490
+            ],
+            [
+              314,
+              490
+            ],
+            [
+              340,
+              490
+            ],
+            [
+              366,
+              491
+            ],
+            [
+              392,
+              492
+            ],
+            [
+              418,
+              495
+            ],
+            [
+              444,
+              497
+            ],
+            [
+              495,
+              504
+            ],
+            [
+              521,
+              506
+            ],
+            [
+              564,
+              509
+            ],
+            [
+              608,
+              511
+            ],
+            [
+              651,
+              511
+            ],
+            [
+              694,
+              509
+            ],
+            [
+              738,
+              506
+            ],
+            [
+              781,
+              502
+            ],
+            [
+              805,
+              500
+            ],
+            [
+              829,
+              499
+            ],
+            [
+              870,
+              499
+            ],
+            [
+              873,
+              94
+            ],
+            [
+              907,
+              93
+            ],
+            [
+              903,
+              485
+            ],
+            [
+              903,
+              487
+            ],
+            [
+              903,
+              501
+            ]
+          ]
+        }
       }
     ],
     "sources": [
@@ -8175,6 +8840,18 @@
         "license": "press",
         "source": "https://www.trusval.com.tw/en/contact_s4",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-trusval-scottsdale.webp",
+        "caption": {
+          "zh": "信紘科技美國總部所在的 Raintree Corporate Center I，斯科茨代爾",
+          "en": "Raintree Corporate Center I, home to Trusval’s U.S. headquarters in Scottsdale",
+          "ja": "スコッツデール市の信紘科技米国本社が入るRaintree Corporate Center I"
+        },
+        "credit": "ViaWest Group",
+        "license": "press",
+        "source": "https://viawestgroup.com/2021/02/viawest-sells-prominent-north-scottsdale-office-building/",
+        "ratio": "963/723"
       }
     ],
     "sources": [
@@ -8284,6 +8961,47 @@
         "license": "press",
         "source": "https://www.jtpc.com.tw/index",
         "logo": "light"
+      },
+      {
+        "file": "az-tw-propersys-project-map.webp",
+        "caption": {
+          "zh": "Phoenix · 和淞購地，未確認為新廠廠址。黃線為地號 210-07-180 的範圍（2026 年航照）",
+          "en": "Phoenix · Land bought by Propersys, plant site unconfirmed. Yellow outline shows parcel 210-07-180 (2026 aerial).",
+          "ja": "Phoenix · 和淞の取得用地（新工場の立地は未確認）。黄色の線は地番 210-07-180 の境界（2026年の航空写真）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12478465.714,3988785.751,-12477764.765,3989390.017&bboxSR=3857&imageSR=3857&size=1120,966&format=jpg&f=image",
+        "ratio": "1120/966",
+        "locator": {
+          "source": "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27210-07-180%27&outFields=APN%2CADDRESS%2CCITY%2CPROP_CODE&outSR=4326&f=json",
+          "boundary": [
+            [
+              313,
+              907
+            ],
+            [
+              311,
+              100
+            ],
+            [
+              672,
+              93
+            ],
+            [
+              689,
+              113
+            ],
+            [
+              670,
+              904
+            ],
+            [
+              313,
+              907
+            ]
+          ]
+        }
       }
     ],
     "sources": [
@@ -8377,6 +9095,18 @@
         "license": "press",
         "source": "https://www.tok.co.jp/eng/",
         "logo": "light"
+      },
+      {
+        "file": "jp-tokccaz.jpg",
+        "caption": {
+          "zh": "TOKCCAZ 辦公室所在的鳳凰城建築",
+          "en": "Phoenix building housing the TOKCCAZ office",
+          "ja": "TOKCCAZのフェニックス事務所が入る建物"
+        },
+        "credit": "SquareFoot",
+        "license": "press",
+        "source": "https://www.squarefoot.com/building/az/phoenix/1-west-deer-valley-road/20c5f508-8a08-4dc6-b1cb-4cbba0c066ea?listingId=45601",
+        "ratio": "320/181"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -8578,18 +9308,6 @@
         "license": "press",
         "source": "https://www.linkedin.com/company/jx-nippon-mining-metals-usa-inc/",
         "ratio": "1128/191"
-      },
-      {
-        "file": "jp-jx-chandler.jpg",
-        "caption": {
-          "zh": "JX 美國官網展示的金屬加工件",
-          "en": "Metal component shown by JX Advanced Metals USA",
-          "ja": "JX米国法人が紹介する金属加工品"
-        },
-        "credit": "JX Advanced Metals USA",
-        "license": "press",
-        "source": "https://nmm-jx-group.com/",
-        "ratio": "1600/700"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -8773,17 +9491,6 @@
         "credit": "FUJIFILM / PR Newswire",
         "license": "press",
         "source": "https://www.prnewswire.com/news-releases/fujifilm-is-breaking-ground-to-expand-its-electronic-materials-facility-in-mesa-arizona-300804983.html"
-      },
-      {
-        "file": "jp-fujifilm-electronic-materials.jpg",
-        "caption": {
-          "zh": "富士軟片擴廠報導中的無塵室晶圓作業",
-          "en": "Cleanroom wafer handling featured in coverage of Fujifilm’s expansion",
-          "ja": "富士フイルム増設報道で紹介されたクリーンルームでのウェーハ作業"
-        },
-        "credit": "AZ Big Media",
-        "license": "press",
-        "source": "https://azbigmedia.com/business/fujifilm-completes-88m-expansion-in-mesa-adding-120-jobs/"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -8862,16 +9569,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-tel.jpg",
+        "file": "az-jp-tel.webp",
         "caption": {
-          "zh": "東京威力科創歷史設備 · 高壓氧化爐",
-          "en": "Tokyo Electron’s historic high-pressure oxidation furnace",
-          "ja": "東京エレクトロンの高圧酸化炉（社史資料）"
+          "zh": "東京威力科創美國公司錢德勒團隊在 United Food Bank 參與志工服務",
+          "en": "Tokyo Electron America’s Chandler team volunteering at United Food Bank",
+          "ja": "東京エレクトロン アメリカのチャンドラー事業所の社員が United Food Bank でボランティアに参加"
         },
         "credit": "Tokyo Electron",
         "license": "press",
-        "source": "https://www.tel.com/about/milestones/index.html",
-        "ratio": "portrait"
+        "source": "https://www.tel.com/sustainability/tfg/detail_130.html",
+        "ratio": "1200/621"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -8950,16 +9657,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-tel-2.jpg",
+        "file": "jp-tel-2-local.jpg",
         "caption": {
-          "zh": "東京威力科創歷史設備 · 離子植入機",
-          "en": "Ion implantation equipment from Tokyo Electron’s archives",
-          "ja": "東京エレクトロンの社史に掲載されたイオン注入装置"
+          "zh": "東京威力科創鳳凰城辦公室所在建物",
+          "en": "Building housing Tokyo Electron’s Phoenix office",
+          "ja": "東京エレクトロンのフェニックス事務所が入る建物"
         },
-        "credit": "Tokyo Electron",
+        "credit": "LoopNet",
         "license": "press",
-        "source": "https://www.tel.com/about/milestones/index.html",
-        "ratio": "portrait"
+        "source": "https://www.loopnet.com/Listing/23751-N-23rd-Ave-Phoenix-AZ/22536565/",
+        "ratio": "1200/900"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -9050,18 +9757,6 @@
         "license": "press",
         "source": "https://www.linkedin.com/company/sumitomo-chemical-advanced-technologies",
         "ratio": "1440/1920"
-      },
-      {
-        "file": "jp-sumitomo-chemical.jpg",
-        "caption": {
-          "zh": "住友化學的磊晶製程作業照",
-          "en": "Wafer handling in Sumitomo Chemical’s epitaxy process",
-          "ja": "住友化学のエピタキシャル工程でのウェーハ取り扱い"
-        },
-        "credit": "Sumitomo Chemical Advanced Technologies",
-        "license": "press",
-        "source": "https://sumichem-at.com/our-business/epitaxial-manufacturing/",
-        "ratio": "portrait"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -9236,15 +9931,23 @@
         "logo": "light"
       },
       {
-        "file": "jp-matheson-phoenix.jpg",
+        "file": "az-jp-matheson-phoenix-map.webp",
         "caption": {
-          "zh": "日本酸素美國電子氣體業務的純化設備",
-          "en": "Purification equipment featured by Nippon Sanso’s US electronics business",
-          "ja": "日本酸素の米国電子材料ガス事業で紹介する精製装置"
+          "zh": "Matheson · Phoenix · 1545 W Watkins St（2026 年航照，黃點為門牌位置）",
+          "en": "Matheson · Phoenix · 1545 W Watkins St (2026 aerial, address marked in yellow)",
+          "ja": "Matheson · Phoenix · 1545 W Watkins St（2026年の航空写真、黄色の点は住所の位置）"
         },
-        "credit": "Nippon Sanso Matheson",
+        "credit": "Maricopa County Assessor",
         "license": "press",
-        "source": "https://us.nipponsanso.com/industries/electronics/"
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12478340.486,3951652.599,-12478002.486,3951885.702&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%271545%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27WATK%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            500,
+            500
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -9322,6 +10025,25 @@
         "license": "press",
         "source": "https://www.fujifilm.com/us/en",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-fujifilm-warehouse-map.webp",
+        "caption": {
+          "zh": "FUJIFILM · Mesa · 7827 E Ray Rd（2026 年航照，黃點為門牌位置）",
+          "en": "FUJIFILM · Mesa · 7827 E Ray Rd (2026 aerial, address marked in yellow)",
+          "ja": "FUJIFILM · Mesa · 7827 E Ray Rd（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12430664.038,3938683.156,-12430327.038,3938915.57&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services2.arcgis.com/1gVyYKfYgW5Nxb1V/arcgis/rest/services/Address/FeatureServer/0/query?where=FULLADDRESS%20LIKE%20%277827%20E%20RAY%25%27&outFields=FULLADDRESS&outSR=4326&f=json",
+          "point": [
+            500,
+            500
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -9569,15 +10291,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-lintec.jpg",
+        "file": "az-jp-lintec.webp",
         "caption": {
-          "zh": "琳得科晶圓用膠帶及薄膜產品",
-          "en": "LINTEC wafer tapes and films",
-          "ja": "リンテックのウェーハ用テープとフィルム"
+          "zh": "琳得科美國鳳凰城總部團隊合照（2018 年企業社會責任報告）",
+          "en": "Lintec of America’s Phoenix headquarters team, pictured in the 2018 CSR report",
+          "ja": "リンテック・オブ・アメリカのフェニックス本社スタッフ（2018年 CSR 報告書掲載）"
         },
-        "credit": "LINTEC of America",
+        "credit": "LINTEC Corporation",
         "license": "press",
-        "source": "https://lintec-usa.com/"
+        "source": "https://www.lintec-global.com/sustainability/report/pdf/csr2018_detail_en.pdf#page=5",
+        "ratio": "220/165"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -9662,17 +10385,6 @@
         "license": "press",
         "source": "https://www.microsi.com/",
         "logo": "light"
-      },
-      {
-        "file": "jp-shin-etsu-microsi.jpg",
-        "caption": {
-          "zh": "信越 MicroSi 針筒裝導熱材料",
-          "en": "Shin-Etsu MicroSi thermal material syringes",
-          "ja": "信越MicroSiのシリンジ入り熱伝導材料"
-        },
-        "credit": "Shin-Etsu MicroSi",
-        "license": "press",
-        "source": "https://www.microsi.com/blog/shin-etsu-microsi-eclipses-milestone-50-millionth-thermal-interface-syringe-package-sold/"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -9932,6 +10644,18 @@
         "license": "press",
         "source": "https://www.screen-spe.com/us/",
         "logo": "light"
+      },
+      {
+        "file": "jp-screen-local.jpg",
+        "caption": {
+          "zh": "SCREEN 倉庫所在的 1725 E Germann Road 廠房",
+          "en": "Warehouse building at 1725 E Germann Road, home to SCREEN",
+          "ja": "SCREENの倉庫が入る1725 E Germann Roadの建物"
+        },
+        "credit": "LoopNet",
+        "license": "press",
+        "source": "https://www.loopnet.com/Listing/1725-E-Germann-Rd-Chandler-AZ/27966105/",
+        "ratio": "1350/900"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10008,6 +10732,25 @@
         "license": "press",
         "source": "https://www.screen-spe.com/us/",
         "logo": "light"
+      },
+      {
+        "file": "az-2453-parkside-map.webp",
+        "caption": {
+          "zh": "SCREEN · Phoenix · 2453 W Parkside Ln, Suite 100（2026 年航照，黃點為門牌位置）",
+          "en": "SCREEN · Phoenix · 2453 W Parkside Ln, Suite 100 (2026 aerial, address marked in yellow)",
+          "ja": "SCREEN · Phoenix · 2453 W Parkside Ln, Suite 100（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12480445.014,3987872.335,-12480099.014,3988110.956&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272453%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27PARK%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            531,
+            820
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10074,15 +10817,16 @@
         "logo": "dark"
       },
       {
-        "file": "jp-disco.jpg",
+        "file": "az-jp-disco.webp",
         "caption": {
-          "zh": "DISCO 早期 DAD-2H 晶圓切割機",
-          "en": "DISCO’s early DAD-2H dicing saw",
-          "ja": "ディスコの初期のダイシングソーDAD-2H"
+          "zh": "DISCO 錢德勒辦公室所在的 1445 S Spectrum Blvd 大樓（2021 年報告照片）",
+          "en": "1445 S Spectrum Blvd, the building housing DISCO’s Chandler office, pictured in a 2021 report",
+          "ja": "ディスコのチャンドラー事業所が入る 1445 S Spectrum Blvd の建物（2021年の報告書より）"
         },
-        "credit": "EE Times Japan",
+        "credit": "JLL Research / Manulife US REIT",
         "license": "press",
-        "source": "https://eetimes.itmedia.co.jp/ee/articles/2601/05/news016.html"
+        "source": "https://links.sgx.com/FileOpen/MUST%20-%20IMR%20Chandler.ashx?App=Announcement&FileID=692573#page=47",
+        "ratio": "portrait"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10160,6 +10904,18 @@
         "license": "press",
         "source": "https://www.hitachi.com/en/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-hitachi.webp",
+        "caption": {
+          "zh": "日立先端科技辦公室所在的 Scottsdale Northsight 大樓入口",
+          "en": "Entrance to Scottsdale Northsight, home to the Hitachi High-Tech office",
+          "ja": "日立ハイテクの事業所が入るスコッツデール・ノースサイトの正面玄関"
+        },
+        "credit": "REBusinessOnline",
+        "license": "press",
+        "source": "https://rebusinessonline.com/preg-scottsdale-buys-scottsdale-northsight-office-building-in-arizona-for-26-5m/",
+        "ratio": "460/345"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10237,6 +10993,25 @@
         "license": "press",
         "source": "https://www.advantest.com/en/about/offices/essai/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-essai-map.webp",
+        "caption": {
+          "zh": "Essai · Chandler · 280 S 79th St（2026 年航照，黃點為門牌位置）",
+          "en": "Essai · Chandler · 280 S 79th St (2026 aerial, address marked in yellow)",
+          "ja": "Essai · Chandler · 280 S 79th St（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12458292.493,3934992.6,-12458027.493,3935175.359&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%27280%27%20AND%20StDir%3D%27S%27%20AND%20UPPER(StName)%20LIKE%20%2779TH%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            515,
+            325
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10391,6 +11166,25 @@
         "license": "press",
         "source": "https://www.advantest.com/en/about/offices/essai/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-essai-3-map.webp",
+        "caption": {
+          "zh": "Essai · Chandler · 4111 W Saturn Way（2026 年航照，黃點為門牌位置）",
+          "en": "Essai · Chandler · 4111 W Saturn Way (2026 aerial, address marked in yellow)",
+          "ja": "Essai · Chandler · 4111 W Saturn Way（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12458255.242,3935211.764,-12458025.242,3935370.385&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://gis.chandleraz.gov/portalserver/rest/services/OpenData/Addresses/MapServer/0/query?where=ADDR_NUM%20IN%20%284119%2C4111%29&outFields=FULL_ADDRESS&outSR=4326&f=json",
+          "point": [
+            500,
+            500
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10457,15 +11251,16 @@
         "logo": "dark"
       },
       {
-        "file": "jp-lasertec.jpg",
+        "file": "jp-lasertec-local.jpg",
         "caption": {
-          "zh": "Lasertec 企業沿革收錄的檢測設備",
-          "en": "Inspection equipment from Lasertec’s corporate archives",
-          "ja": "レーザーテックの社史に掲載された検査装置"
+          "zh": "Lasertec 辦公室所在的 Norterra West",
+          "en": "Norterra West, home to Lasertec’s office",
+          "ja": "レーザーテックの事務所がある Norterra West"
         },
-        "credit": "Lasertec",
+        "credit": "LoopNet",
         "license": "press",
-        "source": "https://www.lasertec.co.jp/en/company/history.html"
+        "source": "https://www.loopnet.com/Listing/25800-N-Norterra-Pky-Phoenix-AZ/11816763/",
+        "ratio": "1351/900"
       }
     ],
     "historyChecked": "2026-12-27",
@@ -10551,15 +11346,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-accretech.webp",
+        "file": "jp-accretech-local.jpg",
         "caption": {
-          "zh": "東京精密歷史展場",
-          "en": "Tokyo Seimitsu exhibition stand from the company archives",
-          "ja": "東京精密の社史に残る展示ブース"
+          "zh": "東京精密鳳凰城辦公室所在的 Camelwest Plaza",
+          "en": "Camelwest Plaza, home to ACCRETECH’s Phoenix office",
+          "ja": "東京精密のフェニックス事務所がある Camelwest Plaza"
         },
-        "credit": "ACCRETECH",
+        "credit": "LoopNet",
         "license": "press",
-        "source": "https://www.accretech.com/en/company/history.html"
+        "source": "https://www.loopnet.com/Listing/2001-W-Camelback-Rd-Phoenix-AZ/23475678/",
+        "ratio": "1440/960"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10630,15 +11426,23 @@
         "logo": "light"
       },
       {
-        "file": "jp-kokusai.jpg",
+        "file": "az-jp-kokusai-map.webp",
         "caption": {
-          "zh": "國際電氣設備沿革中的 QLV2",
-          "en": "QLV2 system from Kokusai Electric’s archives",
-          "ja": "KOKUSAI ELECTRICの社史に掲載されたQLV2"
+          "zh": "Glendale · 國際電氣所在的 7220 號 B 棟，黃點標在南排建物（2026 年航照）",
+          "en": "Glendale · Kokusai Electric, 7220 N Glen Harbor Blvd. Yellow dot marks Building B in the south row (2026 aerial).",
+          "ja": "グレンデール · 国際電気が入る7220番地のB棟。黄色の点は南側の建物（2026年の航空写真）"
         },
-        "credit": "Kokusai Electric",
+        "credit": "Maricopa County Assessor",
         "license": "press",
-        "source": "https://www.kokusai-electric.com/en/company/history"
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12500891.941,3966940.505,-12500411.941,3967271.539&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "point": [
+            515,
+            500
+          ],
+          "source": "https://images1.showcase.com/d2/1A3SUVpJjs47tEGKkTn2BcEKVwmHR3lqOzQ_kz3fvpI/document.pdf#page=2"
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10709,15 +11513,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-kokusai-2.jpg",
+        "file": "jp-kokusai-2-local.jpg",
         "caption": {
-          "zh": "國際電氣 ULTIMATE 系列設備",
-          "en": "Kokusai Electric ULTIMATE series system",
-          "ja": "KOKUSAI ELECTRICのULTIMATEシリーズ"
+          "zh": "國際電氣鳳凰城據點所在的第 6 棟",
+          "en": "Building 6 at Kokusai Electric’s Phoenix location",
+          "ja": "国際電気のフェニックス拠点がある6号棟"
         },
-        "credit": "Kokusai Electric",
+        "credit": "LoopNet",
         "license": "press",
-        "source": "https://www.kokusai-electric.com/en/company/history"
+        "source": "https://www.loopnet.com/Listing/34406-N-27th-Dr-Phoenix-AZ/40773850/",
+        "ratio": "1350/900"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10788,6 +11593,25 @@
         "license": "press",
         "source": "https://www.ebaratech.com/about-ebara/contact/",
         "logo": "light"
+      },
+      {
+        "file": "az-2453-parkside-map.webp",
+        "caption": {
+          "zh": "EBARA · Phoenix · 2453 W Parkside Ln, Suite 180（2026 年航照，黃點為門牌位置）",
+          "en": "EBARA · Phoenix · 2453 W Parkside Ln, Suite 180 (2026 aerial, address marked in yellow)",
+          "ja": "EBARA · Phoenix · 2453 W Parkside Ln, Suite 180（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12480445.014,3987872.335,-12480099.014,3988110.956&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272453%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27PARK%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            454,
+            191
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10866,15 +11690,23 @@
         "logo": "light"
       },
       {
-        "file": "jp-horiba.jpg",
+        "file": "az-jp-horiba-map.webp",
         "caption": {
-          "zh": "堀場製作所早期廠房歷史照",
-          "en": "Early HORIBA premises from the company archives",
-          "ja": "堀場製作所の初期の社屋"
+          "zh": "HORIBA · Tempe · 1515 W University Dr, Suite 101（2026 年航照，黃點為門牌位置）",
+          "en": "HORIBA · Tempe · 1515 W University Dr, Suite 101 (2026 aerial, address marked in yellow)",
+          "ja": "HORIBA · Tempe · 1515 W University Dr, Suite 101（2026年の航空写真、黄色の点は住所の位置）"
         },
-        "credit": "HORIBA",
+        "credit": "Maricopa County Assessor",
         "license": "press",
-        "source": "https://www.horiba.com/pol/company/about-horiba/history/"
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12463782.325,3951259.916,-12463604.325,3951382.674&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%271515%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27UNIV%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            500,
+            476
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -10949,16 +11781,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-daifuku.jpg",
+        "file": "jp-daifuku-local.jpg",
         "caption": {
-          "zh": "大福 Cleanway 無塵室搬運系統",
-          "en": "Daifuku Cleanway cleanroom transport system",
-          "ja": "ダイフクのクリーンルーム搬送システム「クリーンウェイ」"
+          "zh": "大福錢德勒據點所在的西 Detroit 街 7406 號",
+          "en": "Daifuku’s Chandler location at 7406 W Detroit St",
+          "ja": "ダイフクのチャンドラー拠点が入る建物"
         },
-        "credit": "Daifuku",
+        "credit": "LoopNet",
         "license": "press",
-        "source": "https://www.daifuku.com/daifuku-square/article/001037/",
-        "ratio": "portrait"
+        "source": "https://www.loopnet.com/Listing/7406-W-Detroit-St-Chandler-AZ/3940106/",
+        "ratio": "982/526"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -11029,15 +11861,16 @@
         "logo": "light"
       },
       {
-        "file": "jp-towa.png",
+        "file": "az-jp-towa.webp",
         "caption": {
-          "zh": "TOWA 半導體封裝設備 PMC2030-D",
-          "en": "TOWA PMC2030-D chip packaging equipment",
-          "ja": "TOWAの半導体封止装置PMC2030-D"
+          "zh": "TOWA 所在的 Workuity Chandler 共享辦公大廳",
+          "en": "Shared lobby at Workuity Chandler, TOWA’s listed address",
+          "ja": "TOWA が入居する Workuity Chandler の共用ロビー"
         },
-        "credit": "TOWA",
+        "credit": "Workuity",
         "license": "press",
-        "source": "https://www.towajapan.co.jp/en/network/global/northamerica/"
+        "source": "https://www.workuity.com/chandler/private-office/",
+        "ratio": "1280/853"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -11213,6 +12046,18 @@
         "license": "press",
         "source": "https://pen-tec.com/",
         "logo": "dark"
+      },
+      {
+        "file": "az-jp-pentagon.webp",
+        "caption": {
+          "zh": "Pentagon Technologies 梅薩清洗廠所在的 View 202 一號樓",
+          "en": "View 202 Building 1, site of Pentagon Technologies’ Mesa cleaning facility",
+          "ja": "Pentagon Technologies のメサ洗浄拠点が入る View 202 の1号棟"
+        },
+        "credit": "Sunbelt Investment Holdings",
+        "license": "press",
+        "source": "https://sihiproperties.com/property/view-202-building-1-2/",
+        "ratio": "1400/934"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -11282,6 +12127,18 @@
         "license": "press",
         "source": "https://pen-tec.com/",
         "logo": "dark"
+      },
+      {
+        "file": "az-jp-pentagon-2.webp",
+        "caption": {
+          "zh": "Pentagon Technologies 錢德勒據點所在的 Workpliciti 大樓",
+          "en": "The Workpliciti building at Pentagon Technologies’ Chandler address",
+          "ja": "Pentagon Technologies のチャンドラー拠点が入る Workpliciti ビル"
+        },
+        "credit": "Gantry",
+        "license": "press",
+        "source": "https://www.gantryinc.com/transactions/workpliciti",
+        "ratio": "1124/734"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -11859,6 +12716,25 @@
         "license": "press",
         "source": "https://www.gigaphoton.com/en",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-gigaphoton-map.webp",
+        "caption": {
+          "zh": "Gigaphoton · Phoenix · 20809 N 19th Ave, Suite 1（2026 年航照，黃點為門牌位置）",
+          "en": "Gigaphoton · Phoenix · 20809 N 19th Ave, Suite 1 (2026 aerial, address marked in yellow)",
+          "ja": "Gigaphoton · Phoenix · 20809 N 19th Ave, Suite 1（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12478902.349,3985253.962,-12478738.349,3985367.066&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%2720809%27%20AND%20StDir%3D%27N%27%20AND%20UPPER(StName)%20LIKE%20%2719TH%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            530,
+            482
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -11923,15 +12799,23 @@
         "logo": "light"
       },
       {
-        "file": "jp-cleanpart.jpg",
+        "file": "az-jp-cleanpart-map.webp",
         "caption": {
-          "zh": "三菱化學展示的 Cleanpart 零件清洗作業",
-          "en": "Cleanpart component cleaning shown by Mitsubishi Chemical",
-          "ja": "三菱ケミカルが紹介する Cleanpart の部品洗浄作業"
+          "zh": "Cleanpart · Phoenix · 3844 E University Dr, Suite 2（2026 年航照，黃點為門牌位置）",
+          "en": "Cleanpart · Phoenix · 3844 E University Dr, Suite 2 (2026 aerial, address marked in yellow)",
+          "ja": "Cleanpart · Phoenix · 3844 E University Dr, Suite 2（2026年の航空写真、黄色の点は住所の位置）"
         },
-        "credit": "Mitsubishi Chemical",
+        "credit": "Maricopa County Assessor",
         "license": "press",
-        "source": "https://www.cleanpart.com/Services-Products/Engineering/Quality-Management"
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12467651.889,3951451.602,-12467482.889,3951568.154&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%273844%27%20AND%20StDir%3D%27E%27%20AND%20UPPER(StName)%20LIKE%20%27UNIV%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            624,
+            586
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12009,6 +12893,18 @@
         "license": "press",
         "source": "https://www.renesas.com/en",
         "logo": "light"
+      },
+      {
+        "file": "jp-renesas-tempe.jpg",
+        "caption": {
+          "zh": "瑞薩 Tempe 設計中心所在建物，2014 年資料照片",
+          "en": "Building housing Renesas’s Tempe design center, pictured in a 2014 report",
+          "ja": "ルネサスのテンピ設計センターが入る建物（2014年の資料）"
+        },
+        "credit": "Lee & Associates / CoStar",
+        "license": "press",
+        "source": "https://pdf.leeazmail.com/pdfs/industrial/Call%20Center%20Options%20-%20Springleaf.pdf#page=37",
+        "ratio": "624/338"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12077,6 +12973,18 @@
         "license": "press",
         "source": "https://www.renesas.com/en",
         "logo": "light"
+      },
+      {
+        "file": "jp-renesas-chandler.jpg",
+        "caption": {
+          "zh": "瑞薩錢德勒辦公室所在的 San Tan Corporate Center II 大樓",
+          "en": "San Tan Corporate Center II, home to Renesas’s Chandler office",
+          "ja": "ルネサスのチャンドラー事務所が入る San Tan Corporate Center II"
+        },
+        "credit": "Oath Law",
+        "license": "press",
+        "source": "https://www.oath.law/offices/chandler",
+        "ratio": "1280/719"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12153,6 +13061,18 @@
         "license": "press",
         "source": "https://www.kuritaamerica.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-kurita.webp",
+        "caption": {
+          "zh": "鳳凰城 · 栗田工程中心所在的 Pinnacle Peak II，前景兩棟為 23620 N 20th Dr（出租時拍攝）",
+          "en": "Pinnacle Peak II, Phoenix. The two foreground buildings share Kurita’s address, 23620 N 20th Dr. Leasing photo.",
+          "ja": "フェニックスの栗田技術センター所在地。手前の2棟が 23620 N 20th Dr（賃貸募集時の写真）"
+        },
+        "credit": "Lincoln Property Company",
+        "license": "press",
+        "source": "https://images1.showcase.com/d2/kwjMvN7cj17uBPYY23MnaY4wc04ZxdqbaN6MS6Z9l1I/document.pdf#page=1",
+        "ratio": "1400/1049"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12397,6 +13317,18 @@
         "license": "press",
         "source": "https://www.azbil.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-azbil.webp",
+        "caption": {
+          "zh": "鳳凰城 Central Valley 工業園區空拍，畫面中央為 Azbil 所在的第 10 棟",
+          "en": "Central Valley Industrial Park in Phoenix, with Azbil’s Building 10 near the center",
+          "ja": "フェニックスのセントラルバレー工業団地。中央付近がアズビルの入る10号棟"
+        },
+        "credit": "BKM Management Company",
+        "license": "press",
+        "source": "https://properties.bkmmanagementco.com/p/commercial-real-estate-listings/Phoenix-AZ-85021/centralvalleyindustrialpark",
+        "ratio": "1400/934"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12475,6 +13407,18 @@
         "license": "press",
         "source": "https://www.smcworld.com/en-jp/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-smc.webp",
+        "caption": {
+          "zh": "SMC 鳳凰城分公司所在的 Koll Cotton Center 7 號樓",
+          "en": "Building 7 at Koll Cotton Center, home to SMC’s Phoenix branch",
+          "ja": "SMC フェニックス支店が入る Koll Cotton Center 7 号棟"
+        },
+        "credit": "Large Warehouse Space",
+        "license": "press",
+        "source": "https://www.largewarehousespace.com/listings/view/x5d8w/4050-east-cotton-center-blvd",
+        "ratio": "1000/800"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12626,6 +13570,18 @@
         "license": "press",
         "source": "https://www.ibiden.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-ibiden.webp",
+        "caption": {
+          "zh": "揖斐電錢德勒辦公室所在大樓入口",
+          "en": "Entrance to the building housing IBIDEN’s Chandler office",
+          "ja": "イビデンのチャンドラー事務所が入る建物の入口"
+        },
+        "credit": "Kieckhefer Properties",
+        "license": "press",
+        "source": "https://www.kp-az.com/2727-west-frye-road",
+        "ratio": "640/480"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -12703,6 +13659,18 @@
         "license": "press",
         "source": "https://www.shinko.co.jp/english/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-shinko.webp",
+        "caption": {
+          "zh": "新光電氣坦佩辦公室所在的 Agave Corporate Center",
+          "en": "Agave Corporate Center, home to Shinko’s Tempe office",
+          "ja": "新光電気のテンピ事務所が入る Agave Corporate Center"
+        },
+        "credit": "Cushman & Wakefield",
+        "license": "press",
+        "source": "https://www.cushmanwakefield.com/en/united-states/news/2020/10/phoenix-agave-corporate-center-sale",
+        "ratio": "750/456"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -13030,6 +13998,18 @@
         "license": "press",
         "source": "https://www.nrsgr.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-nrs-phoenix.webp",
+        "caption": {
+          "zh": "NRS 鳳凰城辦公室所在的 VIVO 大樓",
+          "en": "The VIVO Building at NRS’s Phoenix office address",
+          "ja": "NRS のフェニックス事務所が入る VIVO ビル"
+        },
+        "credit": "Capital Asset Management",
+        "license": "press",
+        "source": "https://camcre.com/listings/vivo-building/",
+        "ratio": "1400/751"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -13100,6 +14080,18 @@
         "license": "press",
         "source": "https://www.youtube.com/channel/UCV6nlQ4JSKSyhsuBc4p2Meg",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-kwe.webp",
+        "caption": {
+          "zh": "近鐵國際物流登記地址的 Workuity Chandler 共享辦公空間",
+          "en": "The Workuity Chandler coworking space at KWE’s listed address",
+          "ja": "近鉄エクスプレスの所在地にあるシェアオフィス Workuity Chandler"
+        },
+        "credit": "Workuity",
+        "license": "press",
+        "source": "https://www.workuity.com/chandler/private-office/",
+        "ratio": "1280/720"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -13162,6 +14154,18 @@
         "license": "press",
         "source": "https://www.muratec.com/",
         "logo": "light"
+      },
+      {
+        "file": "az-jp-muratec.webp",
+        "caption": {
+          "zh": "錢德勒 Frye Road 工業園區，左前方為村田機械所在的 C 棟",
+          "en": "Frye Road Industrial Park in Chandler, with Muratec’s Building C in the left foreground",
+          "ja": "チャンドラーのフライ・ロード工業団地。左手前が村田機械の入るC棟"
+        },
+        "credit": "Cushman & Wakefield",
+        "license": "press",
+        "source": "https://platform.reverecre.com/api/project-file/8fc72b05-e9aa-4869-9129-9df672666139/Frye%20Road%20Industrial%20Park%20-%20Exclusive%20Investment%20Offering.pdf#page=3",
+        "ratio": "1400/536"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -13232,6 +14236,25 @@
         "license": "press",
         "source": "https://shi-ms.com/en/",
         "logo": "dark"
+      },
+      {
+        "file": "az-2453-parkside-map.webp",
+        "caption": {
+          "zh": "SHI Material Solutions · Phoenix · 2453 W Parkside Ln, Suite 126（2026 年航照，黃點為門牌位置）",
+          "en": "SHI Material Solutions · Phoenix · 2453 W Parkside Ln, Suite 126 (2026 aerial, address marked in yellow)",
+          "ja": "SHI Material Solutions · Phoenix · 2453 W Parkside Ln, Suite 126（2026年の航空写真、黄色の点は住所の位置）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12480445.014,3987872.335,-12480099.014,3988110.956&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272453%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27PARK%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            499,
+            606
+          ]
+        }
       }
     ],
     "historyChecked": "2026-12-27"

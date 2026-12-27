@@ -404,29 +404,46 @@ main {
 @media(max-width:1000px){.pan-hint{left:14px;bottom:82px;font-size:12px}}
 
 .detail .site-photos{margin:0 0 10px}
-.site-photos .photo-window{position:relative;width:100%;aspect-ratio:295/180;overflow:hidden;background:#24463b0a}
-.site-photos img{display:block;width:100%;height:100%;object-fit:cover}
-.site-photos .photo-window[data-logo]{background:#fff;aspect-ratio:2.35;border-radius:6px}
+.site-photos .photo-window{
+  position:relative;width:100%;aspect-ratio:var(--gallery-ratio);
+  border-radius:var(--gallery-radius);background:#173b35;isolation:isolate;
+}
+.site-photos .photo-media{
+  position:absolute;inset:0;margin:auto;overflow:hidden;
+  border-radius:inherit;width:100%;height:100%;
+}
+.site-photos img{display:block;width:100%;height:100%;object-fit:var(--gallery-fit)}
+.site-photos :is(.panorama,.portrait,[data-logo]) img{object-fit:contain}
+.site-photos .photo-window[data-logo]{background:#fff}
 .site-photos .photo-window[data-logo="dark"]{background:#183547}
 .site-photos .photo-window[data-logo="black"]{background:#000}
 .site-photos .photo-window[data-logo="pine"]{background:#172f2e}
-.site-photos [data-logo] img{box-sizing:border-box;object-fit:contain;padding:6% 10%}
-.site-photos [data-logo]:has(button:not([hidden])){aspect-ratio:1.7}
-/* Reserve the full 44px touch target and a gap below the brand mark. */
-.site-photos [data-logo]:has(button:not([hidden])) img{padding-bottom:60px}
-/* The CactiFlower avatar includes a wide, solid border around the flower. */
-.site-photos [data-logo="pine"]:not(:has(button:not([hidden]))) img{padding:0;transform:scale(1.8)}
-.site-photos button,.site-photos .photo-count{position:absolute;color:white;background:rgba(14,32,28,.7);border:0;border-radius:24px}
-.site-photos button{bottom:8px;width:34px;height:34px;font:24px/1 Arial;cursor:pointer;padding:0}
-.site-photos button:first-of-type{left:8px}
-.site-photos button:last-of-type{right:8px}
-.site-photos button:focus-visible{outline:2px solid white;outline-offset:2px}
-.site-photos .photo-count{left:50%;transform:translateX(-50%);bottom:13px;padding:3px 9px;font-size:12px;font-variant-numeric:tabular-nums}
-/* Keep navigation clear of signage on panoramic photos. */
-.site-photos .panorama{margin-bottom:54px}
-.site-photos .panorama :is(button,.photo-count){bottom:-49px}
-.site-photos .panorama .photo-count{bottom:-39px}
-.site-photos .photo-window.panorama{overflow:visible}
+.site-photos [data-logo] img{
+  position:absolute;inset:var(--gallery-logo-inset);
+  width:calc(100% - 2 * var(--gallery-logo-inset));height:calc(100% - 2 * var(--gallery-logo-inset));
+}
+/* Fit the photo and its annotations as one layer, including after panel resize. */
+.site-photos .photo-media:has(.photo-locator){
+  width:min(100%,calc(100% * var(--image-ratio) / var(--gallery-ratio)));
+  height:min(100%,calc(100% * var(--gallery-ratio) / var(--image-ratio)));
+}
+.site-photos .photo-media:has(.photo-locator) img{object-fit:contain}
+.site-photos .photo-locator{position:absolute;pointer-events:none}
+.site-photos .parcel-boundary{inset:0;width:100%;height:100%;filter:drop-shadow(0 1px 2px #13281e)}
+.parcel-boundary polygon{fill:#00554626;stroke:#ffe175;stroke-width:2.5;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.site-photos .address-point{transform:translate(-50%,-50%);width:12px;height:12px;background:#ffe175;border:2px solid #163e3a;border-radius:50%;box-shadow:0 0 0 2px #fff,0 1px 6px 2px #13281e80}
+/* A dedicated row keeps both the subject and the tap targets unobstructed. */
+.site-photos .photo-window:has(button:not([hidden])){margin-bottom:54px}
+.site-photos button,.site-photos .photo-count{position:absolute;top:calc(100% + 6px);height:44px;color:#193e37}
+.site-photos button{
+  width:44px;border:1px solid #264c432e;border-radius:50%;background:#ffffff52;
+  font:25px/1 Arial;cursor:pointer;padding:0;display:grid;place-items:center;
+}
+.site-photos button:hover{background:#ffffffb0}
+.site-photos button:first-of-type{right:calc(50% + 33px)}
+.site-photos button:last-of-type{left:calc(50% + 33px)}
+.site-photos button:focus-visible{outline:2px solid #173b35;outline-offset:2px}
+.site-photos .photo-count{left:50%;transform:translateX(-50%);font-size:13px;font-variant-numeric:tabular-nums;line-height:44px;white-space:nowrap}
 .site-photos [hidden]{display:none}
 
 .site-photos figcaption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 8px}
