@@ -1,10 +1,17 @@
+import {statuses} from './status.mjs?v=explorer-1';
+
 export function renderCampus(root,node,campus) {
   function section(title,{rows,sources},open) {
     const details=node('details',undefined,'campus-section');
     details.open=open;
     details.append(node('summary',title));
     const list=node('dl');
-    for(const {label,value} of rows)list.append(node('dt',label),node('dd',value));
+    for(const {label,value,status} of rows){
+      const title=node('dt',label);
+      const group=statuses[status]?.group;
+      if(group)title.dataset.stage=group;
+      list.append(title,node('dd',value));
+    }
     details.append(list);
     for(const {label,url} of sources){
       const link=node('a',label);

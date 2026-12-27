@@ -1,5 +1,18 @@
 // Shared interface only. Site translations live alongside the other fields in data.json.
 export const copy = {
+  "來源與地區":{"en":"Origin & area","ja":"企業・地域"},
+  "企業或機構背景":{"en":"Origin","ja":"企業・機関の背景"},
+  "城市":{"en":"City","ja":"都市"},
+  "生活圈":{"en":"District","ja":"エリア"},
+  "用上下方向鍵選擇據點，按 Enter 查看詳情":{"en":"Use Up or Down to select a result and Enter for details","ja":"上下キーで選択し、Enter で詳細を表示します"},
+  "跳至分類":{"en":"Skip to categories","ja":"分類へ移動"},
+  "地理鄰近不代表供應關係":{"en":"Proximity does not imply a supply relationship.","ja":"地理的な近さは取引関係を示すものではありません。"},
+  "據點資料暫時無法載入":{"en":"Directory temporarily unavailable","ja":"拠点データを読み込めません"},
+  "請重試，或先閱讀地圖介紹。":{"en":"Try again or read about this project.","ja":"再試行するか、プロジェクトの紹介をご覧ください。"},
+  "重新讀取資料":{"en":"Retry directory","ja":"データを再読込"},
+  "地圖介紹":{"en":"About this map","ja":"地図について"},
+  "部分圖層暫時無法載入":{"en":"Some map layers are unavailable","ja":"一部の地図データを表示できません"},
+  "重試":{"en":"Retry","ja":"再試行"},
   "日商": {
     "en": "Japan",
     "ja": "日系企業"
@@ -189,8 +202,8 @@ export const copy = {
     "ja": "すべての業種"
   },
   "據點狀態": {
-    "en": "Site status",
-    "ja": "拠点の状況"
+    "en": "Site or facility status",
+    "ja": "拠点・施設の状況"
   },
   "讀取資料中": {
     "en": "Loading data…",
@@ -381,7 +394,7 @@ export const copy = {
     "ja": "情報カードを折りたたむ"
   },
   "搜尋公司、校園或地址": {
-    "en": "Search companies, campuses or addresses",
+    "en": "Search names or addresses",
     "ja": "企業・キャンパス・住所を検索"
   },
   "全部據點總數": {

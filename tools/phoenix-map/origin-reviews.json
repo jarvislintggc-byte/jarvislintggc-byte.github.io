@@ -1,0 +1,481 @@
+{
+  "lee-lee": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "財報記載，Lee Lee Oriental Supermart, Inc. 於 1999 年在美國亞利桑那州設立。",
+      "en": "The company’s financial statements record the formation of Lee Lee Oriental Supermart, Inc. in Arizona in 1999.",
+      "ja": "財務諸表によると、Lee Lee Oriental Supermart, Inc. は1999年に米国アリゾナ州で設立されました。"
+    },
+    "sources": [
+      {
+        "name": "SEC · Note 1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390025016165/ea023176201ex99-1_maison.htm"
+      },
+      {
+        "name": "Maison Solutions",
+        "url": "https://www.nasdaq.com/press-release/maison-solutions-expands-into-arizona-with-acquisition-of-three-store-lee-lee"
+      }
+    ]
+  },
+  "99-ranch": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "大華超市於 1984 年在美國加州威斯敏斯特開設首店。",
+      "en": "99 Ranch Market opened its first store in Westminster, California, USA, in 1984.",
+      "ja": "99 Ranch Marketは1984年に米国カリフォルニア州ウェストミンスターで1号店を開きました。"
+    },
+    "sources": [
+      {
+        "name": "East West Bank",
+        "url": "https://www.eastwestbank.com/ReachFurther/en/News/Article/99-Ranch-Market-Celebrating-35-Years-in-Business"
+      }
+    ]
+  },
+  "mekong": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Mekong Property 於 2008 年在美國亞利桑那州梅薩開設 Mekong Plaza。",
+      "en": "Mekong Property opened Mekong Plaza in Mesa, Arizona, USA, in 2008.",
+      "ja": "Mekong Propertyは2008年に米国アリゾナ州メサでMekong Plazaを開業しました。"
+    },
+    "sources": [
+      {
+        "name": "Mekong Plaza",
+        "url": "https://mekongplaza.com/mekong-property-llc"
+      }
+    ]
+  },
+  "h-mart": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "H Mart 於 1982 年在美國紐約市皇后區伍德賽德開設首店。",
+      "en": "H Mart opened its first store in Woodside, Queens, New York City, USA, in 1982.",
+      "ja": "H Martは1982年に米国ニューヨーク市クイーンズ区ウッドサイドで1号店を開きました。"
+    },
+    "sources": [
+      {
+        "name": "H Mart",
+        "url": "https://www.hmart.com/about-us"
+      }
+    ]
+  },
+  "asiana-market": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "梅薩市的商業登記顯示，曾經營這家 Asiana Market 的公司設立於美國亞利桑那州。",
+      "en": "Mesa’s business license record lists Arizona as the state of formation of the company that operated this Asiana Market.",
+      "ja": "メサ市の営業登録には、かつてこの Asiana Market を運営した会社の設立州が米国アリゾナ州と記載されています。"
+    },
+    "sources": [
+      {
+        "name": "Mesa · LIC24-13002",
+        "url": "https://data.mesaaz.gov/resource/rg88-ausd.json?record_id=LIC24-13002"
+      },
+      {
+        "name": "OpenCorporates · 16979077",
+        "url": "https://opencorporates.com/companies/us_az/16979077"
+      },
+      {
+        "name": "City of Mesa · 2017",
+        "url": "https://apps.mesaaz.gov/meetingarchive/archivedocuments/ClerkDetailedMinutes/March%2020%2C%202017%20RGL.pdf#page=2"
+      }
+    ]
+  },
+  "korea-mart": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "曾經營梅薩 Korea Mart 的 E Mart USA, Inc. 設立於美國亞利桑那州。",
+      "en": "E Mart USA, Inc., which operated Korea Mart in Mesa, was incorporated in Arizona, USA.",
+      "ja": "メサのKorea Martを運営したE Mart USA, Inc.は、米国アリゾナ州で設立されました。"
+    },
+    "sources": [
+      {
+        "name": "Arizona · 19388350",
+        "url": "https://static.bizprofile.net/az/5/5/0/2/8/6/5502869.pdf"
+      },
+      {
+        "name": "City of Mesa",
+        "url": "https://apps.mesaaz.gov/MeetingArchive/ArchiveDocuments/ClerkDetailedMinutes/October%2017%2C%202016%20RGL.pdf#page=3"
+      }
+    ]
+  },
+  "fujiya-market": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Fujiya Market LLC 在美國亞利桑那州設立，這家店在公司成立前就已營業。",
+      "en": "Fujiya Market LLC was formed in Arizona, USA. The store was already in business before the LLC was formed.",
+      "ja": "Fujiya Market LLCは米国アリゾナ州で設立されました。店舗は会社設立前から営業していました。"
+    },
+    "sources": [
+      {
+        "name": "Arizona · 23048196",
+        "url": "https://static.bizprofile.net/az/4/0/1/8/1/2/4018128.pdf"
+      },
+      {
+        "name": "JETRO",
+        "url": "https://www.jetro.go.jp/ext_images/agriportal/platform/us/2023/pf_az_202312.pdf#page=9"
+      }
+    ]
+  },
+  "lams-market": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Lams Market 自述品牌根源在美國亞利桑那州。",
+      "en": "Lams Market traces its roots to Arizona, USA.",
+      "ja": "Lams Market の公式サイトは、米国アリゾナ州にルーツがあると紹介しています。"
+    },
+    "sources": [
+      {
+        "name": "Lams Market",
+        "url": "https://www.lamsmarket.com/"
+      }
+    ]
+  },
+  "seoul-market": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "鳳凰城 Seoul Market 的持照公司 DS Korea, LLC 設立於美國亞利桑那州。",
+      "en": "DS Korea, LLC, the license holder for Seoul Market in Phoenix, was formed in Arizona, USA.",
+      "ja": "フェニックスの Seoul Market の免許を持つ DS Korea, LLC は米国アリゾナ州で設立されました。"
+    },
+    "sources": [
+      {
+        "name": "Arizona DLLC · 10076928",
+        "url": "https://dllc.azliquor.gov/azdlprod/pub/Default.aspx?PossePresentation=LicenseSearch"
+      },
+      {
+        "name": "Arizona ACC · L15878890",
+        "url": "https://arizonabusinesscenter.azcc.gov/businesssearch"
+      },
+      {
+        "name": "OpenCorporates · L15878890",
+        "url": "https://opencorporates.com/companies/us_az/L15878890"
+      }
+    ]
+  },
+  "meet-fresh": {
+    "codes": [
+      "tw"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "鮮芋仙於 2007 年在台灣板橋開設第一家店。",
+      "en": "Meet Fresh opened its first shop in Banqiao, Taiwan, in 2007.",
+      "ja": "鮮芋仙は2007年に台湾の板橋で1号店を開きました。"
+    },
+    "sources": [
+      {
+        "name": "聯合報",
+        "url": "https://time.udn.com/udntime/story/122833/7396462"
+      },
+      {
+        "name": "CommonWealth",
+        "url": "https://english.cw.com.tw/article/article.action?id=1248"
+      }
+    ]
+  },
+  "xing-fu-tang": {
+    "codes": [
+      "tw"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "幸福堂創立於台灣新竹。",
+      "en": "Xing Fu Tang was founded in Hsinchu, Taiwan.",
+      "ja": "幸福堂は台湾の新竹で創業しました。"
+    },
+    "sources": [
+      {
+        "name": "幸福堂",
+        "url": "https://www.xingfutang.com.tw/faq.php?lang=tw&tb=1"
+      },
+      {
+        "name": "TVBS",
+        "url": "https://news.tvbs.com.tw/world/1031077"
+      }
+    ]
+  },
+  "kungfu-noodles": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "坦佩店的關聯公司 KUNFU RAMEN LLC 於 2019 年在美國亞利桑那州設立。錢德勒店登記的三位業主也列在該公司 2024 年的成員名冊。",
+      "en": "KUNFU RAMEN LLC, associated with the Tempe restaurant, was formed in Arizona in 2019. The Chandler shop’s three registered owners also appear in the LLC’s 2024 filings.",
+      "ja": "テンピ店の関連会社 KUNFU RAMEN LLC は2019年に米国アリゾナ州で設立されました。チャンドラー店の登録上のオーナー3人も同社の2024年の出資者名簿に載っています。"
+    },
+    "sources": [
+      {
+        "name": "Arizona · 23048455",
+        "url": "https://static.bizprofile.net/az/4/0/1/7/6/3/4017638.pdf"
+      },
+      {
+        "name": "Arizona · 2024",
+        "url": "https://static.bizprofile.net/az/4/0/1/7/6/3/4017632.pdf"
+      },
+      {
+        "name": "City of Chandler",
+        "url": "https://www.chandleraz.gov/sites/default/files/departments/management-services/City-of-Chandler-New-Business-List-February-2026.pdf#page=2"
+      },
+      {
+        "name": "Mouth by Southwest",
+        "url": "https://mouthbysouthwest.com/2024/12/04/kungfu-ramen-reopens-as-kungfu-noodles-in-tempe/"
+      }
+    ]
+  },
+  "hechalou": {
+    "codes": [
+      "tw"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "鶴茶樓是 2020 年創立的台灣茶飲品牌。",
+      "en": "HeChaLou is a Taiwanese tea brand founded in 2020.",
+      "ja": "鶴茶樓は2020年創業の台湾のティーブランドです。"
+    },
+    "sources": [
+      {
+        "name": "TVBS",
+        "url": "https://woman.tvbs.com.tw/lifestyle/56565"
+      },
+      {
+        "name": "世界日報",
+        "url": "https://www.worldjournal.com/wj/story/121471/9622349"
+      }
+    ]
+  },
+  "din-tai-fung": {
+    "codes": [
+      "tw"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "鼎泰豐於 1958 年在台灣台北以食用油行起家。",
+      "en": "Din Tai Fung began as a cooking oil shop in Taipei, Taiwan, in 1958.",
+      "ja": "鼎泰豐は1958年に台湾の台北で食用油の小売店として創業しました。"
+    },
+    "sources": [
+      {
+        "name": "Din Tai Fung",
+        "url": "https://dtf.com/en-us/discover"
+      }
+    ]
+  },
+  "taiwan-mama": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Taiwan Mama 於 2023 年在美國亞利桑那州坦佩開設首家實體店，隔年在鳳凰城北部開設第二家店。",
+      "en": "Taiwan Mama opened its first shop in Tempe, Arizona, in 2023 and its second in north Phoenix in 2024.",
+      "ja": "Taiwan Mamaは2023年に米国アリゾナ州テンピで1号店を開き、翌年にフェニックス北部で2号店を開きました。"
+    },
+    "sources": [
+      {
+        "name": "Phoenix New Times · p. 25",
+        "url": "https://voice-media-group.dcatalog.com/v/PNT-08222024/?page=25"
+      },
+      {
+        "name": "中央社",
+        "url": "https://www.cna.com.tw/news/afe/202512070034.aspx"
+      }
+    ]
+  },
+  "cactiflower": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "CactiFlower 創立於美國亞利桑那州鳳凰城，餐館於 2025 年 7 月開業。",
+      "en": "CactiFlower began in Phoenix, Arizona. The restaurant opened in July 2025.",
+      "ja": "CactiFlower は米国アリゾナ州フェニックスで創業し、2025年7月に店舗を開きました。"
+    },
+    "sources": [
+      {
+        "name": "KJZZ",
+        "url": "https://www.kjzz.org/business/2026-09-29/tsmcs-expansion-in-arizona-leads-to-stronger-economic-and-cultural-ties-with-taiwan"
+      },
+      {
+        "name": "PHOENIX",
+        "url": "https://www.phoenixmag.com/?p=155881"
+      }
+    ]
+  },
+  "tofu-king": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "臭豆腐大王的經營團隊從美國加州拓展至鳳凰城。這家店的酒牌持有人 No. 99 Group LLC 在亞利桑那州設立。",
+      "en": "The family behind Tofu King Phoenix expanded from California. No. 99 Group LLC, the local liquor license holder, was formed in Arizona.",
+      "ja": "臭豆腐大王を営む一家は米国カリフォルニア州からフェニックスに進出しました。同店の酒類販売免許を持つ No. 99 Group LLC はアリゾナ州で設立されました。"
+    },
+    "sources": [
+      {
+        "name": "Tofu King Phoenix",
+        "url": "https://www.tofukingphoenix.com/post/new-authentic-taiwanese-resaurant-coming-to-phoenix-arizona"
+      },
+      {
+        "name": "TVBS",
+        "url": "https://news.tvbs.com.tw/world/3248520"
+      },
+      {
+        "name": "Arizona DLLC · 012070039079",
+        "url": "https://dllc.azliquor.gov/azdlprod/pub/Default.aspx?PossePresentation=LicenseSearch"
+      },
+      {
+        "name": "Arizona ACC · 23781843",
+        "url": "https://arizonabusinesscenter.azcc.gov/businesssearch"
+      }
+    ]
+  },
+  "tasty-pot": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "味鼎小火鍋於 2014 年在美國加州創立，首店位於聖荷西。",
+      "en": "Tasty Pot was founded in California in 2014. Its first restaurant was in San Jose.",
+      "ja": "味鼎（Tasty Pot）は2014年に米国カリフォルニア州で創業し、サンノゼに1号店を開きました。"
+    },
+    "sources": [
+      {
+        "name": "East Bay Express",
+        "url": "https://eastbayexpress.com/making-a-stink-at-tasty-pot-in-berkeley-2-1/"
+      },
+      {
+        "name": "SanDiegoVille",
+        "url": "https://www.sandiegoville.com/2023/10/tasty-pot-brings-taiwanese-hot-pot-soup.html"
+      }
+    ]
+  },
+  "owl-owl": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Owl Owl 的創辦夫妻從供應便當給美國亞利桑那州鳳凰城北部的台積電員工起家，2025 年 1 月在格倫代爾開店。",
+      "en": "Owl Owl’s founders started by selling boxed lunches to TSMC workers in north Phoenix, Arizona. They opened their Glendale shop in January 2025.",
+      "ja": "Owl Owlの創業者夫妻は米国アリゾナ州フェニックス北部のTSMC従業員に弁当を販売することから始め、2025年1月にグレンデールに店を開きました。"
+    },
+    "sources": [
+      {
+        "name": "PHOENIX",
+        "url": "https://www.phoenixmag.com/2025/07/03/four-corners-monthly-dining-reviews-from-all-over-the-valley-2/"
+      }
+    ]
+  },
+  "yifang": {
+    "codes": [
+      "tw"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "一芳水果茶於 2016 年在台灣台中創立。",
+      "en": "YiFang Taiwan Fruit Tea was founded in Taichung, Taiwan, in 2016.",
+      "ja": "一芳台湾フルーツティーは2016年に台湾の台中で創業しました。"
+    },
+    "sources": [
+      {
+        "name": "食力",
+        "url": "https://www.foodnext.net/news/newstrack/paper/5975130136"
+      },
+      {
+        "name": "一芳",
+        "url": "https://www.yifangteaglobal.com/tw/"
+      }
+    ]
+  },
+  "so-good-kitchen": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "熊鶴家是 2025 年在美國亞利桑那州鳳凰城創立的台式便當店。",
+      "en": "The So Good Kitchen began as a Taiwanese bento shop in Phoenix, Arizona, in 2025.",
+      "ja": "台湾弁当店「熊鶴家」は2025年に米国アリゾナ州フェニックスで創業しました。"
+    },
+    "sources": [
+      {
+        "name": "世界日報",
+        "url": "https://www.worldjournal.com/wj/story/121471/9622349"
+      }
+    ]
+  },
+  "venture-cafe-phoenix": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Venture Café 發源於美國麻州劍橋市。創業創新中心（CEI）於 2022 年取得授權，在鳳凰城開辦活動。",
+      "en": "Venture Café began in Cambridge, Massachusetts. In 2022, the Center for Entrepreneurial Innovation (CEI) obtained a license to launch the Phoenix program.",
+      "ja": "Venture Café は米国マサチューセッツ州ケンブリッジ発祥。2022年に CEI がフェニックスでの開催許諾を得ました。"
+    },
+    "sources": [
+      {
+        "name": "CIC",
+        "url": "https://cic.com/blog/venture-cafe-expands-global-network-to-berlin-at-cics-newest-innovation-campus/"
+      },
+      {
+        "name": "Venture Café Phoenix",
+        "url": "https://venturecafephoenix.org/about/"
+      }
+    ]
+  },
+  "pentagon": {
+    "codes": [
+      "us"
+    ],
+    "checked": "2026-12-27",
+    "label": {
+      "zh": "Pentagon Technologies 是 1998 年成立的美國公司。日本栗田工業於 2026 年 6 月出售所持全部股份。",
+      "en": "Pentagon Technologies is a US company founded in 1998. Japan’s Kurita sold its entire stake in June 2026.",
+      "ja": "Pentagon Technologies は1998年設立の米国企業です。栗田工業は2026年6月に保有する全株式を譲渡しました。"
+    },
+    "sources": [
+      {
+        "name": "Kurita · 2018",
+        "url": "https://www.kurita-water.com/en/news/20181016-01/"
+      },
+      {
+        "name": "Kurita · 2026",
+        "url": "https://www.kurita-water.com/en/news/20260701-01/"
+      }
+    ]
+  }
+}

@@ -1,15 +1,17 @@
-import {t,local} from './language.mjs?v=catalog-1';
+import {t,local} from './language.mjs?v=explorer-1';
 import * as THREE from './vendor/three.module.js';
 import {OrbitControls} from './vendor/addons/controls/OrbitControls.js';
-import {buildRealCity} from './real-city.mjs?v=islands-5';
+import {buildRealCity} from './real-city.mjs?v=atlas-2';
 import {project,placePins,displayZ,CASA_SHIFT} from './city-model.mjs?v=islands-5';
 import {CITIES,MOUNTAINS,AIRPORT} from './city-data.mjs';
-import {COLORS} from './model.mjs?v=catalog-1';
+import {COLORS,hasPin} from './model.mjs?v=explorer-1';
+import {coLocated} from './catalog.mjs?v=origins-1';
 const casaGrande={id:'casa-grande',name:'卡薩格蘭德',en:'CASA GRANDE',position:[-111.75,32.885]};
-const pinColors = {...COLORS, commerce:'#b77b31', institutions:'#517b99'};
+const cities=[...CITIES,casaGrande];
 import {createCityCamera,createFlight,sampleFlight,MODEL_VIEW} from './camera-motion.mjs';
 const DESERT_HAZE='#adc9c7';
-import {buildRealTraffic} from './real-traffic.mjs?v=islands-5';
+const cityFor=row=>cities.find(c=>c.id===row.city?.toLowerCase().replaceAll(' ','-'));
+const shiftNote=()=>local('北移示意','Shifted north','北へ移動表示');
 const MODEL_NOTE='道路、鐵路、水域與建築輪廓取自 OpenStreetMap；地形取自 USGS 3DEP。建築高度依可用標籤或估算，不含實景外牆貼圖。';
 
 
@@ -42,14 +44,20 @@ export class PhoenixScene {
     scene.add(new THREE.HemisphereLight('#e5f0ea','#ad8764',2.1));
     const fill=new THREE.DirectionalLight('#c2dedb',1.2);fill.position.set(24,15,-30);scene.add(fill);
     this.geoAbort=new AbortController();
-    const city=await buildRealCity({signal:this.geoAbort.signal,onTile:()=>{if(this.destroyed)return;this.needsRender=true;this.renderer.shadowMap.needsUpdate=true;}});if(this.destroyed){city.dispose();return;}this.realCity=city;scene.add(city.group);this.buildingCount=city.manifest.counts.buildings;
-    this.infrastructure=buildRealTraffic(city);scene.add(this.infrastructure.group);this.infrastructure.setPaused(this.reduced);
-    city.clip(this.infrastructure.group);
+    const city=await buildRealCity({
+      signal:this.geoAbort.signal,
+      onTileError:count=>{if(!this.destroyed)this.onStatus({tileErrors:count});},
+      onTile:()=>{if(this.destroyed)return;this.needsRender=true;this.renderer.shadowMap.needsUpdate=true;}
+    });
+    if(this.destroyed){city.dispose();return;}
+    this.realCity=city;scene.add(city.group);this.buildingCount=city.manifest.counts.buildings;
     this.markerLayer=document.createElement('div');this.markerLayer.className='site-markers';this.container.append(this.markerLayer);
     this.cityLayer=document.createElement('div');this.cityLayer.className='city-labels';this.container.append(this.cityLayer);
-    for(const city of [...CITIES,casaGrande]){
+    for(const city of cities){
       const b=document.createElement('button');b.className='city-label';const name=city.id==='phoenix'?'鳳凰城':city.name;b.textContent=name;b.setAttribute('aria-label',`前往${name}`);
       const small=document.createElement('small');small.textContent=city.id==='phoenix'?'PHOENIX':city.en;b.append(small);
+      b.tabIndex=-1;
+      if(city===casaGrande)b.classList.add('shifted');
       b.addEventListener('click',()=>{this.interrupt();this.flyToPosition(city.position,city.id==='phoenix'?8:12);});
       this.cityLayer.append(b);this.labels.push({element:b,name,position:project(city.position),height:.025});
     }
@@ -81,12 +89,36 @@ export class PhoenixScene {
     this.resize();this.setQuality(this.lowQuality);this.setRecords(this.records);this.select(this.selectedId);
     this.onStatus({ready:true,mode:'3d',surface:'自建 3D 城市 · 無需金鑰',message:'拖曳旋轉城市、滾輪靠近；點選據點探索。道路與建築輪廓使用開放地理資料；建築高度含估算。'});
     this.animate(performance.now());
+    // Let the base map paint before requesting secondary layers and traffic.
+    requestAnimationFrame(()=>{if(!this.destroyed)void this.loadOverlays(city);});
+    if(this.pendingPreview){
+      this.preview(...this.pendingPreview);
+      this.pendingPreview=null;
+    }
+  }
+  async loadOverlays(city){
+    try{
+      await city.loadTraffic();
+      if(this.destroyed)return;
+      const {buildRealTraffic}=await import('./real-traffic.mjs?v=atlas-2');
+      if(this.destroyed)return;
+      this.infrastructure=buildRealTraffic(city);
+      this.world.add(this.infrastructure.group);
+      this.infrastructure.setPaused(this.reduced);
+      this.infrastructure.setLow(this.lowQuality);
+      city.clip(this.infrastructure.group);
+      this.needsRender=true;
+    }catch(error){
+      if(!this.destroyed && error.name!=='AbortError')this.onStatus({overlayFailed:true});
+    }
   }
   interrupt(notify=true){if(this.destroyed)return;this.cancelFlight();if(notify)this.onInteract();}
   resize(){
     if(this.destroyed||!this.renderer)return;const r=this.container.getBoundingClientRect();this.width=Math.max(1,r.width);this.height=Math.max(1,r.height);
     this.camera.aspect=this.width/this.height;
     const panel=document.getElementById('explorer-panel');
+    this.mapRight=panel && !panel.hidden ? panel.offsetLeft : this.width;
+    this.previewObstacles=null;
     if(this.width>760&&panel&&!panel.hidden)this.camera.setViewOffset(this.width,this.height,panel.getBoundingClientRect().width*.5,0,this.width,this.height);
     else this.camera.clearViewOffset();
     this.camera.updateProjectionMatrix();this.renderer.setSize(this.width,this.height,false);this.needsRender=true;
@@ -98,6 +130,96 @@ export class PhoenixScene {
   select(id){
     this.selectedId=id;
     this.needsRender=true;
+  }
+  preview(row){
+    if(this.destroyed)return;
+    if(!this.markerLayer){this.pendingPreview=row ? [row] : null;return;}
+    clearTimeout(this.previewTimer);
+    this.previewTimer=null;
+    this.previewElement?.remove();
+    this.previewElement=null;
+    this.markerLayer.classList.remove('previewing');
+    // A new row can take over a preview pan or its return trip, never a user flight.
+    if(this.transition?.previewOrigin){
+      this.previewOrigin=this.transition.previewOrigin;
+      this.cancelFlight();
+    }
+    if(!row){
+      if(this.previewOrigin){
+        this.flyToView(this.previewOrigin,380);
+        this.transition.previewOrigin=this.previewOrigin;
+      }
+      this.previewOrigin=null;
+      return;
+    }
+
+    // Use the location itself, before placePins spreads overlapping dots apart.
+    const city=cityFor(row);
+    this.previewPoint=hasPin(row) ? project(row.position) : project(city?.position);
+    this.previewObstacles=null;
+    const el=this.previewElement=document.createElement('div');
+    el.className='site-preview';
+    el.dataset.id=row.id;
+    el.setAttribute('aria-hidden','true');
+    el.style.setProperty('--pin',COLORS[row.layer]);
+    const label=document.createElement('span');
+    label.textContent=t(row.name);
+    const notes=[];
+    if(!hasPin(row)){
+      el.classList.add(city?'area':'unlocated');
+      notes.push(city ? row.city+' · '+local('僅標示城市','City only','都市のみ表示')
+        : local('尚無位置資料','Location unavailable','位置情報なし'));
+    }
+    if(row.historicAddress)notes.push(local('歷史地址','Historical address','過去の所在地'));
+    if(city===casaGrande)notes.push(shiftNote());
+    const shared=coLocated(row).length;
+    if(shared>1)notes.push(local('同座標 '+shared+' 筆',shared+' at these coordinates','同じ座標に'+shared+'件'));
+    if(notes.length){
+      const note=document.createElement('small');
+      note.textContent=notes.join(' · ');
+      label.append(note);
+    }
+    el.append(label);
+    this.markerLayer.append(el);
+    this.updatePreview();
+  }
+  updatePreview(){
+    const el=this.previewElement;
+    if(!el)return;
+    const right=this.mapRight;
+    el.style.setProperty('--label-width',Math.min(290,Math.max(120,right-24))+'px');
+    if(!this.previewPoint){
+      el.style.transform='translate('+right/2+'px,'+this.height/2+'px)';
+      return;
+    }
+    const p=this.screenPoint(...this.previewPoint,.005);
+    this.previewObstacles??=[...document.querySelectorAll('.apex-dock-language,.identity,.access-announcement,.pan-hint,.data-attribution')]
+      .map(element=>element.getBoundingClientRect());
+    const overlaps=(x,y,w,h)=>this.previewObstacles.some(box=>
+      x+w>box.left && x-w<box.right && y+h>box.top && y-h<box.bottom);
+    const visible=p && p.x>24 && p.x<right-24 && p.y>24 && p.y<this.height-24 &&
+      !overlaps(p.x,p.y,22,22);
+    el.hidden=!visible;
+    this.markerLayer.classList.toggle('previewing',!!visible);
+    if(visible){
+      el.style.transform='translate('+p.x+'px,'+p.y+'px)';
+      const label=el.firstElementChild;
+      const half=label.offsetWidth/2, height=label.offsetHeight;
+      const x=THREE.MathUtils.clamp(p.x,half+12,right-half-12);
+      const above=p.y-38-height/2;
+      el.classList.toggle('below',above<height/2+10 || overlaps(x,above,half+6,height/2+6));
+      el.style.setProperty('--shift',x-p.x+'px');
+    }else if(!this.transition && !this.previewTimer){
+      // Skip transient rows during quick scrolling. Only pan for an obscured site.
+      this.previewTimer=setTimeout(()=>{
+        if(!el.hidden || this.transition){this.previewTimer=null;return;}
+        this.previewOrigin??=this.getView();
+        const [x,z]=this.previewPoint;
+        const target=new THREE.Vector3(x,this.realCity.heightAtWorld(x,z)+.005,displayZ(z));
+        this.moveTo(target,this.camera.position.distanceTo(this.controls.target),{preservePitch:true,duration:420});
+        this.transition.previewOrigin=this.previewOrigin;
+      },160);
+    }
   }
   screenPoint(x,z,height=.15){
     this.tmp.set(x,height+(this.realCity?.heightAtWorld(x,z)||0),displayZ(z)).applyMatrix4(this.camera.matrixWorldInverse);
@@ -112,6 +234,7 @@ export class PhoenixScene {
   translateLabels(){
     for(const {element,name} of this.labels){
       element.firstChild.nodeValue=t(name);
+      if(element.classList.contains('shifted'))element.querySelector('small').textContent=local('CASA GRANDE · 北移示意','Shifted north','CASA GRANDE · 北へ移動表示');
       if(element.tagName==='BUTTON')element.setAttribute('aria-label',local('前往','Go to ','移動：')+t(name));
     }
     this.renderer?.domElement.setAttribute('aria-label',t('以真實地理資料建立的鳳凰城三維模型'));
@@ -127,11 +250,13 @@ export class PhoenixScene {
       if (!show) continue;
       label.element.style.transform = `translate(${p.x}px,${p.y}px) translate(-50%,-50%)`;
       const width = label.element.offsetWidth, height = label.element.offsetHeight;
+      if(p.x-width/2<6 || p.x+width/2>this.mapRight-6){label.element.hidden=true;continue;}
       labelBoxes.push({ element:label.element, left:p.x-width/2, right:p.x+width/2, top:p.y-height/2, bottom:p.y+height/2 });
     }
 
     const projected=[];
     for (const row of this.records) {
+      if(!hasPin(row))continue;
       const point=project(row.position);
       if (!point) continue;
       const screen=this.screenPoint(...point,.005);
@@ -149,11 +274,12 @@ export class PhoenixScene {
       if (!button) {
         button=document.createElement('button');
         button.className='site-pin';
+        button.tabIndex=-1;
         button.dataset.id=id;
         button.setAttribute('aria-label',local('地圖據點：','Map site: ','地図上の拠点：')+t(row.name));
-        button.style.setProperty('--pin',pinColors[row.layer]);
+        button.style.setProperty('--pin',COLORS[row.layer]);
         const label=document.createElement('span');
-        label.textContent=t(row.name);
+        label.textContent=t(row.name)+(cityFor(row)===casaGrande?' · '+shiftNote():'');
         button.append(label);
         button.addEventListener('click',()=>{this.interrupt();this.onPick(id);});
         this.markerLayer.append(button);
@@ -182,6 +308,7 @@ export class PhoenixScene {
       }
     }
     for(const [key,b] of this.markers)if(!seen.has(key)){b.remove();this.markers.delete(key);}
+    this.updatePreview();
   }
   moveTo(target,distance,{heading=null,top=this.mode==='2d',duration=1300,preservePitch=false}={}){
     if(this.destroyed||!this.camera)return;
@@ -193,6 +320,7 @@ export class PhoenixScene {
   }
   getView(){
     if(this.destroyed||!this.camera)return null;
+    if(this.previewOrigin)return this.previewOrigin;
     return {position:this.camera.position.clone(),target:this.controls.target.clone()};
   }
   flyToView(view,duration=1300){
@@ -210,8 +338,8 @@ export class PhoenixScene {
     this.moveTo(new THREE.Vector3(28,0,63-CASA_SHIFT),46,{heading:.12});
   }
   flyTo(row){
-    if(row.position)this.flyToPosition(row.position,row.city==='Casa Grande'?9:4.5);
-    else if(row.city==='Casa Grande')this.showCasaGrande();
+    if(hasPin(row))this.flyToPosition(row.position,row.city==='Casa Grande'?9:4.5);
+    else if(row.precision==='city' && cityFor(row))this.flyToPosition(cityFor(row).position,22);
   }
   home(){if(!this.destroyed&&this.camera)this.moveTo(new THREE.Vector3(5,0,13),this.width<640?160:156,{heading:.2});}
   setMode(mode){
@@ -244,9 +372,15 @@ export class PhoenixScene {
     const viewDistance=this.camera.position.distanceTo(this.controls.target),near=Math.min(.3,Math.max(.002,viewDistance/100));if(Math.abs(this.camera.near-near)>near*.05){this.camera.near=near;this.camera.updateProjectionMatrix();this.needsRender=true;}if(this.shadowLight&&!this.lowQuality){const radius=THREE.MathUtils.clamp(viewDistance*.8,1.2,48),focus=this.controls.target;if(!this.shadowFocus||this.shadowFocus.distanceTo(focus)>radius*.15||Math.abs(radius-(this.shadowRadius||0))>radius*.15){this.shadowFocus=focus.clone();this.shadowRadius=radius;this.shadowLight.position.set(focus.x-24,focus.y+48,focus.z+21);this.shadowLight.target.position.copy(focus);Object.assign(this.shadowLight.shadow.camera,{left:-radius,right:radius,top:radius,bottom:-radius});this.shadowLight.shadow.camera.updateProjectionMatrix();this.renderer.shadowMap.needsUpdate=true;}}this.realCity?.updateView(this.controls.target,viewDistance);this.infrastructure?.updateView(this.controls.target,viewDistance);
     const trafficMoving=this.infrastructure?.update(elapsed);
     if(this.followRail&&!this.transition&&this.infrastructure?.railFocus){const next=this.infrastructure.railFocus.clone();next.y+=.03;const shift=next.clone().sub(this.controls.target);this.controls.target.copy(next);this.camera.position.add(shift);this.camera.lookAt(next);}
-    if(this.needsRender||changed||moving||trafficMoving){this.camera.updateMatrixWorld();this.renderer.render(this.world,this.camera);this.updateLabels();this.needsRender=false;}
+    if(this.needsRender||changed||moving||trafficMoving){
+      this.camera.updateMatrixWorld();
+      this.renderer.render(this.world,this.camera);
+      if(this.needsRender||changed||moving)this.updateLabels();
+      this.needsRender=false;
+    }
   }
   destroy(){
+    clearTimeout(this.previewTimer);
     if(this.destroyed)return;this.destroyed=true;this.geoAbort?.abort();this.realCity?.dispose();this.cancelFlight();if(this.frameId!==null)cancelAnimationFrame(this.frameId);
     this.resizeObserver?.disconnect();this.panelObserver?.disconnect();for(const remove of this.cleanup.splice(0))remove();this.controls?.dispose();
     const geometries=new Set(),materials=new Set(),textures=new Set(),instances=new Set(),shadows=new Set();

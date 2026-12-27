@@ -55,7 +55,7 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) clearRims(); });
   document.addEventListener('pointerout', event => { if (!event.relatedTarget) clearRims(); });
 
-import {copy} from './map-copy.mjs';
+import {copy} from './map-copy.mjs?v=explorer-1';
 
 const control=document.getElementById('apex-dock-language');
 const expand=bindLanguageControl(control);
@@ -87,12 +87,7 @@ for(const el of document.querySelectorAll('[title],[aria-label],[placeholder]'))
     if(original) bindings.push(()=>el.setAttribute(attr,t(original)));
   }
 }
-function apply(){
-  document.documentElement.lang=locale;
-  document.title=t('鳳凰城・創新地景')+' | Arizona Innovation Map';
-  for(const update of bindings)update();
-  control.querySelector('button').setAttribute('aria-label',local('切換語言','Language options','言語を切り替える'));
-  control.querySelector('ul').setAttribute('aria-label',local('語言','Languages','言語'));
+function updateLinks(){
   for(const link of choices){
     const target=new URL(location.href);
     target.searchParams.set('lang',link.hreflang);
@@ -100,6 +95,15 @@ function apply(){
     if(link.hreflang===locale)link.setAttribute('aria-current','true');
     else link.removeAttribute('aria-current');
   }
+}
+document.addEventListener('mapurl',updateLinks);
+function apply(){
+  document.documentElement.lang=locale;
+  document.title=t('鳳凰城・創新地景')+' | Arizona Innovation Map';
+  for(const update of bindings)update();
+  control.querySelector('button').setAttribute('aria-label',local('切換語言','Language options','言語を切り替える'));
+  control.querySelector('ul').setAttribute('aria-label',local('語言','Languages','言語'));
+  updateLinks();
 }
 for(const link of choices)link.addEventListener('click',event=>{
   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
