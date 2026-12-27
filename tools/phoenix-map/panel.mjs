@@ -1,4 +1,4 @@
-import {$,reveal} from './view-utils.mjs?v=explorer-1';
+import {$,reveal} from './view-utils.mjs?v=locations-1';
 import {t,local} from './language.mjs?v=explorer-1';
 
 export function createPanel(onResize){

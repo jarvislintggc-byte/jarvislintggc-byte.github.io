@@ -1,12 +1,12 @@
-import {renderPhotos} from './photos.mjs?v=atlas-2';
+import {renderPhotos,renderPhotoSources} from './photos.mjs?v=photos-1';
 import {renderHistory} from './history.mjs?v=history-1';
 import {renderCampus} from './campus.mjs?v=explorer-1';
 import {t,local} from './language.mjs?v=explorer-1';
-import {byId,companies,projects,coLocated} from './catalog.mjs?v=origins-1';
+import {byId,companies,projects,coLocated} from './catalog.mjs?v=photos-1';
 import {groups,statuses,stagesFor} from './status.mjs?v=explorer-1';
 import {segmentLabel,hasPin} from './model.mjs?v=explorer-1';
-import {renderConnections} from './insights.mjs?v=explorer-1';
-import {$,node,locationLabel,origins,districts,reveal} from './view-utils.mjs?v=explorer-1';
+import {renderConnections} from './insights.mjs?v=locations-1';
+import {$,node,locationLabel,origins,districts,reveal} from './view-utils.mjs?v=locations-1';
 
 function renderContext(root,r){
   const facts=node('div',undefined,'site-context');
@@ -98,7 +98,7 @@ function renderFacts(root,row){
   const names=(row.facilities||[]).filter(f=>f.name).map(f=>t(f.name));
   if(names.length)add(local('收錄設施','Listed facilities','掲載施設'),names.join(' · '));
   if(row.address){
-    const title=row.historicAddress?locationLabel(row):hasPin(row)?'地址':local('參考地址（非精確定位）','Reference address only','参考住所（位置未確定）');
+    const title=hasPin(row)?locationLabel(row)||'地址':local('參考地址（非精確定位）','Reference address only','参考住所（位置未確定）');
     add(title,row.address);
   }else if(row.city||row.region)add(local('地區','Area','地域'),row.city||row.region);
   if(row.district)add(local('生活圈','District','エリア'),districts[row.district]||row.district);
@@ -121,6 +121,7 @@ export function showDetail(row,onSelect,{focus=false,translate=false}={}){
   if(row.campus)renderCampus(root,node,row.campus);
   else if(row.events)renderHistory(root,node,row.events,local);
   renderFacts(root,row);
+  renderPhotoSources(root,row,node,local);
   detail.hidden=$('back-list').hidden=false;
   root.querySelectorAll('details').forEach((d,i)=>{if(i<expanded.length)d.open=expanded[i];});
   detail.scrollTop=top;

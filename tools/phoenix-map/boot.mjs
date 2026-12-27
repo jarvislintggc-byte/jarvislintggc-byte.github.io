@@ -10,7 +10,7 @@ function localLinks(){
 }
 localLinks();
 document.addEventListener('maplanguage',localLinks);
-import('./app.mjs?v=origins-1').catch(error=>{
+import('./app.mjs?v=photos-1').catch(error=>{
   console.error('Directory unavailable',error);
   document.body.classList.add('directory-failed');
   document.dispatchEvent(new CustomEvent('phoenixmetric',{detail:{event:'directory_error'}}));

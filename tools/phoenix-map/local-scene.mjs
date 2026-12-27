@@ -5,7 +5,8 @@ import {buildRealCity} from './real-city.mjs?v=atlas-2';
 import {project,placePins,displayZ,CASA_SHIFT} from './city-model.mjs?v=islands-5';
 import {CITIES,MOUNTAINS,AIRPORT} from './city-data.mjs';
 import {COLORS,hasPin} from './model.mjs?v=explorer-1';
-import {coLocated} from './catalog.mjs?v=origins-1';
+import {coLocated} from './catalog.mjs?v=photos-1';
+import {locationLabel} from './view-utils.mjs?v=locations-1';
 const casaGrande={id:'casa-grande',name:'卡薩格蘭德',en:'CASA GRANDE',position:[-111.75,32.885]};
 const cities=[...CITIES,casaGrande];
 import {createCityCamera,createFlight,sampleFlight,MODEL_VIEW} from './camera-motion.mjs';
@@ -170,7 +171,7 @@ export class PhoenixScene {
       notes.push(city ? row.city+' · '+local('僅標示城市','City only','都市のみ表示')
         : local('尚無位置資料','Location unavailable','位置情報なし'));
     }
-    if(row.historicAddress)notes.push(local('歷史地址','Historical address','過去の所在地'));
+    if(row.historicAddress||row.addressKind)notes.push(locationLabel(row));
     if(city===casaGrande)notes.push(shiftNote());
     const shared=coLocated(row).length;
     if(shared>1)notes.push(local('同座標 '+shared+' 筆',shared+' at these coordinates','同じ座標に'+shared+'件'));

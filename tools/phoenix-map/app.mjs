@@ -1,8 +1,8 @@
-import {records} from './catalog.mjs?v=origins-1';
+import {records} from './catalog.mjs?v=photos-1';
 import {ExplorerState} from './model.mjs?v=explorer-1';
-import {createSceneController} from './scene-controller.mjs?v=origins-1';
-import {createExplorer} from './explorer-controller.mjs?v=origins-1';
-import {measure} from './view-utils.mjs?v=explorer-1';
+import {createSceneController} from './scene-controller.mjs?v=photos-1';
+import {createExplorer} from './explorer-controller.mjs?v=photos-1';
+import {measure} from './view-utils.mjs?v=locations-1';
 
 const state=new ExplorerState(records);
 const scene=createSceneController(state,{

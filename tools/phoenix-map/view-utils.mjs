@@ -24,6 +24,9 @@ export function reveal(element,offset){
 
 export function locationLabel(row){
   if(row.historicAddress)return local('歷史地址','Historical address','過去の所在地');
+  if(row.addressKind==='registered')return local('登記地址','Registered address','登記住所');
+  if(row.addressKind==='lease')return local('租賃地址','Leased space','賃借物件');
+  if(row.addressKind==='parcel')return local('土地位置','Land parcel','用地');
   if(hasPin(row))return '';
   return row.precision==='city'?local('城市示意','City only','都市のみ'):local('未定位','Unlocated','位置未確認');
 }

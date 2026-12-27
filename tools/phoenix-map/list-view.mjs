@@ -1,7 +1,7 @@
 import {t,local} from './language.mjs?v=explorer-1';
-import {byId} from './catalog.mjs?v=origins-1';
+import {byId} from './catalog.mjs?v=photos-1';
 import {segmentLabel,LAYERS,COLORS,campusDistanceKm,hasPin} from './model.mjs?v=explorer-1';
-import {$,node,locationLabel} from './view-utils.mjs?v=explorer-1';
+import {$,node,locationLabel} from './view-utils.mjs?v=locations-1';
 
 export function createList({select,onPreview}){
   let previewButton;
@@ -20,8 +20,8 @@ export function createList({select,onPreview}){
     $('count').textContent=String(n);
     $('count').setAttribute('aria-hidden','true'); // #result-label announces the same count.
     const positioned=visible.filter(hasPin).length;
-    $('result-label').textContent=local(n+' 筆資料 · '+positioned+' 筆可定位至地址',
-      n+(n===1?' record':' records')+' · '+positioned+' address-level',n+'件 · 住所単位 '+positioned+'件');
+    $('result-label').textContent=local(n+' 筆資料 · '+positioned+' 筆可定位',
+      n+(n===1?' record':' records')+' · '+positioned+' mapped',n+'件 · 地図上の地点 '+positioned+'件');
     if(origin)$('result-label').textContent=local(n+' 處 · 依距台積電園區遠近排列',n+' sites · nearest TSMC first',n+'件 · TSMCに近い順');
     const fragment=document.createDocumentFragment();
     for(const r of visible){

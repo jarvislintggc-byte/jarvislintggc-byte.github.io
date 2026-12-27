@@ -6,14 +6,14 @@ import {connectionsFor,relatedSites} from './relationships.mjs?v=explorer-1';
 export function summarize(rows){
   const ids=new Set(), organizations=new Set();
   const categories=new Map();
-  const precision={address:0,city:0,unknown:0};
+  const precision={address:0,parcel:0,city:0,unknown:0};
   for(const row of rows){
     if(ids.has(row.id))continue;
     ids.add(row.id);
     if(row.companyId)organizations.add(row.companyId);
     const key=row.segment||row.layer;
     categories.set(key,(categories.get(key)||0)+1);
-    const level=hasPin(row)?'address':row.precision==='city'?'city':'unknown';
+    const level=hasPin(row)?(row.addressKind==='parcel'?'parcel':'address'):row.precision==='city'?'city':'unknown';
     precision[level]++;
   }
   return {
@@ -61,6 +61,7 @@ export function renderInsights(root,rows,{local,t}){
   body.setAttribute('aria-label',title);
   const levels={
     address:local('地址定位','Address','住所単位'),
+    parcel:local('土地定位','Parcel','用地'),
     city:local('僅知城市','City only','都市のみ'),
     unknown:local('未定位','Unlocated','位置未確認')
   };

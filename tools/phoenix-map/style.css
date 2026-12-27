@@ -406,6 +406,16 @@ main {
 .detail .site-photos{margin:0 0 10px}
 .site-photos .photo-window{position:relative;width:100%;aspect-ratio:295/180;overflow:hidden;background:#24463b0a}
 .site-photos img{display:block;width:100%;height:100%;object-fit:cover}
+.site-photos .photo-window[data-logo]{background:#fff;aspect-ratio:2.35;border-radius:6px}
+.site-photos .photo-window[data-logo="dark"]{background:#183547}
+.site-photos .photo-window[data-logo="black"]{background:#000}
+.site-photos .photo-window[data-logo="pine"]{background:#172f2e}
+.site-photos [data-logo] img{box-sizing:border-box;object-fit:contain;padding:6% 10%}
+.site-photos [data-logo]:has(button:not([hidden])){aspect-ratio:1.7}
+/* Reserve the full 44px touch target and a gap below the brand mark. */
+.site-photos [data-logo]:has(button:not([hidden])) img{padding-bottom:60px}
+/* The CactiFlower avatar includes a wide, solid border around the flower. */
+.site-photos [data-logo="pine"]:not(:has(button:not([hidden]))) img{padding:0;transform:scale(1.8)}
 .site-photos button,.site-photos .photo-count{position:absolute;color:white;background:rgba(14,32,28,.7);border:0;border-radius:24px}
 .site-photos button{bottom:8px;width:34px;height:34px;font:24px/1 Arial;cursor:pointer;padding:0}
 .site-photos button:first-of-type{left:8px}
@@ -413,9 +423,9 @@ main {
 .site-photos button:focus-visible{outline:2px solid white;outline-offset:2px}
 .site-photos .photo-count{left:50%;transform:translateX(-50%);bottom:13px;padding:3px 9px;font-size:12px;font-variant-numeric:tabular-nums}
 /* Keep navigation clear of signage on panoramic photos. */
-.site-photos .panorama{margin-bottom:42px}
-.site-photos .panorama :is(button,.photo-count){bottom:-39px}
-.site-photos .panorama .photo-count{bottom:-34px}
+.site-photos .panorama{margin-bottom:54px}
+.site-photos .panorama :is(button,.photo-count){bottom:-49px}
+.site-photos .panorama .photo-count{bottom:-39px}
 .site-photos .photo-window.panorama{overflow:visible}
 .site-photos [hidden]{display:none}
 
@@ -424,6 +434,13 @@ main {
 .sidebar .detail h2 a{color:inherit;font:inherit;letter-spacing:inherit;text-decoration:none}
 .sidebar .detail h2 a:hover,.sidebar .detail h2 a:focus-visible{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
 .site-photos .photo-credit{font-size:calc(10px + var(--detail-type-step));opacity:.83;overflow-wrap:anywhere}
+.detail .photo-sources{border-top:1px solid var(--line);padding:18px 0 6px;overflow-wrap:anywhere}
+.detail .photo-sources h3{margin:0 0 12px;font-size:calc(13px + var(--detail-type-step))}
+.detail .photo-sources ol{padding-inline-start:1.8em;margin:0;list-style:decimal-leading-zero;font-size:calc(11px + var(--detail-type-step));line-height:1.8;color:var(--muted)}
+.detail .photo-sources li{padding-inline-start:5px;margin-bottom:14px}
+.detail .photo-sources li::marker{font-variant-numeric:tabular-nums}
+.detail .photo-sources .source-caption{display:block;color:#274a42;margin-bottom:2px}
+.detail .photo-sources a{text-underline-offset:.22em}
 .detail .campus-section .event-date{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:3px 8px;margin-top:1rem}
 .detail .event-date a,.detail .event-repeat{font-size:calc(11px + var(--detail-type-step));letter-spacing:normal;font-weight:500;line-height:1.5;overflow-wrap:anywhere;margin:0}
 .detail .event-date a{text-decoration-thickness:1px;text-underline-offset:2px}

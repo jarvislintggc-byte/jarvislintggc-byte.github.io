@@ -1,8 +1,8 @@
 import {directoryOnly} from './device.mjs?v=atlas-2';
 import {t} from './language.mjs?v=explorer-1';
-import {byId} from './catalog.mjs?v=origins-1';
+import {byId} from './catalog.mjs?v=photos-1';
 import {isCasaQuery} from './model.mjs?v=explorer-1';
-import {$,measure} from './view-utils.mjs?v=explorer-1';
+import {$,measure} from './view-utils.mjs?v=locations-1';
 
 // The directory can run without a WebGL context, including while the renderer restarts.
 export function createSceneController(state,{onPick,onFailure,onModeChange}){
@@ -43,7 +43,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
     document.body.classList.add('map-loading');
     $('map-message').textContent=t('正在準備城市與據點…');
     try{
-      const {PhoenixScene}=await import('./local-scene.mjs?v=origins-1').catch(error=>{moduleFailed=true;throw error;});
+      const {PhoenixScene}=await import('./local-scene.mjs?v=photos-1').catch(error=>{moduleFailed=true;throw error;});
       if(generation!==sceneGeneration)return;
       const instance=loadingScene=new PhoenixScene($('map'),{
         onPick,onInteract:()=>document.body.classList.add('exploring'),

@@ -63,22 +63,23 @@
     },
     "photos": [
       {
+        "file": "identity-co-tsmc.png",
+        "caption": {
+          "zh": "台積電企業標誌",
+          "en": "TSMC logo",
+          "ja": "台湾積体電路製造（TSMC）のロゴ"
+        },
+        "credit": "TSMC",
+        "license": "press",
+        "source": "https://en.wikipedia.org/wiki/File:Tsmc.svg",
+        "logo": "light"
+      },
+      {
         "file": "co-tsmc.jpg",
         "caption": "Fab 21 · 2023",
         "credit": "Hunter Trick (TrickHunter)",
         "license": "CC BY-SA 4.0",
         "source": "231105-1_TSMC_Fab_21_construction.jpg"
-      },
-      {
-        "file": "co-tsmc-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
       }
     ],
     "photoReference": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
@@ -398,15 +399,49 @@
     ],
     "photos": [
       {
-        "file": "co-sunlit-area.jpg",
+        "file": "identity-co-sunlit.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "僑力化工 Sunlit Arizona標誌",
+          "en": "Sunlit Arizona logo",
+          "ja": "Sunlit Arizonaのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Sunlit Arizona",
+        "license": "press",
+        "source": "https://www.sunlitaz.com/",
+        "logo": "light"
+      },
+      {
+        "file": "sunlit-phoenix.webp",
+        "caption": {
+          "zh": "鳳凰城廠房",
+          "en": "Phoenix facility",
+          "ja": "フェニックス工場"
+        },
+        "credit": "Sunlit Arizona",
+        "license": "press",
+        "source": "https://www.sunlitaz.com/location3.htm"
+      },
+      {
+        "file": "sunlit-groundbreaking.jpg",
+        "caption": {
+          "zh": "2022.01 · 鳳凰城動土典禮",
+          "en": "Jan 2022 · Phoenix groundbreaking",
+          "ja": "2022年1月 · フェニックス起工式"
+        },
+        "credit": "AZ Big Media",
+        "license": "press",
+        "source": "https://azbigmedia.com/business/sunlit-chemical-breaks-ground-on-100m-phoenix-facility/"
+      },
+      {
+        "file": "sunlit-opening.jpg",
+        "caption": {
+          "zh": "2024.10 · 新廠開幕剪綵",
+          "en": "Oct 2024 · Factory ribbon cutting",
+          "ja": "2024年10月 · 新工場の開所式"
+        },
+        "credit": "GPEC",
+        "license": "press",
+        "source": "https://www.gpec.org/news/sunlit-chemical-opens-phoenix-facility/"
       }
     ],
     "sources": [
@@ -472,15 +507,40 @@
     ],
     "photos": [
       {
-        "file": "co-chang-chun-area.jpg",
+        "file": "identity-co-chang-chun.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "長春集團 CCP標誌",
+          "en": "Chang Chun Arizona logo",
+          "ja": "Chang Chun Arizonaのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Chang Chun Arizona",
+        "license": "press",
+        "source": "https://www.cc-arizona.com/",
+        "logo": "light"
+      },
+      {
+        "file": "chang-chun-topping.jpg",
+        "caption": {
+          "zh": "Casa Grande 廠上梁典禮",
+          "en": "Casa Grande topping out",
+          "ja": "カサグランデ工場の上棟式"
+        },
+        "credit": "Mortenson",
+        "license": "press",
+        "source": "https://www.mortenson.com/projects/project-discovery-chang-chun-petrochemical-arizona",
+        "ratio": "1024/390"
+      },
+      {
+        "file": "chang-chun-groundbreaking.jpg",
+        "caption": {
+          "zh": "Casa Grande 廠動土典禮",
+          "en": "Casa Grande groundbreaking",
+          "ja": "カサグランデ工場の起工式"
+        },
+        "credit": "Mortenson",
+        "license": "press",
+        "source": "https://www.mortenson.com/projects/project-discovery-chang-chun-petrochemical-arizona",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -516,6 +576,7 @@
       32.873103
     ],
     "precision": "address",
+    "addressKind": "parcel",
     "projectId": "kppc-chemicals-campus",
     "aliases": "Kanto-PPC 關東鑫林 関東化学 關東化學 Kanto Chemical 日本 日商 日系 Japanese Japan",
     "description": {
@@ -562,15 +623,27 @@
     ],
     "photos": [
       {
-        "file": "co-kppc-area.jpg",
+        "file": "identity-co-kppc.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "KPPC 母公司 KANTO-PPC標誌",
+          "en": "Logo of KANTO-PPC, parent of KPPC Advanced Chemicals",
+          "ja": "KPPC Advanced Chemicals の親会社 KANTO-PPC のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "KANTO-PPC",
+        "license": "press",
+        "source": "https://public.destinyhosted.com/casagdocs/2026/CCREG/20260202_2793/9362_Staff_Report_Packet.pdf#page=9",
+        "logo": "light"
+      },
+      {
+        "file": "kppc-groundbreaking.jpg",
+        "caption": {
+          "zh": "2025.12 · Casa Grande 動土典禮",
+          "en": "Dec 2025 · Casa Grande groundbreaking",
+          "ja": "2025年12月 · カサグランデ起工式"
+        },
+        "credit": "GPEC",
+        "license": "press",
+        "source": "https://www.gpec.org/news/press-releases/kppc-advanced-chemicals-breaks-ground-in-casa-grande/"
       }
     ],
     "sources": [
@@ -658,15 +731,27 @@
     ],
     "photos": [
       {
-        "file": "co-lcy-area.jpg",
+        "file": "identity-co-lcy.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "李長榮集團 LCY標誌",
+          "en": "LCY logo",
+          "ja": "LCYのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "LCY",
+        "license": "press",
+        "source": "https://www.lcycic.com/zh",
+        "logo": "dark"
+      },
+      {
+        "file": "co-lcy-site.webp",
+        "caption": {
+          "zh": "2025 · 李長榮半導體材料發表會（台灣）",
+          "en": "2025 · LCY semiconductor materials launch in Taiwan",
+          "ja": "2025年 · 李長榮の半導体材料発表会（台湾）"
+        },
+        "credit": "全能源 EnergyOMNI",
+        "license": "press",
+        "source": "https://www.energy-omni.com/news/article/608Zh6bsw9ZY6QpE"
       }
     ],
     "sources": [
@@ -706,9 +791,13 @@
     "segment": "equipment_automation_process_support",
     "status": "land_acquired_delayed",
     "city": "Casa Grande",
-    "address": "",
-    "position": null,
-    "precision": "city",
+    "address": "W Ash Ave, Casa Grande, AZ (APN 503-48-0160)",
+    "position": [
+      -111.789884,
+      32.873939
+    ],
+    "precision": "address",
+    "addressKind": "parcel",
     "projectId": "topco-service-base",
     "description": {
       "zh": "崇越在 Casa Grande 規劃服務基地，另在 Phoenix 提供設備服務。",
@@ -753,15 +842,22 @@
     ],
     "photos": [
       {
-        "file": "co-topco.jpg",
-        "caption": "Casa Grande · Florence Street",
-        "credit": "Marine 69-71",
-        "license": "CC BY-SA 4.0",
-        "source": "Casa_Grande-Florence_Street.jpg"
+        "file": "identity-topco.png",
+        "caption": {
+          "zh": "崇越科技企業標誌",
+          "en": "Topco Scientific logo",
+          "ja": "崇越科技（Topco Scientific）のロゴ"
+        },
+        "credit": "Topco Scientific",
+        "license": "press",
+        "source": "https://www.topco-global.com/en/about/overview",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%27503480160%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
       "https://public.destinyhosted.com/casagdocs/2026/CCREG/20260202_2793/9362_Staff_Report_Packet.pdf#page=9",
+      "https://www.capitalfutures.com.tw/zh-tw/financial/globalarticle?contentid=c25081800154&category=all",
       "https://www.topco-global.com/archives/127372",
       "https://www.gvm.com.tw/article/111867",
       "https://news.nextapple.com/finance/20260317/C1AE7CCCD2BB95DEE88962174E637D17",
@@ -769,7 +865,16 @@
       "https://www.topco-global.com/en/board-of-directors",
       "https://www.topco-global.com/"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%27503480160%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
+      "note": {
+        "zh": "圖釘標示崇越美國持有的服務基地規劃用地，約 31.25 英畝。鳳凰城設備服務據點另列。",
+        "en": "The pin marks Topco Scientific USA’s 31.25-acre parcel for a proposed service base. Its Phoenix service location has a separate listing.",
+        "ja": "ピンは Topco Scientific USA が保有する約31.25エーカーのサービス拠点計画用地です。フェニックスのサービス拠点は別に掲載しています。"
+      }
+    }
   },
   "co:uis": {
     "companyId": "uis",
@@ -832,15 +937,27 @@
     ],
     "photos": [
       {
-        "file": "co-uis-area.jpg",
+        "file": "identity-co-uis.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "漢唐美國公司 UIS標誌",
+          "en": "United Integrated Services (USA) logo",
+          "ja": "United Integrated Services (USA)のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "United Integrated Services (USA)",
+        "license": "press",
+        "source": "https://www.uisusacorp.com/",
+        "logo": "light"
+      },
+      {
+        "file": "co-uis-site.jpg",
+        "caption": {
+          "zh": "漢唐團隊在鳳凰城台積電園區合影",
+          "en": "UIS leadership at the TSMC campus in Phoenix",
+          "ja": "フェニックスのTSMC構内で撮影した漢唐の経営陣"
+        },
+        "credit": "United Integrated Services (USA)",
+        "license": "press",
+        "source": "https://www.uisusacorp.com/"
       }
     ],
     "sources": [
@@ -867,12 +984,12 @@
     "segment": "fab_engineering_facilities",
     "status": "operating",
     "city": "Phoenix",
-    "address": "",
+    "address": "23040 N 11th Ave, Suite 100, Phoenix, AZ 85027",
     "position": [
       -112.0887718,
       33.6955538
     ],
-    "precision": "city",
+    "precision": "address",
     "aliases": "Marketech International 帆宣系統科技 MICU",
     "description": {
       "zh": "帆宣美國子公司 MICU 承攬高科技廠務工程。美國晶圓廠二、三期工程是分析師預期的營收成長來源。",
@@ -906,21 +1023,36 @@
         "evidence": "secondary"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-marketech.png",
+        "caption": {
+          "zh": "帆宣系統科技企業標誌",
+          "en": "Marketech International logo",
+          "ja": "Marketech Internationalのロゴ"
+        },
+        "credit": "Marketech International",
+        "license": "press",
+        "source": "https://www.micb2b.com/global/overseas/usa/",
+        "logo": "light"
+      }
+    ],
     "sources": [
       "https://www.gpec.org/wp-content/uploads/2023/03/Taiwan-Trade-Profile.pdf#page=11",
-      "https://www.micb2b.com/global/overseas/usa/",
+      "https://www.micb2b.com/global/overseas/usa/?places=7",
+      "https://www.bizprofile.net/az/phoenix/marketech-international-corporation-usa",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?geometry=-112.0887718%2C33.6955538&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE%2CAPN&returnGeometry=false&f=pjson",
       "https://www.chinatimes.com/realtimenews/20260521002098-260410",
       "https://tw.stock.yahoo.com/news/%E5%B8%86%E5%AE%A3q1%E4%BA%AE%E7%9C%BC%E8%B2%A1%E5%A0%B1%E5%87%BA%E7%88%90-%E7%BE%8E%E5%9C%8B%E5%BB%A0%E5%B8%B6%E5%8B%95%E6%88%90%E9%95%B7-%E7%8D%B2%E5%88%A9%E4%B8%8A%E4%BF%AE-034922323.html",
       "https://www.micb2b.com/"
     ],
     "review": {
       "date": "2026-12-27",
-      "source": "https://www.bizprofile.net/az/phoenix/marketech-international-corporation-usa",
+      "source": "https://www.micb2b.com/global/overseas/usa/?places=7",
       "note": {
-        "zh": "公司登記資料列有鳳凰城地址。圖上僅示意城市，工程現場另依各專案而定。",
-        "en": "Company filings list a Phoenix address. The map shows the city only. Worksites vary by project.",
-        "ja": "登記上の所在地はフェニックス。地図には都市のみを示し、施工現場は案件ごとに異なる。"
+        "zh": "圖釘標示帆宣美國子公司 MICU 的鳳凰城辦公室。施工地點依專案而異。",
+        "en": "The pin marks MICU’s Phoenix office. Worksites vary by project.",
+        "ja": "ピンは米国子会社 MICU のフェニックスオフィスを示します。施工場所は案件ごとに異なります。"
       }
     },
     "historyChecked": "2026-12-27"
@@ -989,15 +1121,28 @@
     ],
     "photos": [
       {
-        "file": "co-rayzher-area.jpg",
+        "file": "identity-co-rayzher.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "銳澤 RayZher標誌",
+          "en": "RayZher logo",
+          "ja": "RayZherのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "RayZher",
+        "license": "press",
+        "source": "https://www.rayzher.com/",
+        "logo": "dark"
+      },
+      {
+        "file": "co-rayzher-site.jpg",
+        "caption": {
+          "zh": "銳澤鳳凰城據點開幕剪綵",
+          "en": "Rayzher’s Phoenix ribbon-cutting",
+          "ja": "銳澤フェニックス拠点の開所式"
+        },
+        "credit": "Arizona Commerce Authority",
+        "license": "press",
+        "source": "https://www.linkedin.com/posts/arizona-commerce-authority_grand-opening-rayzher-technology-opens-its-activity-7359364394780143616-fcwK",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -1023,9 +1168,12 @@
     "segment": "fab_engineering_facilities",
     "status": "operating",
     "city": "Phoenix",
-    "address": "",
-    "position": null,
-    "precision": "city",
+    "address": "22601 N 19th Ave, Suite 114, Phoenix, AZ 85027",
+    "position": [
+      -112.098895,
+      33.691845
+    ],
+    "precision": "address",
     "facilities": [
       {
         "id": "ctci-phoenix",
@@ -1065,18 +1213,21 @@
     ],
     "photos": [
       {
-        "file": "co-ctci.jpg",
+        "file": "identity-ctci.png",
         "caption": {
-          "zh": "無塵室示例",
-          "en": "Cleanroom example",
-          "ja": "クリーンルームの例"
+          "zh": "中鼎集團 CTCI 標誌",
+          "en": "CTCI group logo",
+          "ja": "CTCI グループのロゴ"
         },
-        "credit": "NASA Glenn Research Center",
-        "license": "PD",
-        "source": "Clean_room.jpg"
+        "credit": "CTCI",
+        "license": "press",
+        "source": "https://www.ctci.com/www/ctci2022/page.aspx?C=0106&L=EN",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.linkedin.com/company/ctci-americas-inc",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-02-146%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
       "https://www.city-data.com/business-entities/AZ/CTCI-AMERICAS-INC-23170551-AZ.html",
       "https://www.ctci.com/e-newsletter/EN/470/outlook/",
       "https://www.ctci.com/www/ctci2022/page.aspx?C=0106&L=EN",
@@ -1085,7 +1236,16 @@
       "https://www.ctci.com/www/ctci2022/page.aspx?C=0993&JX=24&L=EN",
       "https://www.ctci.com/"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://www.linkedin.com/company/ctci-americas-inc",
+      "note": {
+        "zh": "中鼎美國列出的鳳凰城辦公室位於 114 室，與臺灣銀行代表人辦事處同棟。",
+        "en": "CTCI Americas lists its Phoenix office in Suite 114, in the same building as the Bank of Taiwan representative office.",
+        "ja": "CTCI Americas のフェニックス事務所は、台湾銀行の駐在員事務所と同じビルの114号室です。"
+      }
+    }
   },
   "co:jing-he": {
     "companyId": "jing-he",
@@ -1103,12 +1263,16 @@
     "status": "unconfirmed",
     "city": "Casa Grande",
     "address": {
-      "zh": "Barnes Farms 工業區，Peters Rd 與 Burris Rd 西南側, Casa Grande, AZ",
-      "en": "Barnes Farms Industrial Area, southwest of Peters Rd and Burris Rd, Casa Grande, AZ",
-      "ja": "バーンズ・ファームズ工業地帯、ピーターズ・ロードとブリス・ロードの南西、カサグランデ、アリゾナ州"
+      "zh": "Barnes Farms 工業區，W Peters Rd 以南，Casa Grande, AZ（地號 503-56-001B）",
+      "en": "Barnes Farms, south of W Peters Rd, Casa Grande, AZ (APN 503-56-001B)",
+      "ja": "Barnes Farms 工業地区、W Peters Rd 南側、Casa Grande, AZ（地番 503-56-001B）"
     },
-    "position": null,
-    "precision": "city",
+    "position": [
+      -111.793834,
+      32.863796
+    ],
+    "precision": "address",
+    "addressKind": "parcel",
     "projectId": "jing-he-plant",
     "description": {
       "zh": "京和科技於 2022 年宣布在亞利桑那州設廠，並在 Casa Grande 購地，規劃生產電子級特殊氣體與晶圓清洗液。",
@@ -1135,18 +1299,22 @@
     ],
     "photos": [
       {
-        "file": "co-jing-he.jpg",
+        "file": "identity-jing-he.png",
         "caption": {
-          "zh": "製程材料示例 · 矽晶圓",
-          "en": "Material example · Silicon wafer",
-          "ja": "材料の例 · シリコンウェハ"
+          "zh": "母公司京和科技（JHGASES）標誌",
+          "en": "Logo of parent company Jing He Science (JHGASES)",
+          "ja": "親会社の京和科技（JHGASES）のロゴ"
         },
-        "credit": "Peellden",
-        "license": "CC BY-SA 3.0",
-        "source": "12-inch_silicon_wafer.jpg"
+        "credit": "Jing He Science",
+        "license": "press",
+        "source": "https://www.jhgases.com.tw/en/new-company-logo-announcement/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.jhgases.com.tw/en/jing-he-science-co-ltd-announces-a-new-investment-in-arizona-usa-and-establishes-a-subsidiary-jing-he-science-arizona-inc/",
+      "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%2750356001B%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
+      "https://landadvisors.com/news/jing-he-science-arizona-purchases-20-acres-in-casa-grande/",
       "https://azbex.com/planning-development/industrial-gas-company-planning-casa-grande-facility/",
       "https://www.jhgases.com.tw/en/"
     ],
@@ -1154,9 +1322,9 @@
       "date": "2026-12-27",
       "source": "https://www.jhgases.com.tw/en/jing-he-science-co-ltd-announces-a-new-investment-in-arizona-usa-and-establishes-a-subsidiary-jing-he-science-arizona-inc/",
       "note": {
-        "zh": "公司原定 2024 年底量產。2022 年的公告無法確認目前是否已投產或暫緩。",
-        "en": "The company originally targeted late 2024 for volume production. Its 2022 announcement does not establish whether production began or the project was put on hold.",
-        "ja": "当初の量産開始目標は2024年末。2022年の発表だけでは、量産開始や計画の保留は確認できない。"
+        "zh": "地號 503-56-001B 登記在京和亞利桑那子公司名下，約 20.17 英畝。公司原訂 2024 年底量產，目前未確認投產。",
+        "en": "The pin marks Jing He Science Arizona’s 20.17-acre parcel. The company originally targeted production by late 2024. The start of production remains unconfirmed.",
+        "ja": "ピンは京和のアリゾナ州子会社が所有する約20.17エーカーの土地です。2024年末の量産開始を目指していましたが、稼働開始は未確認です。"
       }
     },
     "historyChecked": "2026-12-27"
@@ -1176,12 +1344,13 @@
     "segment": "fab_engineering_facilities",
     "status": "operating",
     "city": "Phoenix",
-    "address": "",
+    "address": "26339 N 20th Ave, Phoenix, AZ 85085",
     "position": [
-      -112.201,
-      33.628
+      -112.103049,
+      33.723838
     ],
-    "precision": "city",
+    "precision": "address",
+    "addressKind": "registered",
     "description": {
       "zh": "垚鋐為晶圓廠整合氣體和化學管路，並安裝製程設備。",
       "en": "YAHO installs fab gas lines, chemical piping and process equipment.",
@@ -1215,19 +1384,35 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-yaho.png",
+        "caption": {
+          "zh": "垚鋐系統科技（原垚鋐開發）企業標誌",
+          "en": "YAHO System Technology logo",
+          "ja": "垚鋐系統科技（YAHO System Technology）のロゴ"
+        },
+        "credit": "YAHO System Technology",
+        "license": "press",
+        "source": "https://www.zcstcl.com/",
+        "logo": "light"
+      }
+    ],
     "sources": [
+      "https://www.bizprofile.net/az/phoenix/yaho-system-technology-inc",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27210-04-643%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
+      "https://static.bizprofile.net/az/6/9/7/8/6/5/6978658.pdf",
       "https://www.semi.org/en/resources/member-directory/yaho-system-technology-co-ltd",
       "https://www.buildzoom.com/contractor/yaho-system-technology-inc",
       "https://importkey.com/i/yaho-system-technology-co-ltd"
     ],
     "review": {
       "date": "2026-12-27",
-      "source": "https://static.bizprofile.net/az/6/9/7/8/6/5/6978658.pdf",
+      "source": "https://www.bizprofile.net/az/phoenix/yaho-system-technology-inc",
       "note": {
-        "zh": "依 2025 年州申報的主事務所示意鳳凰城。2023 年申請文件另列 Scottsdale，兩者均無法確認客戶工程現場。",
-        "en": "Phoenix reflects the principal office in the 2025 state filing. The 2023 application listed Scottsdale. Neither document identifies a client project site.",
-        "ja": "2025年の州への届出に基づき、主たる事務所のあるフェニックスを示しています。2023年の申請書にはスコッツデールと記載されています。いずれも顧客の工事現場を特定する資料ではありません。"
+        "zh": "YAHO 在州年報登記的營業地址位於住宅用地。僅供核對公司登記，請勿前往洽公。",
+        "en": "YAHO’s Arizona filing lists a residential property as its business address. For registration reference only. No visitor access is indicated.",
+        "ja": "州の年次報告書に記載された営業住所は住宅用地です。登記情報の確認用ですので、訪問はお控えください。"
       }
     },
     "historyChecked": "2026-12-27"
@@ -1287,15 +1472,27 @@
     ],
     "photos": [
       {
-        "file": "co-cica-huntek-area.jpg",
+        "file": "identity-co-cica-huntek.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "矽科宏晟標誌",
+          "en": "Cica-Huntek logo",
+          "ja": "Cica-Huntekのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Cica-Huntek",
+        "license": "press",
+        "source": "https://www.cicahuntek.com.tw/en/index",
+        "logo": "light"
+      },
+      {
+        "file": "co-cica-huntek-site.jpg",
+        "caption": {
+          "zh": "矽科宏晟購置的鳳凰城廠辦外觀",
+          "en": "Phoenix facility acquired by Cica-Huntek",
+          "ja": "矽科宏晟が取得したフェニックスの事業所"
+        },
+        "credit": "Arizona Digital Free Press",
+        "license": "press",
+        "source": "https://arizonadigitalfreepress.com/cushman-wakefield-brokers-8-06-million-phoenix-industrial-purchase-for-cica-huntek/"
       }
     ],
     "sources": [
@@ -1359,15 +1556,27 @@
     ],
     "photos": [
       {
-        "file": "co-gudeng-area.jpg",
+        "file": "identity-co-gudeng.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "家登精密標誌",
+          "en": "Gudeng Precision logo",
+          "ja": "Gudeng Precisionのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Gudeng Precision",
+        "license": "press",
+        "source": "https://www.gudeng.com/",
+        "logo": "light"
+      },
+      {
+        "file": "gudeng-glendale.jpg",
+        "caption": {
+          "zh": "Glendale 廠外招牌",
+          "en": "Glendale facility signage",
+          "ja": "グレンデール工場の看板"
+        },
+        "credit": "GPEC",
+        "license": "press",
+        "source": "https://www.gpec.org/news/press-releases/gudeng-opens-flagship-us-manufacturing-facility-glendale/"
       }
     ],
     "sources": [
@@ -1395,12 +1604,13 @@
     "segment": "fab_engineering_facilities",
     "status": "operating",
     "city": "Phoenix",
-    "address": "",
+    "address": "23910 N 19th Ave, Suite 58, Phoenix, AZ 85085",
     "position": [
-      -112.1000486,
-      33.70281
+      -112.102421,
+      33.702943
     ],
-    "precision": "city",
+    "precision": "address",
+    "addressKind": "registered",
     "description": {
       "zh": "兆聯透過美國子公司 MUAQUA Engineering 提供超純水與廢水回收工程服務。",
       "en": "Mega Union provides ultrapure water and wastewater recovery services through MUAQUA Engineering.",
@@ -1465,33 +1675,38 @@
     ],
     "photos": [
       {
-        "file": "co-mega-union.jpg",
+        "file": "identity-mega-union.png",
         "caption": {
-          "zh": "水處理示例 · 逆滲透",
-          "en": "Water treatment example · RO",
-          "ja": "水処理の例 · 逆浸透"
+          "zh": "兆聯實業企業標誌",
+          "en": "Mega Union logo",
+          "ja": "Mega Unionのロゴ"
         },
-        "credit": "Watercareservice",
-        "license": "CC BY-SA 4.0",
-        "source": "RO_Plant.jpg"
+        "credit": "Mega Union",
+        "license": "press",
+        "source": "https://www.megaunion-tw.com/en/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.bizprofile.net/az/phoenix/muaqua-engineering-inc",
+      "https://static.bizprofile.net/az/6/9/5/2/9/5/6952958.pdf",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27210-05-011%27&outFields=APN%2CADDRESS%2CCITY&outSR=4326&f=pjson",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27210-07-178%27&outFields=APN%2CADDRESS%2CCITY%2COWNER%2CASSESSOR_LOT_AREA&outSR=4326&f=pjson",
+      "https://www.orionprop.com/topfive/taiwan-based-firms-acquire-land-at-mack-innovation-park-amid-tsmc-buildout/",
       "https://www.megaunion-tw.com/en/about/global",
       "https://www.megaunion-tw.com/en/about/team",
       "https://www.megaunion-tw.com/upload/2026_04_15/5_20260415175238h6igfaN9X0.pdf",
       "https://www.buildzoom.com/contractor/muaqua-engineering-inc-phoenix-az",
       "https://udn.com/news/story/7252/9593922",
-      "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=23910%20N%2019th%20Ave%2C%20Phoenix%2C%20AZ%2085085&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
       "https://www.megaunion-tw.com/en/"
     ],
     "review": {
       "date": "2026-12-27",
       "source": "https://www.bizprofile.net/az/phoenix/muaqua-engineering-inc",
       "note": {
-        "zh": "MUAQUA 的公司登記與代理人地址均在鳳凰城。這些地址無法確認客戶工程現場的位置。",
-        "en": "MUAQUA’s principal and registered agent addresses are in Phoenix. Neither identifies a client worksite.",
-        "ja": "MUAQUAの登記上の主たる住所と登録代理人の住所はともにフェニックス。顧客の施工現場は特定できない。"
+        "zh": "圖釘標示兆聯美國子公司 MUAQUA 的登記營業地址。另購的鹿谷用地（地號 210-07-178）與此處分開。",
+        "en": "The pin marks MUAQUA Engineering’s registered business address. Its separate Deer Valley land purchase is parcel 210-07-178.",
+        "ja": "ピンは米国子会社 MUAQUA の登記上の営業住所です。別途購入したディアバレーの土地は地番 210-07-178 です。"
       }
     },
     "historyChecked": "2026-12-27"
@@ -1511,12 +1726,13 @@
     "segment": "fab_engineering_facilities",
     "status": "opened",
     "city": "Phoenix",
-    "address": "",
+    "address": "23275 N 19th Ave, Building G, Phoenix, AZ 85027",
     "position": [
-      -112.1071873,
-      33.7004506
+      -112.099377,
+      33.696534
     ],
-    "precision": "city",
+    "precision": "address",
+    "addressKind": "registered",
     "description": {
       "zh": "洋基工程在亞利桑那州拓展無塵室與機電工程業務。",
       "en": "Yankey is expanding its cleanroom and building systems business in Arizona.",
@@ -1550,21 +1766,37 @@
         "support": "https://static.bizprofile.net/az/7/1/4/5/9/7/7145979.pdf#page=1"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-yankey.png",
+        "caption": {
+          "zh": "洋基工程企業標誌",
+          "en": "Yankey Engineering logo",
+          "ja": "洋基工程（Yankey Engineering）のロゴ"
+        },
+        "credit": "Yankey Engineering",
+        "license": "press",
+        "source": "https://www.yankey.com/english/",
+        "logo": "light"
+      }
+    ],
     "sources": [
+      "https://www.bizprofile.net/az/phoenix/yankey-engineering-usa-inc",
+      "https://static.bizprofile.net/az/7/1/4/5/9/7/7145979.pdf",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27209-02-472%27&outFields=APN%2CADDRESS%2CCITY&outSR=4326&f=pjson",
+      "https://money.udn.com/money/story/5612/9954220",
       "https://www.yankey.com/english/about/about-us/",
       "https://www.yankey.com/english/investment/38/1-1E/",
       "https://tw.stock.yahoo.com/news/%E6%B4%8B%E5%9F%BA%E5%B7%A5%E7%A8%8B%E6%B5%B7%E5%A4%96%E5%B8%83%E5%B1%80-%E6%B3%B0-%E9%A6%AC%E4%BB%8A%E5%B9%B4%E5%8B%95%E8%83%BD%E6%8B%89%E5%8D%87-040600281.html",
-      "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=2222%20W%20Pinnacle%20Peak%20Rd%2C%20Phoenix%2C%20AZ%2085027&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
       "https://www.yankey.com/english/"
     ],
     "review": {
       "date": "2026-12-27",
-      "source": "https://money.udn.com/money/story/5612/9954220",
+      "source": "https://www.bizprofile.net/az/phoenix/yankey-engineering-usa-inc",
       "note": {
-        "zh": "報導提及洋基在亞利桑那州設點，未列辦公室門牌。鳳凰城僅供區域參考。",
-        "en": "The report identifies a presence in Arizona without giving an office address. Phoenix is shown for regional context only.",
-        "ja": "報道ではアリゾナ州への進出に触れているが、事務所の番地は記載されていない。フェニックスは地域の目安。"
+        "zh": "採用 2026 年 9 月州登記彙整資料的營業及通訊地址。2025 年變更文件列的是先前的 Pinnacle Peak Road 地址。",
+        "en": "The September 2026 registry extract lists Building G for business and mail. The December 2025 filing listed the earlier Pinnacle Peak Road address.",
+        "ja": "2026年9月時点の州登記データに記載された営業・郵送先はG棟です。2025年12月の届出には旧住所の Pinnacle Peak Road が記載されています。"
       }
     },
     "historyChecked": "2026-12-27"
@@ -1614,26 +1846,36 @@
     ],
     "photos": [
       {
-        "file": "co-ase.jpg",
+        "file": "identity-ase.png",
         "caption": {
-          "zh": "接合線示例",
-          "en": "Bond wire example",
-          "ja": "ボンディングワイヤの例"
+          "zh": "日月光投控企業標誌",
+          "en": "ASE Holdings logo",
+          "ja": "ASE Holdingsのロゴ"
         },
-        "credit": "Ashkananisi7",
-        "license": "CC BY-SA 4.0",
-        "source": "The_bonding_wire_of_a_typical_chip..jpg"
+        "credit": "ASE Holdings",
+        "license": "press",
+        "source": "https://www.aseglobal.com/about/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.cna.com.tw/news/afe/202609140202.aspx",
       "https://finance.ettoday.net/news/3188839",
       "https://www.spilglobal.com/About/Locations",
       "https://www.aseglobal.com/en/pdf/2024-aseh-csr-integrity-accountability.pdf",
       "https://www.zoominfo.com/c/siliconware-usa-inc/1192268197",
-      "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1553%20W%20Todd%20Dr%2C%20Tempe%2C%20AZ%2085283&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
       "https://www.aseglobal.com/"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://www.cna.com.tw/news/afe/202609140202.aspx",
+      "note": {
+        "zh": "矽品的亞利桑那州封測投資仍在評估，未公布選址。既有的業務據點無法確認新廠位置。",
+        "en": "SPIL has not disclosed a site for the Arizona packaging and testing proposal. Existing sales offices do not establish a plant location.",
+        "ja": "アリゾナ州で検討中の矽品の後工程事業は立地が未公表です。既存の営業拠点から工場の所在地は判断できません。"
+      }
+    }
   },
   "co:allied-supreme": {
     "companyId": "allied-supreme",
@@ -1688,15 +1930,27 @@
     ],
     "photos": [
       {
-        "file": "co-allied-supreme-area.jpg",
+        "file": "identity-co-allied-supreme.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "上品綜合工業 ASC標誌",
+          "en": "Allied Supreme logo",
+          "ja": "Allied Supremeのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Allied Supreme",
+        "license": "press",
+        "source": "https://www.alliedsupreme.com/tw/",
+        "logo": "light"
+      },
+      {
+        "file": "co-allied-supreme-site.jpg",
+        "caption": {
+          "zh": "上品 · 2025 鳳凰城 SEMICON West 展位",
+          "en": "Allied Supreme at SEMICON West 2025, Phoenix",
+          "ja": "上品 · フェニックスの SEMICON West 2025 展示ブース"
+        },
+        "credit": "KingOne Design",
+        "license": "press",
+        "source": "https://www.kingone-design.com/work/semiconwest2025"
       }
     ],
     "sources": [
@@ -1764,15 +2018,16 @@
     ],
     "photos": [
       {
-        "file": "co-wan-hai-lines-area.jpg",
+        "file": "identity-wan-hai-lines.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "萬海航運企業標誌",
+          "en": "Wan Hai Lines logo",
+          "ja": "Wan Hai Linesのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Wan Hai Lines",
+        "license": "press",
+        "source": "https://www.ttsb.gov.tw/media/4324/05-%E8%90%AC%E6%B5%B7%E8%88%AA%E9%81%8B-2020%E8%88%B9%E8%88%B6%E8%88%AA%E8%A1%8C%E8%B3%87%E6%96%99%E7%B4%80%E9%8C%84%E5%99%A8.pdf#page=1",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -1883,22 +2138,34 @@
     ],
     "photos": [
       {
+        "file": "identity-co-intel-ocotillo.png",
+        "caption": {
+          "zh": "英特爾標誌",
+          "en": "Intel logo",
+          "ja": "Intelのロゴ"
+        },
+        "credit": "Intel",
+        "license": "press",
+        "source": "https://www.intel.com/content/www/us/en/corporate-responsibility/intel-in-arizona.html",
+        "logo": "light"
+      },
+      {
+        "file": "intel-fab52.jpg",
+        "caption": {
+          "zh": "Fab 52 無塵室設備",
+          "en": "Fab 52 cleanroom equipment",
+          "ja": "Fab 52 クリーンルームの設備"
+        },
+        "credit": "Intel",
+        "license": "press",
+        "source": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+      },
+      {
         "file": "co-intel-ocotillo.jpg",
         "caption": "Fab 12 / 22 / 32 · 2007",
         "credit": "neepster",
         "license": "CC BY-SA 2.0",
         "source": "Intel_Fab_12%2C_Fab_22%2C_Fab_32.jpg"
-      },
-      {
-        "file": "co-intel-ocotillo-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
       }
     ],
     "sources": [
@@ -1921,9 +2188,12 @@
     "segment": "manufacturing_packaging",
     "status": "construction",
     "city": "Peoria",
-    "address": "Peoria Innovation Core, Peoria, AZ",
-    "position": null,
-    "precision": "city",
+    "address": "9303 W Amkor Way, Peoria, AZ 85383",
+    "position": [
+      -112.258681,
+      33.772617
+    ],
+    "precision": "address",
     "projectId": "amkor-packaging-campus",
     "description": {
       "zh": "安靠在 Peoria 興建先進封裝與測試園區，規劃涵蓋晶圓凸塊製作、探針測試、組裝及成品測試，銜接晶圓製造與出貨。",
@@ -1958,17 +2228,45 @@
     ],
     "photos": [
       {
-        "file": "co-amkor-peoria.jpg",
-        "caption": "Old Town Peoria",
-        "credit": "Marine 69-71 (Tony the Marine)",
-        "license": "CC BY-SA 3.0",
-        "source": "Peoria-Old_Town_Peoria.jpg"
+        "file": "identity-co-amkor-peoria.png",
+        "caption": {
+          "zh": "安靠科技標誌",
+          "en": "Amkor Technology logo",
+          "ja": "Amkor Technologyのロゴ"
+        },
+        "credit": "Amkor Technology",
+        "license": "press",
+        "source": "https://amkor.com/",
+        "logo": "light"
+      },
+      {
+        "file": "amkor-groundbreaking.png",
+        "caption": {
+          "zh": "2025.10 · Peoria 封測廠動土",
+          "en": "Oct 2025 · Peoria groundbreaking",
+          "ja": "2025年10月 · ピオリア後工程工場の起工式"
+        },
+        "credit": "Amkor",
+        "license": "press",
+        "source": "https://amkor.com/blog/amkor-semiconductor-packaging-facility-peoria-arizona/",
+        "ratio": "1024/394"
       }
     ],
     "sources": [
-      "https://peoriaaz.novusagenda.com/agendapublic/DisplayAgendaPDF.ashx"
+      "https://resources.finalsite.net/images/v1794246333/dvusdorg/gl8h73muz8xutjbqhl3z/RegularGoverningBoardMeeting-Nov102026-Agenda-Pdf_1.pdf#page=12",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27201-02-020%27&outFields=APN%2CADDRESS%2CCITY%2COWNER%2CASSESSOR_LOT_AREA&outSR=4326&f=pjson",
+      "https://amkor.com/blog/amkor-announces-new-site-for-u-s-semiconductor-facility/"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://resources.finalsite.net/images/v1794246333/dvusdorg/gl8h73muz8xutjbqhl3z/RegularGoverningBoardMeeting-Nov102026-Agenda-Pdf_1.pdf#page=12",
+      "note": {
+        "zh": "圖釘標示安靠 Peoria 園區原址，地號 201-02-020。擴建用地與原址相鄰。",
+        "en": "The pin marks the original Peoria campus parcel, APN 201-02-020. The expansion site is next to it.",
+        "ja": "ピンはピオリアの当初の敷地（地番 201-02-020）を示します。拡張用地はその隣です。"
+      }
+    }
   },
   "anchor:0": {
     "companyId": "lee-lee",
@@ -2013,15 +2311,28 @@
     ],
     "photos": [
       {
-        "file": "anchor-0-area.jpg",
+        "file": "identity-anchor-0.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Lee Lee 國際超市標誌",
+          "en": "Lee Lee International Supermarkets logo",
+          "ja": "Lee Lee International Supermarketsのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Lee Lee International Supermarkets",
+        "license": "press",
+        "source": "https://leeleesupermarket.com/stores/",
+        "logo": "light"
+      },
+      {
+        "file": "lee-lee-chandler.jpg",
+        "caption": {
+          "zh": "Chandler 店外觀",
+          "en": "Chandler storefront",
+          "ja": "チャンドラー店外観"
+        },
+        "credit": "Lee Lee",
+        "license": "press",
+        "source": "https://leeleesupermarket.com/stores/",
+        "ratio": "1200/497"
       }
     ],
     "sources": [
@@ -2085,15 +2396,27 @@
     ],
     "photos": [
       {
-        "file": "anchor-1-area.jpg",
+        "file": "identity-anchor-1.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "大華超級市場標誌",
+          "en": "99 Ranch Market logo",
+          "ja": "99 Ranch Marketのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "99 Ranch Market",
+        "license": "press",
+        "source": "https://www.99ranch.com/stores/promotions/1053",
+        "logo": "light"
+      },
+      {
+        "file": "99-ranch-chandler.jpg",
+        "caption": {
+          "zh": "Chandler 店剪綵",
+          "en": "Chandler ribbon cutting",
+          "ja": "チャンドラー店の開店式"
+        },
+        "credit": "City of Chandler",
+        "license": "press",
+        "source": "https://www.chandleraz.gov/blog/top-2021-business-news-announcements-chandler"
       }
     ],
     "sources": [
@@ -2151,15 +2474,27 @@
     ],
     "photos": [
       {
-        "file": "anchor-2-area.jpg",
+        "file": "identity-anchor-2.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Mekong Plaza 營運公司 Mekong Property LLC 的標誌",
+          "en": "Logo of Mekong Property LLC, the operator of Mekong Plaza",
+          "ja": "Mekong Plazaを運営するMekong Property LLCのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Mekong Property LLC",
+        "license": "press",
+        "source": "https://mekongplaza.com/mekong-property-llc",
+        "logo": "light"
+      },
+      {
+        "file": "mekong-mesa.jpg",
+        "caption": {
+          "zh": "Mesa 超市入口",
+          "en": "Mesa supermarket entrance",
+          "ja": "メサ店入口"
+        },
+        "credit": "Mekong Plaza",
+        "license": "press",
+        "source": "https://mekongplaza.com/"
       }
     ],
     "sources": [
@@ -2209,15 +2544,28 @@
     ],
     "photos": [
       {
-        "file": "anchor-3-area.jpg",
+        "file": "identity-anchor-3.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "H Mart 標誌",
+          "en": "H Mart logo",
+          "ja": "H Martのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "H Mart",
+        "license": "press",
+        "source": "https://www.hmart.com/",
+        "logo": "light"
+      },
+      {
+        "file": "anchor-3-site.jpg",
+        "caption": {
+          "zh": "Mesa 的 H Mart 外觀",
+          "en": "H Mart in Mesa",
+          "ja": "メサのH Mart外観"
+        },
+        "credit": "亞省時報",
+        "license": "press",
+        "source": "https://www.azchinesenews1.com/static/content/YLSN/2024-12-03/1313751532362174464.html",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -2267,15 +2615,27 @@
     ],
     "photos": [
       {
-        "file": "anchor-4-area.jpg",
+        "file": "identity-anchor-4.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Asiana Market Mesa 店方 2017 年遷址公告標誌",
+          "en": "Asiana Market Mesa logo from its 2017 relocation notice",
+          "ja": "Asiana Market Mesaの2017年移転告知に掲載されたロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Asiana Market Mesa · The Arizona Vietnamese Community",
+        "license": "press",
+        "source": "https://www.cdvnaz.org/asiana/",
+        "logo": "light"
+      },
+      {
+        "file": "anchor-4-site.jpg",
+        "caption": {
+          "zh": "Mesa 亞洲街區的 Asiana Market",
+          "en": "Asiana Market in Mesa’s Asian District",
+          "ja": "メサのアジア地区にあるAsiana Market"
+        },
+        "credit": "KJZZ",
+        "license": "press",
+        "source": "https://www.kjzz.org/2019-09-25/content-1192316-have-you-visited-mesas-asian-district-city-wants-your-input"
       }
     ],
     "sources": [
@@ -2329,15 +2689,15 @@
     ],
     "photos": [
       {
-        "file": "anchor-5-area.jpg",
+        "file": "anchor-5-site.jpg",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Mesa 的 Korea Mart 歇業前入口",
+          "en": "Former Korea Mart entrance in Mesa",
+          "ja": "メサの旧Korea Martの入口"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Mouth by Southwest",
+        "license": "press",
+        "source": "https://mouthbysouthwest.com/2021/04/28/korea-mart-in-west-mesa-is-closing-after-4-years-cites-too-much-competition/"
       }
     ],
     "sources": [
@@ -2393,15 +2753,27 @@
     ],
     "photos": [
       {
-        "file": "anchor-6-area.jpg",
+        "file": "identity-anchor-6.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "坦佩 Fujiya Market 標誌",
+          "en": "Fujiya Market logo",
+          "ja": "Fujiya Marketのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Fujiya Market",
+        "license": "press",
+        "source": "https://fujiyamarket.com/",
+        "logo": "light"
+      },
+      {
+        "file": "anchor-6-site.jpg",
+        "caption": {
+          "zh": "Tempe 的 Fujiya Market 店內",
+          "en": "Inside Fujiya Market in Tempe",
+          "ja": "テンピのFujiya Market店内"
+        },
+        "credit": "Nextdoor",
+        "license": "press",
+        "source": "https://nextdoor.com/pages/fujiya-market-tempe-az-1/"
       }
     ],
     "sources": [
@@ -2451,15 +2823,27 @@
     ],
     "photos": [
       {
-        "file": "anchor-7-area.jpg",
+        "file": "identity-anchor-7.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Lams Market 標誌",
+          "en": "Lams Market logo",
+          "ja": "Lams Marketのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Lams Market",
+        "license": "press",
+        "source": "https://www.lamsmarket.com/",
+        "logo": "light"
+      },
+      {
+        "file": "anchor-7-site.jpg",
+        "caption": {
+          "zh": "鳳凰城 Camelback Road 的 Lams Market 店面",
+          "en": "Lams Market on Camelback Road in Phoenix",
+          "ja": "フェニックスのキャメルバック通りにあるLams Market"
+        },
+        "credit": "Loc8NearMe",
+        "license": "press",
+        "source": "https://www.loc8nearme.com/arizona/phoenix/lams-market/2399927/"
       }
     ],
     "sources": [
@@ -2511,15 +2895,15 @@
     ],
     "photos": [
       {
-        "file": "anchor-8-area.jpg",
+        "file": "anchor-8-site.jpg",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鳳凰城 New Tokyo Food Market 店面",
+          "en": "New Tokyo Food Market in Phoenix",
+          "ja": "フェニックスのNew Tokyo Food Market外観"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "ほんわかライフ（Ameba）",
+        "license": "press",
+        "source": "https://ameblo.jp/funfunthingfamily/entry-12854521072.html"
       }
     ],
     "sources": [
@@ -2573,15 +2957,16 @@
     ],
     "photos": [
       {
-        "file": "anchor-9-area.jpg",
+        "file": "anchor-9-site.jpg",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鳳凰城 Seoul Market 外觀",
+          "en": "Seoul Market storefront in Phoenix",
+          "ja": "フェニックスのSeoul Market外観"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Yahoo Local",
+        "license": "press",
+        "source": "https://local.yahoo.com/info-20021831-seoul-market-phoenix/",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -2645,26 +3030,16 @@
     ],
     "photos": [
       {
-        "file": "anchor-10.jpg",
+        "file": "identity-haidilao.png",
         "caption": {
-          "zh": "海底撈餐點示例",
-          "en": "Haidilao menu example",
-          "ja": "海底撈の料理例"
+          "zh": "海底撈品牌標誌",
+          "en": "Haidilao logo",
+          "ja": "海底撈のロゴ"
         },
-        "credit": "Hollyhe888",
-        "license": "CC BY-SA 4.0",
-        "source": "Hai_Di_Lao_Hot_Pot_Food.jpg"
-      },
-      {
-        "file": "anchor-10-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Haidilao",
+        "license": "press",
+        "source": "https://www.haidilao-inc.com/us/serve/storeSearch",
+        "logo": "light"
       }
     ],
     "photoReference": "https://www.nextweeklyaz.com/post/mesa市湄公河廣場（mekong-plaza）擴建盛大剪綵，新增12家商戶創造近200個就業機會",
@@ -2730,26 +3105,28 @@
     ],
     "photos": [
       {
-        "file": "brand-0.jpg",
+        "file": "identity-brand-0.png",
         "caption": {
-          "zh": "85°C 冰咖啡示例",
-          "en": "85°C iced coffee example",
-          "ja": "85°Cのアイスコーヒー例"
+          "zh": "85°C 烘焙咖啡品牌標誌",
+          "en": "85°C Bakery Cafe logo",
+          "ja": "85°C Bakery Cafeのロゴ"
         },
-        "credit": "Solomon203",
-        "license": "CC BY-SA 4.0",
-        "source": "A_small_cup_of_ice_coffee_from_85C_Bakery_Cafe_20151120.jpg"
+        "credit": "85°C Bakery Cafe / Google Play",
+        "license": "press",
+        "source": "https://play.google.com/store/apps/details?id=com.wishmobile.cafe85en",
+        "logo": "light"
       },
       {
-        "file": "brand-0-area.jpg",
+        "file": "85c-chandler.jpg",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "2022.12 · Chandler 首店剪綵",
+          "en": "Dec 2022 · Chandler ribbon cutting",
+          "ja": "2022年12月 · チャンドラー店開店式"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "85°C Bakery Cafe",
+        "license": "press",
+        "source": "https://www.85cbakerycafe.com/about/",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -2815,15 +3192,27 @@
     ],
     "photos": [
       {
-        "file": "brand-1-area.jpg",
+        "file": "identity-brand-0.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "85°C 烘焙咖啡品牌標誌",
+          "en": "85°C Bakery Cafe logo",
+          "ja": "85°C Bakery Cafeのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "85°C Bakery Cafe / Google Play",
+        "license": "press",
+        "source": "https://play.google.com/store/apps/details?id=com.wishmobile.cafe85en",
+        "logo": "light"
+      },
+      {
+        "file": "85c-glendale.jpg",
+        "caption": {
+          "zh": "2025.02 · Glendale 分店團隊",
+          "en": "Feb 2025 · Glendale team",
+          "ja": "2025年2月 · グレンデール店スタッフ"
+        },
+        "credit": "85°C Bakery Cafe",
+        "license": "press",
+        "source": "https://www.85cbakerycafe.com/about/"
       }
     ],
     "sources": [
@@ -2879,15 +3268,28 @@
     ],
     "photos": [
       {
-        "file": "brand-2-area.jpg",
+        "file": "identity-brand-0.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "85°C 烘焙咖啡品牌標誌",
+          "en": "85°C Bakery Cafe logo",
+          "ja": "85°C Bakery Cafeのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "85°C Bakery Cafe / Google Play",
+        "license": "press",
+        "source": "https://play.google.com/store/apps/details?id=com.wishmobile.cafe85en",
+        "logo": "light"
+      },
+      {
+        "file": "brand-2-site.jpg",
+        "caption": {
+          "zh": "85°C 烘焙咖啡 Avondale 店入口",
+          "en": "85°C Bakery Cafe entrance in Avondale",
+          "ja": "85°C Bakery Cafeアボンデール店の入口"
+        },
+        "credit": "ABC15 Arizona",
+        "license": "press",
+        "source": "https://www.abc15.com/entertainment/events/85-c-bakery-cafe-announces-avondale-grand-opening-dates-other-details-of-new-west-valley-location",
+        "ratio": "1200/630"
       }
     ],
     "sources": [
@@ -2943,26 +3345,16 @@
     ],
     "photos": [
       {
-        "file": "brand-3.jpg",
+        "file": "identity-meet-fresh.png",
         "caption": {
-          "zh": "甜品示例 · 台北",
-          "en": "Shaved ice example · Taipei",
-          "ja": "かき氷の例 · 台北"
+          "zh": "鮮芋仙品牌標誌",
+          "en": "Meet Fresh logo",
+          "ja": "鮮芋仙のロゴ"
         },
-        "credit": "Beverly Leu",
-        "license": "CC BY-SA 3.0",
-        "source": "Taiwanese_Shaved_Ice_-_Taipei.jpg"
-      },
-      {
-        "file": "brand-3-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Meet Fresh",
+        "license": "press",
+        "source": "https://meetfresh.us/about-us/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -3019,15 +3411,16 @@
     ],
     "photos": [
       {
-        "file": "brand-4-area.jpg",
+        "file": "identity-meet-fresh.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鮮芋仙品牌標誌",
+          "en": "Meet Fresh logo",
+          "ja": "鮮芋仙のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Meet Fresh",
+        "license": "press",
+        "source": "https://meetfresh.us/about-us/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -3084,26 +3477,16 @@
     ],
     "photos": [
       {
-        "file": "brand-5.jpg",
+        "file": "identity-tiger-sugar.png",
         "caption": {
-          "zh": "老虎堂飲品示例",
-          "en": "Tiger Sugar drink example",
-          "ja": "老虎堂のドリンク例"
+          "zh": "老虎堂品牌標誌",
+          "en": "Tiger Sugar logo",
+          "ja": "タイガーシュガーのロゴ"
         },
-        "credit": "YesOnO",
-        "license": "CC BY-SA 4.0",
-        "source": "TIGER_SUGAR.jpg"
-      },
-      {
-        "file": "brand-5-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Tiger Sugar / Google Play",
+        "license": "press",
+        "source": "https://play.google.com/store/apps/details?hl=en_US&id=com.owner.tigersugar",
+        "logo": "black"
       }
     ],
     "sources": [
@@ -3160,15 +3543,16 @@
     ],
     "photos": [
       {
-        "file": "brand-6-area.jpg",
+        "file": "identity-xing-fu-tang.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "幸福堂品牌標誌",
+          "en": "Xing Fu Tang logo",
+          "ja": "幸福堂のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Xing Fu Tang",
+        "license": "press",
+        "source": "https://xingfutang.com/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -3224,22 +3608,16 @@
     ],
     "photos": [
       {
-        "file": "brand-7.jpg",
-        "caption": "Chandler Fashion Center · 2023",
-        "credit": "Hunter Trick (TrickHunter)",
-        "license": "CC BY-SA 4.0",
-        "source": "231119-12_Chandler_Fashion_Center.jpg"
-      },
-      {
-        "file": "brand-7-area.jpg",
+        "file": "identity-chicha-san-chen.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "吃茶三千品牌標誌",
+          "en": "CHICHA San Chen logo",
+          "ja": "吃茶三千のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "CHICHA San Chen",
+        "license": "press",
+        "source": "https://www.chichasanchen.com/store/USA/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -3290,15 +3668,27 @@
     ],
     "photos": [
       {
-        "file": "brand-8-area.jpg",
+        "file": "identity-brand-8.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Yes Cafe 品牌標誌",
+          "en": "Yes Cafe logo",
+          "ja": "Yes Cafeのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Yes Cafe",
+        "license": "press",
+        "source": "https://www.yescafechandleraz.com/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-8-site.jpg",
+        "caption": {
+          "zh": "Chandler 的 Yes Cafe 門面",
+          "en": "Yes Cafe storefront in Chandler",
+          "ja": "チャンドラーのYes Cafeの外観"
+        },
+        "credit": "Tripadvisor",
+        "license": "press",
+        "source": "https://www.tripadvisor.com/Restaurant_Review-g31190-d19676991-Reviews-Yes_Cafe-Chandler_Arizona.html"
       }
     ],
     "sources": [
@@ -3354,26 +3744,16 @@
     ],
     "photos": [
       {
-        "file": "brand-9.jpg",
+        "file": "subject-pop-pot.webp",
         "caption": {
-          "zh": "台式火鍋示例",
-          "en": "Taiwanese hot pot example",
-          "ja": "台湾鍋の例"
+          "zh": "Pop Pot & Tea 錢德勒店外觀",
+          "en": "Pop Pot & Tea storefront in Chandler",
+          "ja": "チャンドラーにあるPop Pot & Teaの外観"
         },
-        "credit": "御輿大命",
-        "license": "CC0",
-        "source": "Taiwanese_hot-pot.jpg"
-      },
-      {
-        "file": "brand-9-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Google via Restaurantji",
+        "license": "press",
+        "source": "https://www.restaurantji.com/az/chandler/pop-pot-and-tea-chandler-az-/photos/",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -3429,15 +3809,27 @@
     ],
     "photos": [
       {
-        "file": "brand-10-area.jpg",
+        "file": "identity-kungfu-noodles.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Kungfu Noodles 功夫小麵品牌標誌",
+          "en": "Kungfu Noodles logo",
+          "ja": "Kungfu Noodlesのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Kungfu Noodles",
+        "license": "press",
+        "source": "https://kungfu-noodles.vercel.app/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-10-site.jpg",
+        "caption": {
+          "zh": "功夫麵 Chandler 店點餐櫃檯",
+          "en": "Order counter at Kungfu Noodles in Chandler",
+          "ja": "功夫麵チャンドラー店の注文カウンター"
+        },
+        "credit": "Restaurant Guru",
+        "license": "press",
+        "source": "https://es.restaurantguru.com/Kungfu-Noodles-Chandler/menu"
       }
     ],
     "sources": [
@@ -3492,15 +3884,16 @@
     ],
     "photos": [
       {
-        "file": "brand-11-area.jpg",
+        "file": "identity-kungfu-noodles.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Kungfu Noodles 功夫小麵品牌標誌",
+          "en": "Kungfu Noodles logo",
+          "ja": "Kungfu Noodlesのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Kungfu Noodles",
+        "license": "press",
+        "source": "https://kungfu-noodles.vercel.app/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -3555,15 +3948,28 @@
     ],
     "photos": [
       {
-        "file": "brand-12-area.jpg",
+        "file": "identity-hechalou.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鶴茶樓品牌標誌",
+          "en": "HeChaLou logo",
+          "ja": "鶴茶樓のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "HeChaLou",
+        "license": "press",
+        "source": "https://hechaloutea.com.tw/shops/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-12-site.jpg",
+        "caption": {
+          "zh": "鶴茶樓 Tempe 店的茶飲櫃檯",
+          "en": "Tea counter at Hechalou in Tempe",
+          "ja": "鶴茶樓テンピ店のカウンター"
+        },
+        "credit": "HECHALOU · Uber Eats",
+        "license": "press",
+        "source": "https://www.ubereats.com/store/hechalou-jelly-%26-tea-house-e-apache-blvd/Qy7XoNgcQWmKQu-DyROS0w",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -3618,15 +4024,28 @@
     ],
     "photos": [
       {
-        "file": "brand-13-area.jpg",
+        "file": "identity-hechalou.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鶴茶樓品牌標誌",
+          "en": "HeChaLou logo",
+          "ja": "鶴茶樓のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "HeChaLou",
+        "license": "press",
+        "source": "https://hechaloutea.com.tw/shops/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-13-site.jpg",
+        "caption": {
+          "zh": "鳳凰城鶴茶樓店內接待訪客",
+          "en": "Visitors inside Hechalou in Phoenix",
+          "ja": "鶴茶樓フェニックス店での来客対応"
+        },
+        "credit": "世界新聞網／林宥彤",
+        "license": "press",
+        "source": "https://www.worldjournal.com/wj/story/124919/9604588?from=wj_catelistnews_index",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -3691,26 +4110,27 @@
     ],
     "photos": [
       {
-        "file": "brand-14.jpg",
+        "file": "identity-brand-14.png",
         "caption": {
-          "zh": "鼎泰豐小籠包 · 台灣",
-          "en": "Din Tai Fung · Taiwan",
-          "ja": "鼎泰豐の小籠包 · 台湾"
+          "zh": "鼎泰豐品牌標誌",
+          "en": "Din Tai Fung logo",
+          "ja": "鼎泰豐のロゴ"
         },
-        "credit": "raisin bun from Taiwan",
-        "license": "CC BY-SA 2.0",
-        "source": "Xiaolongbao_by_raisin_bun_at_Dintaifung_in_Taiwan.jpg"
+        "credit": "Din Tai Fung",
+        "license": "press",
+        "source": "https://dtf.com/en-us/locations/scottsdale",
+        "logo": "light"
       },
       {
-        "file": "brand-14-area.jpg",
+        "file": "dtf-scottsdale.jpg",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Scottsdale 店接待區",
+          "en": "Scottsdale reception desk",
+          "ja": "スコッツデール店受付"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Din Tai Fung",
+        "license": "press",
+        "source": "https://dtf.com/en-us/locations/scottsdale"
       }
     ],
     "sources": [
@@ -3767,15 +4187,27 @@
     ],
     "photos": [
       {
-        "file": "brand-15-area.jpg",
+        "file": "identity-brand-15.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "台灣媽媽品牌標誌",
+          "en": "Taiwan Mama logo",
+          "ja": "台灣ママのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Taiwan MaMa",
+        "license": "press",
+        "source": "https://ustaiwanmama.com/Locations/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-15-site.jpg",
+        "caption": {
+          "zh": "鳳凰城台灣媽媽門面",
+          "en": "Taiwan Mama storefront in Phoenix",
+          "ja": "フェニックスのTaiwan Mamaの外観"
+        },
+        "credit": "中央社／江明晏",
+        "license": "press",
+        "source": "https://www.cna.com.tw/news/afe/202512070034.aspx"
       }
     ],
     "sources": [
@@ -3831,26 +4263,16 @@
     ],
     "photos": [
       {
-        "file": "brand-16.jpg",
+        "file": "identity-cactiflower.png",
         "caption": {
-          "zh": "滷肉飯示例",
-          "en": "Braised pork rice example",
-          "ja": "魯肉飯の例"
+          "zh": "CactiFlower 品牌標誌",
+          "en": "CactiFlower logo",
+          "ja": "CactiFlowerのロゴ"
         },
-        "credit": "Jzest",
-        "license": "CC BY-SA 2.5",
-        "source": "Lurou_fan%28Taiwanese_cuisine%29.jpg"
-      },
-      {
-        "file": "brand-16-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "CactiFlower",
+        "license": "press",
+        "source": "https://www.cactiflower.com/",
+        "logo": "pine"
       }
     ],
     "sources": [
@@ -3905,26 +4327,16 @@
     ],
     "photos": [
       {
-        "file": "brand-17.jpg",
+        "file": "identity-tofu-king.png",
         "caption": {
-          "zh": "炸臭豆腐 · 台北",
-          "en": "Fried tofu · Taipei",
-          "ja": "揚げ臭豆腐 · 台北"
+          "zh": "鳳凰城臭豆腐大王品牌標誌",
+          "en": "Tofu King & Late Night logo",
+          "ja": "Tofu King & Late Nightのロゴ"
         },
-        "credit": "Richy (Chinese Wikipedia)",
-        "license": "CC BY-SA 3.0",
-        "source": "Stinky_Tofu_Fried.jpg"
-      },
-      {
-        "file": "brand-17-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Tofu King & Late Night",
+        "license": "press",
+        "source": "https://www.tofukingphoenix.com/",
+        "logo": "black"
       }
     ],
     "sources": [
@@ -3979,15 +4391,16 @@
     ],
     "photos": [
       {
-        "file": "brand-18-area.jpg",
+        "file": "identity-tasty-pot.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "味鼎小火鍋品牌標誌",
+          "en": "Tasty Pot logo",
+          "ja": "Tasty Potのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Tasty Pot",
+        "license": "press",
+        "source": "https://www.tastypotusa.com/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -4042,15 +4455,27 @@
     ],
     "photos": [
       {
-        "file": "brand-19-area.jpg",
+        "file": "identity-tasty-pot.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "味鼎小火鍋品牌標誌",
+          "en": "Tasty Pot logo",
+          "ja": "Tasty Potのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Tasty Pot",
+        "license": "press",
+        "source": "https://www.tastypotusa.com/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-19-site.jpg",
+        "caption": {
+          "zh": "味鼎小火鍋 Glendale 店用餐區",
+          "en": "Dining room at Tasty Pot Glendale",
+          "ja": "Tasty Potグレンデール店の客席"
+        },
+        "credit": "MapQuest · Yelp",
+        "license": "press",
+        "source": "https://www.mapquest.com/us/arizona/tasty-pot-431168397"
       }
     ],
     "sources": [
@@ -4111,15 +4536,16 @@
     ],
     "photos": [
       {
-        "file": "brand-20-area.jpg",
+        "file": "identity-dayungs.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "大苑子品牌標誌",
+          "en": "DaYung’s Tea logo",
+          "ja": "大苑子のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "DaYung’s Tea",
+        "license": "press",
+        "source": "https://www.dayungs.com/about-dayungs/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -4169,26 +4595,16 @@
     ],
     "photos": [
       {
-        "file": "brand-21.jpg",
+        "file": "subject-owl-owl.webp",
         "caption": {
-          "zh": "台式炸雞示例",
-          "en": "Taiwanese fried chicken example",
-          "ja": "台湾唐揚げの例"
+          "zh": "OWL OWL 的紅油餛飩與珍珠飲品",
+          "en": "Wontons in chili oil and a boba drink at OWL OWL",
+          "ja": "OWL OWLのラー油ワンタンとタピオカドリンク"
         },
-        "credit": "CNEcija12345",
-        "license": "CC BY-SA 4.0",
-        "source": "Taiwan_fried_chickenCNE_01.jpg"
-      },
-      {
-        "file": "brand-21-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Angelina Aragon / PHOENIX magazine",
+        "license": "press",
+        "source": "https://www.phoenixmag.com/2025/07/03/four-corners-monthly-dining-reviews-from-all-over-the-valley-2/",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -4236,15 +4652,16 @@
     ],
     "photos": [
       {
-        "file": "brand-22-area.jpg",
+        "file": "brand-22-site.jpg",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "81 Asian Bistro 營業時的餐點紀錄",
+          "en": "A dish served at the former 81 Asian Bistro",
+          "ja": "旧81 Asian Bistroで提供されていた料理"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Giftly · Yelp",
+        "license": "press",
+        "source": "https://www.giftly.com/gift-card/81-asian-bistro-chandler-2",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -4298,15 +4715,27 @@
     ],
     "photos": [
       {
-        "file": "brand-23-area.jpg",
+        "file": "identity-yifang.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "一芳水果茶品牌標誌",
+          "en": "YiFang Taiwan Fruit Tea logo",
+          "ja": "一芳台湾フルーツティーのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "YiFang Taiwan Fruit Tea",
+        "license": "press",
+        "source": "https://www.yifangteaglobal.com/tw/",
+        "logo": "light"
+      },
+      {
+        "file": "brand-23-site.jpg",
+        "caption": {
+          "zh": "一芳進駐 Tempe 時的水果茶與店內座位",
+          "en": "Fruit tea and seating in coverage of Yi Fang’s Tempe opening",
+          "ja": "一芳テンピ店の開店記事で紹介されたフルーツティーと客席"
+        },
+        "credit": "The Arizona Republic · Yahoo",
+        "license": "press",
+        "source": "https://www.yahoo.com/news/articles/popular-taiwanese-fast-food-chain-120145571.html"
       }
     ],
     "sources": [
@@ -4359,14 +4788,31 @@
     ],
     "photos": [
       {
-        "file": "brand-24.jpg",
-        "caption": "Phoenix · 2010",
-        "credit": "Philcomanforterie",
-        "license": "CC BY-SA 4.0",
-        "source": "Phoenix_from_the_air.jpg"
+        "file": "identity-yifang.png",
+        "caption": {
+          "zh": "一芳水果茶品牌標誌",
+          "en": "YiFang Taiwan Fruit Tea logo",
+          "ja": "一芳台湾フルーツティーのロゴ"
+        },
+        "credit": "YiFang Taiwan Fruit Tea",
+        "license": "press",
+        "source": "https://www.yifangteaglobal.com/tw/",
+        "logo": "light"
       }
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://yifangteausa.com/arizona",
+      "note": {
+        "zh": "一芳官網把鳳凰城新店的地址和營業時間列為待公布。Rural Road 的門牌屬於既有的 Tempe 店。",
+        "en": "Yi Fang lists the Phoenix address and hours as TBA. The Rural Road address belongs to its Tempe store.",
+        "ja": "公式サイトではフェニックス新店の住所と営業時間は未発表です。Rural Road の住所は既存のテンピ店です。"
+      }
+    },
+    "sources": [
+      "https://yifangteausa.com/arizona"
+    ]
   },
   "brand:25": {
     "companyId": "chubby-skewers",
@@ -4415,15 +4861,28 @@
     ],
     "photos": [
       {
-        "file": "brand-25-area.jpg",
+        "file": "identity-brand-25.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "幸福小串品牌標誌",
+          "en": "Chubby Skewers logo",
+          "ja": "Chubby Skewersのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Chubby Skewers",
+        "license": "press",
+        "source": "https://chubbyskewers.com/locations/mesa/",
+        "logo": "dark"
+      },
+      {
+        "file": "brand-25-site.jpg",
+        "caption": {
+          "zh": "幸福小串 Mesa 店晚間外觀",
+          "en": "Chubby Skewers in Mesa at dusk",
+          "ja": "夕暮れのメサ店の外観"
+        },
+        "credit": "ABC15 Arizona",
+        "license": "press",
+        "source": "https://www.abc15.com/news/business/chubby-group-eyes-valley-for-new-restaurant-concepts-after-chubby-skewers-strong-start",
+        "ratio": "1200/630"
       }
     ],
     "sources": [
@@ -4488,26 +4947,16 @@
     ],
     "photos": [
       {
-        "file": "brand-26.jpg",
+        "file": "subject-so-good-kitchen.webp",
         "caption": {
-          "zh": "台式便當示例",
-          "en": "Taiwanese lunch box example",
-          "ja": "台湾弁当の例"
+          "zh": "熊鶴家的椒麻雞便當",
+          "en": "Spicy chicken bento from The So Good Kitchen",
+          "ja": "熊鶴家の椒麻鶏弁当"
         },
-        "credit": "Ralff Nestor Nacor",
-        "license": "CC BY-SA 4.0",
-        "source": "Chicken_Breast_Bento_%28Taiwan%29.jpg"
-      },
-      {
-        "file": "brand-26-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "林宥彤（Iwa Lin）／世界日報",
+        "license": "press",
+        "source": "https://www.worldjournal.com/wj/story/121471/9622349",
+        "ratio": "portrait"
       }
     ],
     "sources": [
@@ -4571,22 +5020,23 @@
     ],
     "photos": [
       {
+        "file": "identity-asu-0.png",
+        "caption": {
+          "zh": "亞利桑那州立大學標誌",
+          "en": "Arizona State University logo",
+          "ja": "アリゾナ州立大学のロゴ"
+        },
+        "credit": "Arizona State University",
+        "license": "press",
+        "source": "https://campus.asu.edu/tempe",
+        "logo": "light"
+      },
+      {
         "file": "asu-0.jpg",
         "caption": "Old Main · 2021",
         "credit": "Beyond My Ken",
         "license": "CC BY-SA 4.0",
         "source": "2021_Arizona_State_University%2C_Tempe_Campus%2C_Old_Main.jpg"
-      },
-      {
-        "file": "asu-0-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
       }
     ],
     "sources": [
@@ -4661,22 +5111,23 @@
     ],
     "photos": [
       {
+        "file": "identity-asu-0.png",
+        "caption": {
+          "zh": "亞利桑那州立大學標誌",
+          "en": "Arizona State University logo",
+          "ja": "アリゾナ州立大学のロゴ"
+        },
+        "credit": "Arizona State University",
+        "license": "press",
+        "source": "https://campus.asu.edu/tempe",
+        "logo": "light"
+      },
+      {
         "file": "asu-1.jpg",
         "caption": "Cronkite School · 2008",
         "credit": "Cygnusloop99",
         "license": "CC BY-SA 3.0",
         "source": "ASU_Downtown_-_SoJ_SWC_-_2008-12-29.jpg"
-      },
-      {
-        "file": "asu-1-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
       }
     ],
     "sources": [
@@ -4747,22 +5198,23 @@
     ],
     "photos": [
       {
+        "file": "identity-asu-0.png",
+        "caption": {
+          "zh": "亞利桑那州立大學標誌",
+          "en": "Arizona State University logo",
+          "ja": "アリゾナ州立大学のロゴ"
+        },
+        "credit": "Arizona State University",
+        "license": "press",
+        "source": "https://campus.asu.edu/tempe",
+        "logo": "light"
+      },
+      {
         "file": "asu-2.jpg",
         "caption": "Fletcher Library",
         "credit": "Schwnj",
         "license": "CC BY-SA 3.0",
         "source": "Asu_fletcher_lib.JPG"
-      },
-      {
-        "file": "asu-2-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
       }
     ],
     "sources": [
@@ -4835,22 +5287,23 @@
     ],
     "photos": [
       {
+        "file": "identity-asu-0.png",
+        "caption": {
+          "zh": "亞利桑那州立大學標誌",
+          "en": "Arizona State University logo",
+          "ja": "アリゾナ州立大学のロゴ"
+        },
+        "credit": "Arizona State University",
+        "license": "press",
+        "source": "https://campus.asu.edu/tempe",
+        "logo": "light"
+      },
+      {
         "file": "asu-3.jpg",
         "caption": "Academic Center · 2021",
         "credit": "Beyond My Ken",
         "license": "CC BY-SA 4.0",
         "source": "2021_Arizona_State_University%2C_Polytechnic_Campus%2C_Academic_Center_Building.jpg"
-      },
-      {
-        "file": "asu-3-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
       }
     ],
     "sources": [
@@ -4924,15 +5377,16 @@
     ],
     "photos": [
       {
-        "file": "gov-0-area.jpg",
+        "file": "identity-aca.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "亞利桑那州商務局標誌",
+          "en": "Arizona Commerce Authority logo",
+          "ja": "アリゾナ州商務局のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Arizona Commerce Authority",
+        "license": "press",
+        "source": "https://azcommerce-prod.azurewebsites.net/",
+        "logo": "light"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -4947,8 +5401,11 @@
     "layer": "institutions",
     "city": "Phoenix",
     "address": "One Renaissance Square, Suite 1725, 2 N Central Ave, Phoenix, AZ 85004",
-    "position": null,
-    "precision": "city",
+    "position": [
+      -112.074446,
+      33.448579
+    ],
+    "precision": "address",
     "facilities": [
       {
         "id": "taiwan-trade-phoenix",
@@ -4988,17 +5445,45 @@
     ],
     "photos": [
       {
-        "file": "gov-1.jpg",
-        "caption": "Renaissance Square · Phoenix",
-        "credit": "BG899003",
-        "license": "CC BY-SA 4.0",
-        "source": "Renaissance_Square_Phoenix.jpg"
+        "file": "identity-gov-1.png",
+        "caption": {
+          "zh": "鳳凰城臺灣貿易投資中心標誌",
+          "en": "Taiwan Trade and Investment Service Center, Phoenix logo",
+          "ja": "フェニックス台湾貿易投資センターのロゴ"
+        },
+        "credit": "Taiwan Trade and Investment Service Center, Phoenix",
+        "license": "press",
+        "source": "https://www.linkedin.com/company/ttisc-phx/",
+        "logo": "light"
+      },
+      {
+        "file": "subject-taiwan-invest.webp",
+        "caption": {
+          "zh": "2026 年鳳凰城臺灣貿易投資中心揭牌儀式",
+          "en": "Opening ceremony of the Taiwan Trade and Investment Service Center in Phoenix in 2026",
+          "ja": "2026年のフェニックス台湾貿易投資センター開所式"
+        },
+        "credit": "經濟部國際貿易署（TITA）",
+        "license": "press",
+        "source": "https://www.trade.gov.tw/Pages/detail.aspx?nodeID=40&pid=814929",
+        "ratio": "1400/933"
       }
     ],
     "sources": [
+      "https://phx.taiwantrade.com/note/detail?id=5450",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27112-21-086%27&outFields=APN%2CADDRESS%2CCITY&outSR=4326&f=pjson",
       "https://www.taitra.org.tw/Locations.aspx?n=268"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://phx.taiwantrade.com/note/detail?id=5450",
+      "note": {
+        "zh": "外貿協會列出的鳳凰城中心位於 One Renaissance Square 1725 室。",
+        "en": "TAITRA lists its Phoenix center in Suite 1725 of One Renaissance Square.",
+        "ja": "台湾貿易センターのフェニックス拠点は One Renaissance Square の1725号室です。"
+      }
+    }
   },
   "gov:2": {
     "companyId": "bank-taiwan",
@@ -5060,15 +5545,28 @@
     ],
     "photos": [
       {
-        "file": "gov-2-area.jpg",
+        "file": "identity-gov-2.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "臺灣銀行標誌",
+          "en": "Bank of Taiwan logo",
+          "ja": "台湾銀行のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Bank of Taiwan",
+        "license": "press",
+        "source": "https://ebank.bot.com.tw/",
+        "logo": "light"
+      },
+      {
+        "file": "gov-2-site.jpg",
+        "caption": {
+          "zh": "2022 · 鳳凰城代表人辦事處開幕",
+          "en": "2022 · Phoenix representative office opening",
+          "ja": "2022年 · フェニックス駐在員事務所開所式"
+        },
+        "credit": "臺灣金控",
+        "license": "press",
+        "source": "https://www.twfhc.com.tw/Business/business_activity_inpage?ID=237&List=%E7%B6%93%E7%87%9F%E5%8B%95%E6%85%8B&Type=%E6%A5%AD%E5%8B%99%E8%A8%8A%E6%81%AF",
+        "ratio": "775/284"
       }
     ],
     "sources": [
@@ -5127,15 +5625,28 @@
     ],
     "photos": [
       {
-        "file": "venue-0-area.jpg",
+        "file": "identity-venue-0.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "Venture Café Phoenix 標誌",
+          "en": "Venture Café Phoenix logo",
+          "ja": "Venture Café Phoenixのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Venture Café Phoenix",
+        "license": "press",
+        "source": "https://venturecafephoenix.org/about/",
+        "logo": "light"
+      },
+      {
+        "file": "subject-venture-cafe.webp",
+        "caption": {
+          "zh": "Venture Café Phoenix 週四交流會的與會者",
+          "en": "Participants at a Venture Café Phoenix Thursday Gathering",
+          "ja": "Venture Café Phoenixの木曜交流会の参加者"
+        },
+        "credit": "Center for Entrepreneurial Innovation (CEI)",
+        "license": "press",
+        "source": "https://www.ceigateway.com/100-thursday-gatherings-at-venture-cafe-phoenix/",
+        "ratio": "1400/934"
       }
     ],
     "sources": [
@@ -5205,15 +5716,16 @@
     ],
     "photos": [
       {
-        "file": "tw-hermes-area.jpg",
+        "file": "identity-hermes.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "漢民科技企業標誌",
+          "en": "Hermes-Epitek logo",
+          "ja": "漢民科技（Hermes-Epitek）のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Hermes-Epitek",
+        "license": "press",
+        "source": "https://us.hermes-epitek.com/about/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5289,15 +5801,16 @@
     ],
     "photos": [
       {
-        "file": "tw-propersys-area.jpg",
+        "file": "identity-propersys.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "和淞美國子公司 Propersys 標誌",
+          "en": "Logo of Propersys, Taiwan Puritic’s US subsidiary",
+          "ja": "和淞科技の米国子会社 Propersys のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Propersys",
+        "license": "press",
+        "source": "https://propersyscorp.com/contact-us/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5354,15 +5867,16 @@
     ],
     "photos": [
       {
-        "file": "tw-welmade-area.jpg",
+        "file": "identity-welmade.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "沃亞科技在美據點 Welmade Technology 的標誌",
+          "en": "Welmade Technology, the US operation of Weltall",
+          "ja": "Weltall の米国拠点 Welmade Technology のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Welmade Technology",
+        "license": "press",
+        "source": "https://www.us-welmade.com/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5436,15 +5950,16 @@
     ],
     "photos": [
       {
-        "file": "tw-panjit-area.jpg",
+        "file": "identity-panjit.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "強茂企業標誌",
+          "en": "PANJIT logo",
+          "ja": "PANJITのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "PANJIT",
+        "license": "press",
+        "source": "https://www.panjit.com.tw/en/About/Milestone",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5524,15 +6039,16 @@
     ],
     "photos": [
       {
-        "file": "tw-wpg-area.jpg",
+        "file": "identity-wpg.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "大聯大控股企業標誌",
+          "en": "WPG Holdings logo",
+          "ja": "WPG Holdingsのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "WPG Holdings",
+        "license": "press",
+        "source": "https://www.wpgholdings.com/branches/search/en/Americas_Arizona_0",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5595,15 +6111,16 @@
     ],
     "photos": [
       {
-        "file": "tw-nanya-pcb-area.jpg",
+        "file": "identity-nanya-pcb.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "南亞電路板企業標誌",
+          "en": "Nan Ya PCB logo",
+          "ja": "南亞電路板（Nan Ya PCB）のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Nan Ya PCB",
+        "license": "press",
+        "source": "https://www.nanyapcb.com.tw/nypcb/chinese/index.aspx",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5667,26 +6184,16 @@
     ],
     "photos": [
       {
-        "file": "tw-chroma.jpg",
+        "file": "identity-chroma.png",
         "caption": {
-          "zh": "量測設備示例 · 探針台",
-          "en": "Test equipment example · Probe station",
-          "ja": "測定装置の例 · プローバー"
+          "zh": "致茂電子企業標誌",
+          "en": "Chroma ATE logo",
+          "ja": "Chroma ATEのロゴ"
         },
-        "credit": "Rgarrigan",
-        "license": "CC BY-SA 4.0",
-        "source": "Micromanipulator_Semiautomatic_Probe_Station.jpg"
-      },
-      {
-        "file": "tw-chroma-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Chroma ATE",
+        "license": "press",
+        "source": "https://www.chromaate.com/en/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5756,15 +6263,16 @@
     ],
     "photos": [
       {
-        "file": "tw-foxlink-area.jpg",
+        "file": "identity-foxlink.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "正崴精密企業標誌",
+          "en": "Foxlink logo",
+          "ja": "Foxlinkのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Foxlink",
+        "license": "press",
+        "source": "https://www.theclimatepledge.com/content/amazonclimatepledge/us/en/Signatories/foxlink.html",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5836,26 +6344,16 @@
     ],
     "photos": [
       {
-        "file": "tw-ma-tek.jpg",
+        "file": "identity-ma-tek.png",
         "caption": {
-          "zh": "晶片顯微影像示例",
-          "en": "Micrograph example · Chip die",
-          "ja": "チップ顕微鏡写真の例"
+          "zh": "閎康科技企業標誌",
+          "en": "MA-tek logo",
+          "ja": "MA-tekのロゴ"
         },
-        "credit": "Robert.Baruch",
-        "license": "CC BY-SA 4.0",
-        "source": "Imaging-wires1.jpg"
-      },
-      {
-        "file": "tw-ma-tek-area.jpg",
-        "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
-        },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "MA-tek",
+        "license": "press",
+        "source": "https://www.matek.com/en/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -5935,15 +6433,16 @@
     ],
     "photos": [
       {
-        "file": "tw-aidc-hq-area.jpg",
+        "file": "identity-aidc.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "漢翔美國公司（AIDC USA LLC）企業標誌",
+          "en": "AIDC USA LLC logo",
+          "ja": "AIDC USA LLCのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "AIDC USA LLC",
+        "license": "press",
+        "source": "https://www.aidc-usa.com/",
+        "logo": "light"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -6009,15 +6508,16 @@
     ],
     "photos": [
       {
-        "file": "tw-aidc-engine-area.jpg",
+        "file": "identity-aidc.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "漢翔美國公司（AIDC USA LLC）企業標誌",
+          "en": "AIDC USA LLC logo",
+          "ja": "AIDC USA LLCのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "AIDC USA LLC",
+        "license": "press",
+        "source": "https://www.aidc-usa.com/",
+        "logo": "light"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -6082,15 +6582,16 @@
     ],
     "photos": [
       {
-        "file": "tw-dimerco-area.jpg",
+        "file": "identity-dimerco.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "中菲行企業標誌",
+          "en": "Dimerco logo",
+          "ja": "Dimercoのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Dimerco",
+        "license": "press",
+        "source": "https://dimerco.com/global-logistics-network/phoenix-freight-forwarder/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -6144,15 +6645,16 @@
     ],
     "photos": [
       {
-        "file": "tw-leader-mutual-area.jpg",
+        "file": "identity-leader-mutual.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "立盟全球供應鏈企業標誌",
+          "en": "Leader Mutual Freight logo",
+          "ja": "Leader Mutual Freightのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Leader Mutual Freight",
+        "license": "press",
+        "source": "https://www.leader-mutual.com.tw/lmf/our_network/network-station-new_enus.php?id_q=PHX",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -6223,15 +6725,28 @@
     ],
     "photos": [
       {
-        "file": "venue-0-area.jpg",
+        "file": "identity-tw-smart-health.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "台灣 AI 智慧醫療展示中心標誌",
+          "en": "Taiwan AI Smart Health Showcase Center logo",
+          "ja": "台湾AIスマートヘルス展示センターのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Taiwan AI Smart Health Showcase Center",
+        "license": "press",
+        "source": "https://www.linkedin.com/company/taiwan-ai-smart-health-showcase-center/",
+        "logo": "light"
+      },
+      {
+        "file": "subject-smart-health.webp",
+        "caption": {
+          "zh": "2025 年台灣 AI 智慧醫療展示中心合作宣言簽署儀式",
+          "en": "Signing of the declaration of collaboration for the Taiwan AI Smart Health Showcase Center in 2025",
+          "ja": "2025年の台湾AIスマートヘルス展示センターに関する協力宣言の署名式"
+        },
+        "credit": "中華民國全國中小企業總會提供／台灣數位健康產業發展協會（TAIDHA）",
+        "license": "press",
+        "source": "https://taidha.org/%E5%8F%B0%E7%81%A3%E6%95%B8%E4%BD%8D%E5%81%A5%E5%BA%B7%E7%94%A2%E6%A5%AD%E7%99%BC%E5%B1%95%E5%8D%94%E6%9C%83%E8%88%87%E7%BE%8E%E5%9C%8B%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%95%86%E5%8B%99/",
+        "ratio": "1049/666"
       }
     ],
     "sources": [
@@ -6293,15 +6808,16 @@
     ],
     "photos": [
       {
-        "file": "tw-er-engineering-area.jpg",
+        "file": "identity-er-engineering.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鈦昇科技企業標誌",
+          "en": "E&R Engineering logo",
+          "ja": "E&R Engineeringのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "E&R Engineering",
+        "license": "press",
+        "source": "https://en.enr.com.tw/news-detail/show-1686052.htm",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -6363,22 +6879,28 @@
     ],
     "photos": [
       {
-        "file": "tw-china-airlines.jpg",
-        "caption": "PHX · Terminal 4",
-        "credit": "Rdore",
-        "license": "PD",
-        "source": "PHXterminal4.jpg"
+        "file": "identity-tw-china-airlines.png",
+        "caption": {
+          "zh": "中華航空標誌",
+          "en": "China Airlines logo",
+          "ja": "チャイナ エアラインのロゴ"
+        },
+        "credit": "China Airlines",
+        "license": "press",
+        "source": "https://flights.china-airlines.com/en-us/flights",
+        "logo": "light"
       },
       {
-        "file": "tw-china-airlines-area.jpg",
+        "file": "subject-china-airlines.webp",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "鳳凰城天港國際機場的中華航空客機",
+          "en": "A China Airlines aircraft at Phoenix Sky Harbor International Airport.",
+          "ja": "フェニックス・スカイハーバー国際空港のチャイナエアライン機。"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Phoenix Sky Harbor International Airport",
+        "license": "press",
+        "source": "https://www.skyharbor.com/about-phx/news-media/press-releases/china-airlines-begins-service-to-taipei/",
+        "ratio": "1200/800"
       }
     ],
     "sources": [
@@ -6443,22 +6965,28 @@
     ],
     "photos": [
       {
-        "file": "tw-starlux.jpg",
-        "caption": "PHX · Terminal 4 S2 · 2008",
-        "credit": "Cygnusloop99",
-        "license": "CC BY-SA 3.0",
-        "source": "Sky_Harbor_-_2008-08-29_-_Terminal_4_S2_Concourse_from_Air.jpg"
+        "file": "identity-tw-starlux.png",
+        "caption": {
+          "zh": "星宇航空標誌",
+          "en": "STARLUX Airlines logo",
+          "ja": "スターラックス航空のロゴ"
+        },
+        "credit": "STARLUX Airlines",
+        "license": "press",
+        "source": "https://www.starlux-airlines.com/flights/en-us/",
+        "logo": "dark"
       },
       {
-        "file": "tw-china-airlines-area.jpg",
+        "file": "subject-starlux.webp",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "星宇航空客機在鳳凰城天港國際機場接受水門禮",
+          "en": "A STARLUX Airlines aircraft receives a water salute at Phoenix Sky Harbor International Airport.",
+          "ja": "フェニックス・スカイハーバー国際空港で放水アーチの歓迎を受けるスターラックス航空機。"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Phoenix Sky Harbor International Airport",
+        "license": "press",
+        "source": "https://www.skyharbor.com/about-phx/news-media/press-releases/starlux-airlines-launches-nonstop-service-between-taipei-and-phoenix/",
+        "ratio": "1400/788"
       }
     ],
     "sources": [
@@ -6532,15 +7060,28 @@
     ],
     "photos": [
       {
-        "file": "tw-johnson-gilbert-area.jpg",
+        "file": "identity-tw-johnson-gilbert.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "喬山 Johnson Fitness & Wellness 標誌",
+          "en": "Johnson Fitness & Wellness logo",
+          "ja": "Johnson Fitness & Wellnessのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Johnson Health Tech",
+        "license": "press",
+        "source": "https://www.johnsonhealthtech.com/eng/our-brands",
+        "logo": "light"
+      },
+      {
+        "file": "tw-johnson-gilbert-site.jpg",
+        "caption": {
+          "zh": "喬山 Gilbert 門市入口",
+          "en": "Johnson Fitness · Gilbert storefront",
+          "ja": "ジョンソンフィットネスのギルバート店入口"
+        },
+        "credit": "Yelp",
+        "license": "press",
+        "source": "https://m.yelp.com/biz/johnson-fitness-and-wellness-store-gilbert",
+        "ratio": "portrait"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -6613,15 +7154,16 @@
     ],
     "photos": [
       {
-        "file": "tw-brillian-area.jpg",
+        "file": "identity-brillian.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "華景電通企業標誌",
+          "en": "Brillian logo",
+          "ja": "華景電通（Brillian）のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Brillian Network & Automation Integrated System",
+        "license": "press",
+        "source": "https://www.brillian.com.tw/Contact.html",
+        "logo": "light"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -6681,15 +7223,16 @@
     ],
     "photos": [
       {
-        "file": "tw-acme-area.jpg",
+        "file": "identity-acme.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "宇辰系統科技企業標誌",
+          "en": "Yu-Chen System Technology logo",
+          "ja": "宇辰系統科技のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Yu-Chen System Technology",
+        "license": "press",
+        "source": "https://www.yuchens.com/contactus/?lang=en",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -6741,21 +7284,33 @@
     ],
     "photos": [
       {
-        "file": "tw-kinik.jpg",
+        "file": "identity-kinik.png",
         "caption": {
-          "zh": "12 吋晶圓表面示例",
-          "en": "12-inch wafer surface example",
-          "ja": "12インチウェハ表面の例"
+          "zh": "中國砂輪企業標誌",
+          "en": "KINIK logo",
+          "ja": "KINIKのロゴ"
         },
-        "credit": "2x910",
-        "license": "CC BY-SA 4.0",
-        "source": "Si_wafer.jpg"
+        "credit": "KINIK",
+        "license": "press",
+        "source": "https://www.kinik.com.tw/zh-tw/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://01.co/research/kinik/kinik-the-diamond-disk\u002dmaker-with-70-of-tsmcs-newest-nodes.html",
+      "https://money.udn.com/money/story/5612/9039511",
       "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1547043/download-documents?artifactId=0Fkn4dg3S3jikrpJYZ46bLbblN1C92PXOlDBcoPIPaJv4oPIwUCQpjg#page=12"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://01.co/research/kinik/kinik-the-diamond-disk\u002dmaker-with-70-of-tsmcs-newest-nodes.html",
+      "note": {
+        "zh": "《經濟日報》曾報導中砂在鳳凰城設有據點，未列門牌。Zero One 的研究只確認供貨關係，客戶廠址不能用來定位中砂。",
+        "en": "Economic Daily News reported a Phoenix presence without a street address. Zero One confirms a supply relationship. The customer’s fab does not establish Kinik’s location.",
+        "ja": "経済日報はフェニックス拠点に言及していますが、番地は記載していません。Zero Oneの調査で確認できるのは供給関係で、顧客の工場から中砂の所在地は特定できません。"
+      }
+    }
   },
   "tw:kainova": {
     "companyId": "kainova",
@@ -6772,9 +7327,13 @@
     "segment": "equipment_automation_process_support",
     "status": "registered_only",
     "city": "Phoenix",
-    "address": "",
-    "position": null,
-    "precision": "city",
+    "address": "27607 N 18th Ave, Phoenix, AZ 85085",
+    "position": [
+      -112.0971375,
+      33.735357
+    ],
+    "precision": "address",
+    "addressKind": "registered",
     "aliases": "Kainova Technology USA",
     "description": {
       "zh": "京鼎旗下的凱諾美國團隊負責半導體設備安裝與維護。",
@@ -6811,21 +7370,34 @@
     ],
     "photos": [
       {
-        "file": "tw-kainova.jpg",
+        "file": "identity-kainova.png",
         "caption": {
-          "zh": "製程示例 · 12 吋晶圓",
-          "en": "Process example · 12-inch wafer",
-          "ja": "工程例 · 12インチウェハ"
+          "zh": "京鼎旗下凱諾科技 Kainova 標誌",
+          "en": "Logo of Kainova, a Foxsemicon company",
+          "ja": "Foxsemicon 傘下の Kainova のロゴ"
         },
-        "credit": "DrHughManning",
-        "license": "CC BY-SA 4.0",
-        "source": "Semiconductor_Wafer_of_Microelectronics.jpg"
+        "credit": "Kainova Technology",
+        "license": "press",
+        "source": "https://www.kainovatech.com/zh-tw/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.bizprofile.net/az/phoenix/kainova-technology-usa-llc",
+      "https://static.bizprofile.net/az/1/6/7/4/2/4/1674242.pdf",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27210-02-096%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
       "https://www.foxsemicon.com/en-us/file/financial/quarter/114Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://www.bizprofile.net/az/phoenix/kainova-technology-usa-llc",
+      "note": {
+        "zh": "凱諾美國公司設立文件列此處為主要登記地址。用地屬住宅，僅供核對登記，請勿前往洽公。",
+        "en": "Kainova’s formation filing lists this residential property as its principal address. For registration reference only. No visitor access is indicated.",
+        "ja": "米国法人の設立書類に記載された主たる住所は住宅用地です。登記情報の確認用ですので、訪問はお控えください。"
+      }
+    }
   },
   "tw:advanced-echem": {
     "companyId": "advanced-echem",
@@ -6882,15 +7454,16 @@
     ],
     "photos": [
       {
-        "file": "tw-advanced-echem-area.jpg",
+        "file": "identity-advanced-echem.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "新應材企業標誌",
+          "en": "Advanced Echem Materials logo",
+          "ja": "Advanced Echem Materialsのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Advanced Echem Materials",
+        "license": "press",
+        "source": "https://www.aemc.com.tw/en/about/history/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -6967,15 +7540,16 @@
     ],
     "photos": [
       {
-        "file": "tw-wholetech-area.jpg",
+        "file": "identity-wholetech.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "漢科系統科技企業標誌",
+          "en": "Wholetech System Hitech logo",
+          "ja": "Wholetech System Hitechのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Wholetech System Hitech",
+        "license": "press",
+        "source": "https://www.wholetech.com.tw/wholetech/views/about/about.php?lang=en",
+        "logo": "light"
       }
     ],
     "historyChecked": "2026-12-27"
@@ -6995,9 +7569,13 @@
     "segment": "fab_engineering_facilities",
     "status": "operating",
     "city": "Phoenix",
-    "address": "",
-    "position": null,
-    "precision": "city",
+    "address": "1350 W Rose Garden Ln, Phoenix, AZ 85027",
+    "position": [
+      -112.09039,
+      33.678335
+    ],
+    "precision": "address",
+    "addressKind": "lease",
     "facilities": [
       {
         "id": "trusval-deer-valley",
@@ -7029,17 +7607,34 @@
     ],
     "photos": [
       {
-        "file": "tw-trusval.jpg",
-        "caption": "Phoenix · 2015",
-        "credit": "Tomwsulcer",
-        "license": "CC0",
-        "source": "Phoenix_view_of_city_from_airplane_on_descent.JPG"
+        "file": "identity-trusval.png",
+        "caption": {
+          "zh": "信紘科技企業標誌",
+          "en": "Trusval Technology logo",
+          "ja": "Trusval Technologyのロゴ"
+        },
+        "credit": "Trusval Technology",
+        "license": "press",
+        "source": "https://www.trusval.com.tw/en/contact_s4",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://kidder.com/wp-content/uploads/team/Newsletter-Deer-Valley-2026-08.pdf#page=3",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-09-994%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
+      "https://www.azcommerce.com/news-events/news/2026/12/trusval-usa-phoenix-facility/",
       "https://www.trusval.com.tw/en/contact_s4"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://kidder.com/wp-content/uploads/team/Newsletter-Deer-Valley-2026-08.pdf#page=3",
+      "note": {
+        "zh": "圖釘標示信紘在鹿谷租用的 9,757 平方英尺空間所在街廓。州政府公布的 10 萬平方英尺服務及倉儲中心是否同址，仍未確認。",
+        "en": "The pin marks the parcel for the 9,757 sq ft lease reported in Deer Valley. The state announcement does not confirm whether the 100,000 sq ft service and warehouse center shares this address.",
+        "ja": "ピンはディアバレーの賃借物件（9,757平方フィート）がある区画です。州が発表した10万平方フィートのサービス・倉庫拠点と同じ住所かどうかは未確認です。"
+      }
+    }
   },
   "tw:jetwell": {
     "companyId": "jetwell",
@@ -7097,15 +7692,16 @@
     ],
     "photos": [
       {
-        "file": "tw-jetwell-area.jpg",
+        "file": "identity-jetwell.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "大綜電腦企業標誌",
+          "en": "Jetwell logo",
+          "ja": "Jetwellのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Jetwell",
+        "license": "press",
+        "source": "https://www.jetwell.com.tw/",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -7163,17 +7759,33 @@
     ],
     "photos": [
       {
-        "file": "tw-chang-hwa-bank.jpg",
-        "caption": "Phoenix · 2025",
-        "credit": "J550112",
-        "license": "CC0",
-        "source": "Phoenix_Skyline_2025.jpg"
+        "file": "identity-chang-hwa-bank.png",
+        "caption": {
+          "zh": "彰化銀行企業標誌",
+          "en": "Chang Hwa Bank logo",
+          "ja": "Chang Hwa Bankのロゴ"
+        },
+        "credit": "Chang Hwa Bank",
+        "license": "press",
+        "source": "https://www.bankchb.com/frontend/newspaper.jsp",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.bankchb.com/frontend/oversea.jsp",
+      "https://www.bankchb.com/frontend/newspaperDetail.jsp?id=985",
       "https://www.bankchb.com/frontend/newspaper.jsp"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://www.bankchb.com/frontend/oversea.jsp",
+      "note": {
+        "zh": "彰銀已獲准向美方申設鳳凰城代表人辦事處。銀行海外據點名錄尚未列出當地門牌。",
+        "en": "Chang Hwa Bank received approval in Taiwan to apply for a Phoenix representative office. Its overseas directory does not yet list a Phoenix address.",
+        "ja": "彰化銀行はフェニックス駐在員事務所の開設を米国に申請する許可を台湾で取得しました。海外拠点一覧に現地の住所は未掲載です。"
+      }
+    }
   },
   "tw:da-li": {
     "companyId": "da-li",
@@ -7225,15 +7837,16 @@
     ],
     "photos": [
       {
-        "file": "tw-da-li-area.jpg",
+        "file": "identity-da-li.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "達麗建設企業標誌",
+          "en": "DALI Development logo",
+          "ja": "DALI Developmentのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "DALI Development",
+        "license": "press",
+        "source": "https://www.da-li.com.tw/.galleries/annualReportFiles/112-en.pdf#page=1",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -7294,22 +7907,33 @@
     ],
     "photos": [
       {
-        "file": "tw-zig-sheng.jpg",
+        "file": "identity-zig-sheng.png",
         "caption": {
-          "zh": "化纖示例 · 彈性紗",
-          "en": "Synthetic fiber example · Spandex",
-          "ja": "化繊の例 · 弾性糸"
+          "zh": "集盛實業企業標誌",
+          "en": "Zig Sheng Industrial logo",
+          "ja": "Zig Sheng Industrialのロゴ"
         },
-        "credit": "RAJIVVASUDEV",
-        "license": "CC BY-SA 4.0",
-        "source": "Spandex_Spools.jpg"
+        "credit": "Zig Sheng Industrial",
+        "license": "press",
+        "source": "https://www.zigsheng.com/en/contact-us/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://www.zigsheng.com/contact-us-zh/",
       "https://www.zigsheng.com/en/contact-us/",
       "https://irplatform.tdcc.com.tw/ir/en/contact/detail/CFF17DA8-EFCE-4ECA-8E69-986ADE93337A"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://www.zigsheng.com/contact-us-zh/",
+      "note": {
+        "zh": "集盛官網列出台灣及海外聯絡處，未列亞利桑那州據點。目前僅收錄公司背景。",
+        "en": "Zig Sheng’s contact directory lists no Arizona location. This entry provides company background only.",
+        "ja": "集盛の公式連絡先一覧にはアリゾナ州の拠点が記載されていません。企業概要のみを掲載しています。"
+      }
+    }
   },
   "tw:topco-phoenix": {
     "companyId": "topco",
@@ -7373,15 +7997,16 @@
     ],
     "photos": [
       {
-        "file": "tw-topco-phoenix-area.jpg",
+        "file": "identity-topco.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "崇越科技企業標誌",
+          "en": "Topco Scientific logo",
+          "ja": "崇越科技（Topco Scientific）のロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Topco Scientific",
+        "license": "press",
+        "source": "https://www.topco-global.com/en/about/overview",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -7406,9 +8031,13 @@
     "segment": "materials_chemicals_gases",
     "status": "delayed",
     "city": "Casa Grande",
-    "address": "",
-    "position": null,
-    "precision": "city",
+    "address": "Lot 5, Commerce Dr & W Ash Ave, Casa Grande, AZ (APN 503-48-0170)",
+    "position": [
+      -111.785498,
+      32.873103
+    ],
+    "precision": "address",
+    "addressKind": "parcel",
     "projectId": "kpct-sulfuric-acid",
     "aliases": " Kanto-PPC 關東鑫林 関東化学 關東化學 Kanto Chemical 日本 日商 日系 Japanese Japan",
     "description": {
@@ -7453,18 +8082,36 @@
     ],
     "photos": [
       {
-        "file": "co-topco.jpg",
-        "caption": "Casa Grande · Florence Street",
-        "credit": "Marine 69-71",
-        "license": "CC BY-SA 4.0",
-        "source": "Casa_Grande-Florence_Street.jpg"
+        "file": "identity-kanto-jv.png",
+        "caption": {
+          "zh": "KPCT 合資參與方 Chemtrade 的 25 週年標誌",
+          "en": "25th anniversary logo of Chemtrade, a partner in the KPCT joint venture",
+          "ja": "KPCTの合弁事業に参画したChemtradeの25周年ロゴ"
+        },
+        "credit": "Chemtrade Logistics",
+        "license": "press",
+        "source": "https://www.chemtradelogistics.com/news/chemtrade-announces-joint-venture-with-kanto-group/",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://public.destinyhosted.com/casagdocs/2026/CCREG/20260202_2793/9362_Staff_Report_Packet.pdf#page=16",
+      "https://public.destinyhosted.com/casagdocs/2026/CCREG/20260202_2793/9362_Staff_Report_Packet.pdf#page=4",
+      "https://public.destinyhosted.com/casagdocs/2026/CCREG/20260202_2793/9362_Staff_Report_Packet.pdf#page=23",
+      "https://services.arcgis.com/C34zQ7veRS0V1t04/ArcGIS/rest/services/Parcels/FeatureServer/11/query?where=APN%3D%27503480170%27&outFields=APN%2COWNER_NAME%2CACRES_US&outSR=4326&f=pjson",
       "https://www.chemtradelogistics.com/wp-content/uploads/2026/03/CHEUN_Annual_Information_Form2025.pdf#page=55",
       "https://www.chemtradelogistics.com/wp-content/uploads/2026/03/CHEUN_Annual_Information_Form2025.pdf#page=37"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://public.destinyhosted.com/casagdocs/2026/CCREG/20260202_2793/9362_Staff_Report_Packet.pdf#page=16",
+      "note": {
+        "zh": "市府交通文件把早期 KPCT 方案列在第 5 號地塊，與 KPPC 化學品園區共用地籍定位。合資硫酸廠計畫仍列暫緩。",
+        "en": "The city traffic study places the early KPCT proposal on Lot 5. It shares a parcel pin with the separate KPPC project. The joint venture’s sulfuric acid plant remains on hold.",
+        "ja": "市の交通調査で旧 KPCT 計画が記載された第5区画です。別事業の KPPC と同じ地番に表示しています。合弁の硫酸工場計画は保留中です。"
+      }
+    }
   },
   "tw:trusval-scottsdale": {
     "companyId": "trusval",
@@ -7518,15 +8165,16 @@
     ],
     "photos": [
       {
-        "file": "tw-trusval-scottsdale-area.jpg",
+        "file": "identity-trusval.png",
         "caption": {
-          "zh": "周邊航照 · 2023 年圖資",
-          "en": "Area aerial · 2023 imagery",
-          "ja": "周辺空撮 · 2023年の画像"
+          "zh": "信紘科技企業標誌",
+          "en": "Trusval Technology logo",
+          "ja": "Trusval Technologyのロゴ"
         },
-        "credit": "USDA NAIP / AZGeo",
-        "source": "https://azgeo.az.gov/arcgis/rest/services/imagery/NAIP2023/ImageServer",
-        "license": "NAIP"
+        "credit": "Trusval Technology",
+        "license": "press",
+        "source": "https://www.trusval.com.tw/en/contact_s4",
+        "logo": "light"
       }
     ],
     "sources": [
@@ -7541,17 +8189,21 @@
     ],
     "originBasis": "parent-tw",
     "name": {
-      "zh": "Taiwan Puritic 和淞科技（美國新廠提案）",
-      "en": "Taiwan Puritic (Proposed US plant)",
-      "ja": "Taiwan Puritic（米国新工場計画）"
+      "zh": "Taiwan Puritic 和淞科技（鹿谷購地與美國新廠提案）",
+      "en": "Taiwan Puritic (Deer Valley land purchase and US plant proposal)",
+      "ja": "Taiwan Puritic（ディアバレーの土地取得と米国新工場計画）"
     },
     "layer": "supply",
     "segment": "fab_engineering_facilities",
     "status": "announced",
-    "city": "",
-    "address": "",
-    "position": null,
-    "precision": "unknown",
+    "city": "Phoenix",
+    "address": "Mack Innovation Park, Deer Valley, Phoenix, AZ (APN 210-07-180)",
+    "position": [
+      -112.092843,
+      33.703734
+    ],
+    "precision": "address",
+    "addressKind": "parcel",
     "projectId": "propersys-us-plant",
     "description": {
       "zh": "和淞的美國新廠計畫獲董事會核准。公司另在鹿谷購入土地，土地交易和建廠預算分開計算。",
@@ -7622,18 +8274,35 @@
     ],
     "photos": [
       {
-        "file": "tw-propersys-project.jpg",
-        "caption": "Phoenix · 2024",
-        "credit": "Weridman21213",
-        "license": "CC0",
-        "source": "Phoenix_Skyline_from_a_plan.jpg"
+        "file": "identity-propersys-project.png",
+        "caption": {
+          "zh": "和淞科技企業標誌",
+          "en": "Taiwan Puritic logo",
+          "ja": "Taiwan Puriticのロゴ"
+        },
+        "credit": "Taiwan Puritic",
+        "license": "press",
+        "source": "https://www.jtpc.com.tw/index",
+        "logo": "light"
       }
     ],
     "sources": [
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27210-07-180%27&outFields=APN%2CADDRESS%2CCITY%2COWNER%2CASSESSOR_LOT_AREA&outSR=4326&f=pjson",
+      "https://www.orionprop.com/topfive/taiwan-based-firms-acquire-land-at-mack-innovation-park-amid-tsmc-buildout/",
+      "https://m.moneydj.com/f1a.aspx?a=7da36f88-47ca-424b-9bfa-98fec608a4f3&c=MB06",
       "https://en.jtpc.com.tw/ServiceLocations",
       "https://company.alphakyc.com/zh/97097825"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-27",
+      "source": "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27210-07-180%27&outFields=APN%2CADDRESS%2CCITY%2COWNER%2CASSESSOR_LOT_AREA&outSR=4326&f=pjson",
+      "note": {
+        "zh": "圖釘僅標示 Propersys 在鹿谷購入的 21.48 英畝土地。新廠預算公告未指明廠址，尚未確認新廠會建在這裡。",
+        "en": "The pin marks the 21.48 acres Propersys purchased in Deer Valley. The plant budget announcement did not specify a site, so construction here is unconfirmed.",
+        "ja": "ピンは Propersys がディアバレーで取得した21.48エーカーの土地を示します。新工場の予算発表に所在地の記載はなく、この土地での建設は未確認です。"
+      }
+    }
   },
   "jp:tokccaz": {
     "companyId": "tokccaz",
@@ -7696,7 +8365,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-tokccaz.png",
+        "caption": {
+          "zh": "合資方 TOK America 所屬的東京應化集團標誌",
+          "en": "Tokyo Ohka Kogyo group logo for joint venture partner TOK America",
+          "ja": "合弁出資元の TOK America が属する東京応化工業グループのロゴ"
+        },
+        "credit": "Tokyo Ohka Kogyo",
+        "license": "press",
+        "source": "https://www.tok.co.jp/eng/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:jx-advanced-metals": {
@@ -7776,7 +8458,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-jx-advanced-metals.png",
+        "caption": {
+          "zh": "美國 JX 金屬企業標誌",
+          "en": "JX Advanced Metals USA logo",
+          "ja": "JX金属米国法人のロゴ"
+        },
+        "credit": "JX Advanced Metals USA",
+        "license": "press",
+        "source": "https://nmm-jx-group.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-jx-advanced-metals.jpg",
+        "caption": {
+          "zh": "JX 金屬梅薩廠外觀",
+          "en": "JX Advanced Metals’ Mesa plant",
+          "ja": "JX金属メサ工場の外観"
+        },
+        "credit": "JX Advanced Metals",
+        "license": "press",
+        "source": "https://www.jx-nmm.com/english/newsrelease/fy2024/20241125_02.html"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:jx-chandler": {
@@ -7848,7 +8554,44 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-jx-advanced-metals.png",
+        "caption": {
+          "zh": "美國 JX 金屬企業標誌",
+          "en": "JX Advanced Metals USA logo",
+          "ja": "JX金属米国法人のロゴ"
+        },
+        "credit": "JX Advanced Metals USA",
+        "license": "press",
+        "source": "https://nmm-jx-group.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-jx-chandler-local.jpg",
+        "caption": {
+          "zh": "JX 在 Chandler 的舊廠外觀與 JX Nippon Mining & Metals 招牌",
+          "en": "JX’s Chandler facility and its former JX Nippon Mining & Metals signage",
+          "ja": "チャンドラー工場の外観と旧社名JX Nippon Mining & Metalsの看板"
+        },
+        "credit": "JX Advanced Metals USA",
+        "license": "press",
+        "source": "https://www.linkedin.com/company/jx-nippon-mining-metals-usa-inc/",
+        "ratio": "1128/191"
+      },
+      {
+        "file": "jp-jx-chandler.jpg",
+        "caption": {
+          "zh": "JX 美國官網展示的金屬加工件",
+          "en": "Metal component shown by JX Advanced Metals USA",
+          "ja": "JX米国法人が紹介する金属加工品"
+        },
+        "credit": "JX Advanced Metals USA",
+        "license": "press",
+        "source": "https://nmm-jx-group.com/",
+        "ratio": "1600/700"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:sumco": {
@@ -7919,7 +8662,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-sumco.png",
+        "caption": {
+          "zh": "SUMCO 集團標誌",
+          "en": "SUMCO logo",
+          "ja": "SUMCOのロゴ"
+        },
+        "credit": "SUMCO",
+        "license": "press",
+        "source": "https://www.sumcosi.com/english/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-sumco.jpg",
+        "caption": {
+          "zh": "SUMCO 鳳凰城廠主樓",
+          "en": "Main building at SUMCO’s Phoenix plant",
+          "ja": "SUMCOフェニックス工場の本館"
+        },
+        "credit": "SUMCO USA",
+        "license": "press",
+        "source": "https://www.sumcousa.com/phoenix/",
+        "ratio": "1000/451"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:fujifilm-electronic-materials": {
@@ -7982,7 +8750,42 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-fujifilm-warehouse.png",
+        "caption": {
+          "zh": "富士軟片集團標誌",
+          "en": "FUJIFILM group logo",
+          "ja": "富士フイルムグループのロゴ"
+        },
+        "credit": "FUJIFILM",
+        "license": "press",
+        "source": "https://www.fujifilm.com/us/en",
+        "logo": "light"
+      },
+      {
+        "file": "jp-fujifilm-electronic-materials-local.jpg",
+        "caption": {
+          "zh": "2019 年富士軟片梅薩電子材料廠擴建動土典禮",
+          "en": "Groundbreaking for Fujifilm’s Mesa electronic materials expansion in 2019",
+          "ja": "富士フイルムのメサ電子材料工場増設起工式（2019年）"
+        },
+        "credit": "FUJIFILM / PR Newswire",
+        "license": "press",
+        "source": "https://www.prnewswire.com/news-releases/fujifilm-is-breaking-ground-to-expand-its-electronic-materials-facility-in-mesa-arizona-300804983.html"
+      },
+      {
+        "file": "jp-fujifilm-electronic-materials.jpg",
+        "caption": {
+          "zh": "富士軟片擴廠報導中的無塵室晶圓作業",
+          "en": "Cleanroom wafer handling featured in coverage of Fujifilm’s expansion",
+          "ja": "富士フイルム増設報道で紹介されたクリーンルームでのウェーハ作業"
+        },
+        "credit": "AZ Big Media",
+        "license": "press",
+        "source": "https://azbigmedia.com/business/fujifilm-completes-88m-expansion-in-mesa-adding-120-jobs/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:tel": {
@@ -8045,7 +8848,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-tel.png",
+        "caption": {
+          "zh": "東京威力科創 TEL企業標誌",
+          "en": "Tokyo Electron logo",
+          "ja": "Tokyo Electronのロゴ"
+        },
+        "credit": "Tokyo Electron",
+        "license": "press",
+        "source": "https://www.tel.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-tel.jpg",
+        "caption": {
+          "zh": "東京威力科創歷史設備 · 高壓氧化爐",
+          "en": "Tokyo Electron’s historic high-pressure oxidation furnace",
+          "ja": "東京エレクトロンの高圧酸化炉（社史資料）"
+        },
+        "credit": "Tokyo Electron",
+        "license": "press",
+        "source": "https://www.tel.com/about/milestones/index.html",
+        "ratio": "portrait"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:tel-2": {
@@ -8108,7 +8936,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-tel.png",
+        "caption": {
+          "zh": "東京威力科創 TEL企業標誌",
+          "en": "Tokyo Electron logo",
+          "ja": "Tokyo Electronのロゴ"
+        },
+        "credit": "Tokyo Electron",
+        "license": "press",
+        "source": "https://www.tel.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-tel-2.jpg",
+        "caption": {
+          "zh": "東京威力科創歷史設備 · 離子植入機",
+          "en": "Ion implantation equipment from Tokyo Electron’s archives",
+          "ja": "東京エレクトロンの社史に掲載されたイオン注入装置"
+        },
+        "credit": "Tokyo Electron",
+        "license": "press",
+        "source": "https://www.tel.com/about/milestones/index.html",
+        "ratio": "portrait"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:sumitomo-chemical": {
@@ -8173,7 +9026,44 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-sumitomo-chemical.png",
+        "caption": {
+          "zh": "住友化學先進技術公司標誌",
+          "en": "Sumitomo Chemical Advanced Technologies logo",
+          "ja": "住友化学アドバンストテクノロジーズのロゴ"
+        },
+        "credit": "Sumitomo Chemical Advanced Technologies",
+        "license": "press",
+        "source": "https://sumichem-at.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-sumitomo-chemical-local.jpg",
+        "caption": {
+          "zh": "住友化學鳳凰城據點入口與招牌",
+          "en": "Entrance and signage at Sumitomo Chemical’s Phoenix facility",
+          "ja": "住友化学フェニックス拠点の玄関と社名看板"
+        },
+        "credit": "Sumitomo Chemical Advanced Technologies",
+        "license": "press",
+        "source": "https://www.linkedin.com/company/sumitomo-chemical-advanced-technologies",
+        "ratio": "1440/1920"
+      },
+      {
+        "file": "jp-sumitomo-chemical.jpg",
+        "caption": {
+          "zh": "住友化學的磊晶製程作業照",
+          "en": "Wafer handling in Sumitomo Chemical’s epitaxy process",
+          "ja": "住友化学のエピタキシャル工程でのウェーハ取り扱い"
+        },
+        "credit": "Sumitomo Chemical Advanced Technologies",
+        "license": "press",
+        "source": "https://sumichem-at.com/our-business/epitaxial-manufacturing/",
+        "ratio": "portrait"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:matheson-mesa": {
@@ -8244,7 +9134,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-matheson-phoenix.png",
+        "caption": {
+          "zh": "日本酸素集團標誌",
+          "en": "Nippon Sanso group logo",
+          "ja": "日本酸素グループのロゴ"
+        },
+        "credit": "Nippon Sanso Matheson",
+        "license": "press",
+        "source": "https://us.nipponsanso.com/stores/matheson-phoenix/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-matheson-mesa.jpg",
+        "caption": {
+          "zh": "2019 年美國焊接學會參訪梅薩空氣分離廠",
+          "en": "American Welding Society visit to the Mesa air separation plant, 2019",
+          "ja": "米国溶接協会によるメサ空気分離工場の見学（2019年）"
+        },
+        "credit": "American Welding Society Arizona Section",
+        "license": "press",
+        "source": "https://sections.aws.org/arizona/photos/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:matheson-phoenix": {
@@ -8308,7 +9222,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-matheson-phoenix.png",
+        "caption": {
+          "zh": "日本酸素集團標誌",
+          "en": "Nippon Sanso group logo",
+          "ja": "日本酸素グループのロゴ"
+        },
+        "credit": "Nippon Sanso Matheson",
+        "license": "press",
+        "source": "https://us.nipponsanso.com/stores/matheson-phoenix/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-matheson-phoenix.jpg",
+        "caption": {
+          "zh": "日本酸素美國電子氣體業務的純化設備",
+          "en": "Purification equipment featured by Nippon Sanso’s US electronics business",
+          "ja": "日本酸素の米国電子材料ガス事業で紹介する精製装置"
+        },
+        "credit": "Nippon Sanso Matheson",
+        "license": "press",
+        "source": "https://us.nipponsanso.com/industries/electronics/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:fujifilm-warehouse": {
@@ -8372,7 +9310,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-fujifilm-warehouse.png",
+        "caption": {
+          "zh": "富士軟片集團標誌",
+          "en": "FUJIFILM group logo",
+          "ja": "富士フイルムグループのロゴ"
+        },
+        "credit": "FUJIFILM",
+        "license": "press",
+        "source": "https://www.fujifilm.com/us/en",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:mgc-pure-chemicals": {
@@ -8435,7 +9386,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-mgc-pure-chemicals.png",
+        "caption": {
+          "zh": "三菱瓦斯化學旗下 MGC Pure Chemicals America 標誌",
+          "en": "MGC Pure Chemicals America logo",
+          "ja": "MGCピュアケミカルズ・アメリカのロゴ"
+        },
+        "credit": "MGC Pure Chemicals America",
+        "license": "press",
+        "source": "https://www.mgcpure.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-mgc-pure-chemicals.jpg",
+        "caption": {
+          "zh": "三菱瓦斯化學梅薩廠第一期擴建剪綵",
+          "en": "Ribbon-cutting for phase one of MPCA’s Mesa expansion",
+          "ja": "メサ工場第1期増設の記念式典"
+        },
+        "credit": "Arizona Commerce Authority",
+        "license": "press",
+        "source": "https://www.azcommerce.com/news-events/news/2026/12/mgc-pure-chemicals-expansion/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:moses-lake-industries": {
@@ -8498,7 +9473,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-moses-lake-industries.png",
+        "caption": {
+          "zh": "多摩化學旗下 Moses Lake Industries 標誌",
+          "en": "Moses Lake Industries logo",
+          "ja": "モーゼスレイク・インダストリーズのロゴ"
+        },
+        "credit": "Moses Lake Industries",
+        "license": "press",
+        "source": "https://mlindustries.com/",
+        "logo": "dark"
+      },
+      {
+        "file": "jp-moses-lake-industries.jpg",
+        "caption": {
+          "zh": "多摩化學旗下 MLI 的梅薩中心開幕",
+          "en": "Opening of MLI’s Mesa center",
+          "ja": "MLIメサ拠点の開所式"
+        },
+        "credit": "Greater Phoenix Economic Council",
+        "license": "press",
+        "source": "https://www.gpec.org/news/press-releases/moses-lake-industries-opens-manufacturing-rd-center-mesa/",
+        "ratio": "1200/630"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:lintec": {
@@ -8555,7 +9555,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-lintec.png",
+        "caption": {
+          "zh": "琳得科 LINTEC企業標誌",
+          "en": "LINTEC of America logo",
+          "ja": "LINTEC of Americaのロゴ"
+        },
+        "credit": "LINTEC of America",
+        "license": "press",
+        "source": "https://lintec-usa.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-lintec.jpg",
+        "caption": {
+          "zh": "琳得科晶圓用膠帶及薄膜產品",
+          "en": "LINTEC wafer tapes and films",
+          "ja": "リンテックのウェーハ用テープとフィルム"
+        },
+        "credit": "LINTEC of America",
+        "license": "press",
+        "source": "https://lintec-usa.com/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:shin-etsu-microsi": {
@@ -8626,7 +9650,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-shin-etsu-microsi.png",
+        "caption": {
+          "zh": "信越 MicroSi企業標誌",
+          "en": "Shin-Etsu MicroSi logo",
+          "ja": "Shin-Etsu MicroSiのロゴ"
+        },
+        "credit": "Shin-Etsu MicroSi",
+        "license": "press",
+        "source": "https://www.microsi.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-shin-etsu-microsi.jpg",
+        "caption": {
+          "zh": "信越 MicroSi 針筒裝導熱材料",
+          "en": "Shin-Etsu MicroSi thermal material syringes",
+          "ja": "信越MicroSiのシリンジ入り熱伝導材料"
+        },
+        "credit": "Shin-Etsu MicroSi",
+        "license": "press",
+        "source": "https://www.microsi.com/blog/shin-etsu-microsi-eclipses-milestone-50-millionth-thermal-interface-syringe-package-sold/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:phoenix-welding": {
@@ -8697,7 +9745,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-phoenix-welding.png",
+        "caption": {
+          "zh": "Phoenix Welding Supply 企業標誌",
+          "en": "Phoenix Welding Supply logo",
+          "ja": "フェニックス・ウェルディング・サプライのロゴ"
+        },
+        "credit": "Phoenix Welding Supply",
+        "license": "press",
+        "source": "https://phxwelding.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-phoenix-welding.jpg",
+        "caption": {
+          "zh": "Phoenix Welding Supply 鳳凰城總部",
+          "en": "Phoenix Welding Supply headquarters",
+          "ja": "フェニックス・ウェルディング・サプライ本社"
+        },
+        "credit": "Phoenix Welding Supply",
+        "license": "press",
+        "source": "https://phxwelding.com/locations/phoenix-branch/",
+        "ratio": "920/415"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:wacom-quartz": {
@@ -8760,7 +9833,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-wacom-quartz.png",
+        "caption": {
+          "zh": "Wacom Quartz標誌",
+          "en": "Wacom Quartz logo",
+          "ja": "Wacom Quartzのロゴ"
+        },
+        "credit": "Wacom Quartz",
+        "license": "press",
+        "source": "https://www.wacomquartz.com/",
+        "logo": "black"
+      },
+      {
+        "file": "jp-wacom-quartz.jpg",
+        "caption": {
+          "zh": "Wacom Quartz 鳳凰城廠房",
+          "en": "Wacom Quartz plant in Phoenix",
+          "ja": "Wacom Quartzフェニックス工場"
+        },
+        "credit": "Wacom Quartz",
+        "license": "press",
+        "source": "https://www.wacomquartz.com/about.htm"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:screen": {
@@ -8823,7 +9920,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-screen.png",
+        "caption": {
+          "zh": "SCREEN企業標誌",
+          "en": "SCREEN SPE USA logo",
+          "ja": "SCREEN SPE USAのロゴ"
+        },
+        "credit": "SCREEN SPE USA",
+        "license": "press",
+        "source": "https://www.screen-spe.com/us/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:screen-2": {
@@ -8886,7 +9996,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-screen.png",
+        "caption": {
+          "zh": "SCREEN企業標誌",
+          "en": "SCREEN SPE USA logo",
+          "ja": "SCREEN SPE USAのロゴ"
+        },
+        "credit": "SCREEN SPE USA",
+        "license": "press",
+        "source": "https://www.screen-spe.com/us/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:disco": {
@@ -8937,7 +10060,31 @@
         "support": "https://www.disco.co.jp/jp/network/"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-disco.png",
+        "caption": {
+          "zh": "DISCO企業標誌",
+          "en": "DISCO logo",
+          "ja": "DISCOのロゴ"
+        },
+        "credit": "DISCO",
+        "license": "press",
+        "source": "https://www.disco.co.jp/eg/",
+        "logo": "dark"
+      },
+      {
+        "file": "jp-disco.jpg",
+        "caption": {
+          "zh": "DISCO 早期 DAD-2H 晶圓切割機",
+          "en": "DISCO’s early DAD-2H dicing saw",
+          "ja": "ディスコの初期のダイシングソーDAD-2H"
+        },
+        "credit": "EE Times Japan",
+        "license": "press",
+        "source": "https://eetimes.itmedia.co.jp/ee/articles/2601/05/news016.html"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:hitachi": {
@@ -9001,7 +10148,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-hitachi.png",
+        "caption": {
+          "zh": "日立集團標誌",
+          "en": "Hitachi group logo",
+          "ja": "日立グループのロゴ"
+        },
+        "credit": "Hitachi",
+        "license": "press",
+        "source": "https://www.hitachi.com/en/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:essai": {
@@ -9065,7 +10225,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-essai.png",
+        "caption": {
+          "zh": "Essai 所屬的 Advantest 集團標誌",
+          "en": "Advantest group logo for Essai",
+          "ja": "Essai が属するアドバンテストグループのロゴ"
+        },
+        "credit": "Advantest",
+        "license": "press",
+        "source": "https://www.advantest.com/en/about/offices/essai/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:essai-2": {
@@ -9129,7 +10302,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-essai.png",
+        "caption": {
+          "zh": "Essai 所屬的 Advantest 集團標誌",
+          "en": "Advantest group logo for Essai",
+          "ja": "Essai が属するアドバンテストグループのロゴ"
+        },
+        "credit": "Advantest",
+        "license": "press",
+        "source": "https://www.advantest.com/en/about/offices/essai/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:essai-3": {
@@ -9193,7 +10379,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-essai.png",
+        "caption": {
+          "zh": "Essai 所屬的 Advantest 集團標誌",
+          "en": "Advantest group logo for Essai",
+          "ja": "Essai が属するアドバンテストグループのロゴ"
+        },
+        "credit": "Advantest",
+        "license": "press",
+        "source": "https://www.advantest.com/en/about/offices/essai/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:lasertec": {
@@ -9217,12 +10416,12 @@
       -112.117189,
       33.720543
     ],
-    "precision": "city",
+    "precision": "address",
     "aliases": "Lasertec Corporation",
     "description": {
-      "zh": "Lasertec 開發光罩與晶圓檢測設備。公司網站列有亞利桑那州據點，未註明門牌。",
-      "en": "Lasertec develops mask and wafer inspection equipment. Its directory lists an Arizona location without a street address.",
-      "ja": "レーザーテックはマスクやウェーハの検査装置を開発しています。公式サイトではアリゾナ州の拠点の番地は公表されていません。"
+      "zh": "Lasertec 開發光罩與晶圓檢測設備，亞利桑那州辦公室位於鳳凰城北部。",
+      "en": "Lasertec develops mask and wafer inspection equipment. Its Arizona office is in north Phoenix.",
+      "ja": "レーザーテックはマスクやウェーハの検査装置を開発しています。アリゾナ州の拠点はフェニックス北部にあります。"
     },
     "events": [
       {
@@ -9244,17 +10443,47 @@
         "support": "https://www.lasertec.co.jp/en/company/agent.html"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-lasertec.png",
+        "caption": {
+          "zh": "Lasertec企業標誌",
+          "en": "Lasertec logo",
+          "ja": "Lasertecのロゴ"
+        },
+        "credit": "Lasertec",
+        "license": "press",
+        "source": "https://www.lasertec.co.jp/en/",
+        "logo": "dark"
+      },
+      {
+        "file": "jp-lasertec.jpg",
+        "caption": {
+          "zh": "Lasertec 企業沿革收錄的檢測設備",
+          "en": "Inspection equipment from Lasertec’s corporate archives",
+          "ja": "レーザーテックの社史に掲載された検査装置"
+        },
+        "credit": "Lasertec",
+        "license": "press",
+        "source": "https://www.lasertec.co.jp/en/company/history.html"
+      }
+    ],
     "historyChecked": "2026-12-27",
     "review": {
       "date": "2026-12-27",
-      "source": "https://static.bizprofile.net/az/7/0/1/2/8/0/7012800.pdf",
+      "source": "https://www.bizprofile.net/az/phoenix/lasertec-u-s-a",
       "note": {
-        "zh": "2025 年州申報文件列 Scottsdale，企業資料庫另列 Phoenix。門牌仍待確認，僅示意城市。",
-        "en": "A 2025 state filing lists Scottsdale, while a business database lists Phoenix. The street address remains unconfirmed. Only the city is shown.",
-        "ja": "2025年の州への届出はスコッツデール、企業データベースはフェニックスを記載。番地は未確認のため、都市のみを表示します。"
+        "zh": "2025 年 11 月裝修許可 BLD-25019650 和 2026 年 9 月州登記資料均指向 Norterra 的 110 室。先前的州年報列 Scottsdale。",
+        "en": "November 2025 permit BLD-25019650 and the September 2026 registry extract both identify Suite 110 at Norterra. An earlier annual report listed Scottsdale.",
+        "ja": "2025年11月の内装工事許可 BLD-25019650 と2026年9月の州登記データは、ともに Norterra の110号室を記載しています。以前の年次報告書はスコッツデールの住所でした。"
       }
-    }
+    },
+    "sources": [
+      "https://www.bizprofile.net/az/phoenix/lasertec-u-s-a",
+      "https://www.buildzoom.com/contractor/renault-moran-construction-llc-az",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27210-04-015B%27&outFields=APN%2CADDRESS%2CCITY&outSR=4326&f=pjson",
+      "https://static.bizprofile.net/az/7/0/1/2/8/0/7012800.pdf"
+    ]
   },
   "jp:accretech": {
     "companyId": "accretech",
@@ -9308,7 +10537,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-accretech.png",
+        "caption": {
+          "zh": "東京精密企業標誌",
+          "en": "ACCRETECH logo",
+          "ja": "ACCRETECHのロゴ"
+        },
+        "credit": "ACCRETECH",
+        "license": "press",
+        "source": "https://www.accretech.com/en/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-accretech.webp",
+        "caption": {
+          "zh": "東京精密歷史展場",
+          "en": "Tokyo Seimitsu exhibition stand from the company archives",
+          "ja": "東京精密の社史に残る展示ブース"
+        },
+        "credit": "ACCRETECH",
+        "license": "press",
+        "source": "https://www.accretech.com/en/company/history.html"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:kokusai": {
@@ -9363,7 +10616,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-kokusai.png",
+        "caption": {
+          "zh": "國際電氣企業標誌",
+          "en": "Kokusai Electric logo",
+          "ja": "Kokusai Electricのロゴ"
+        },
+        "credit": "Kokusai Electric",
+        "license": "press",
+        "source": "https://www.kokusai-electric.com/en/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-kokusai.jpg",
+        "caption": {
+          "zh": "國際電氣設備沿革中的 QLV2",
+          "en": "QLV2 system from Kokusai Electric’s archives",
+          "ja": "KOKUSAI ELECTRICの社史に掲載されたQLV2"
+        },
+        "credit": "Kokusai Electric",
+        "license": "press",
+        "source": "https://www.kokusai-electric.com/en/company/history"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:kokusai-2": {
@@ -9418,7 +10695,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-kokusai.png",
+        "caption": {
+          "zh": "國際電氣企業標誌",
+          "en": "Kokusai Electric logo",
+          "ja": "Kokusai Electricのロゴ"
+        },
+        "credit": "Kokusai Electric",
+        "license": "press",
+        "source": "https://www.kokusai-electric.com/en/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-kokusai-2.jpg",
+        "caption": {
+          "zh": "國際電氣 ULTIMATE 系列設備",
+          "en": "Kokusai Electric ULTIMATE series system",
+          "ja": "KOKUSAI ELECTRICのULTIMATEシリーズ"
+        },
+        "credit": "Kokusai Electric",
+        "license": "press",
+        "source": "https://www.kokusai-electric.com/en/company/history"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:ebara": {
@@ -9475,7 +10776,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-ebara.png",
+        "caption": {
+          "zh": "荏原美國公司 EBARA Technologies企業標誌",
+          "en": "EBARA Technologies logo",
+          "ja": "EBARA Technologiesのロゴ"
+        },
+        "credit": "EBARA Technologies",
+        "license": "press",
+        "source": "https://www.ebaratech.com/about-ebara/contact/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:horiba": {
@@ -9538,7 +10852,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-horiba.png",
+        "caption": {
+          "zh": "堀場製作所企業標誌",
+          "en": "HORIBA logo",
+          "ja": "HORIBAのロゴ"
+        },
+        "credit": "HORIBA",
+        "license": "press",
+        "source": "https://www.horiba.com/int/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-horiba.jpg",
+        "caption": {
+          "zh": "堀場製作所早期廠房歷史照",
+          "en": "Early HORIBA premises from the company archives",
+          "ja": "堀場製作所の初期の社屋"
+        },
+        "credit": "HORIBA",
+        "license": "press",
+        "source": "https://www.horiba.com/pol/company/about-horiba/history/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:daifuku": {
@@ -9597,7 +10935,32 @@
         "support": "https://brand.daifukuna.com/Documents/Daifuku_CRUS_Customer_Supplier_Letter_1201023.pdf#page=1"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-daifuku.png",
+        "caption": {
+          "zh": "大福 Daifuku企業標誌",
+          "en": "Daifuku logo",
+          "ja": "Daifukuのロゴ"
+        },
+        "credit": "Daifuku",
+        "license": "press",
+        "source": "https://www.daifuku.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-daifuku.jpg",
+        "caption": {
+          "zh": "大福 Cleanway 無塵室搬運系統",
+          "en": "Daifuku Cleanway cleanroom transport system",
+          "ja": "ダイフクのクリーンルーム搬送システム「クリーンウェイ」"
+        },
+        "credit": "Daifuku",
+        "license": "press",
+        "source": "https://www.daifuku.com/daifuku-square/article/001037/",
+        "ratio": "portrait"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:towa": {
@@ -9652,7 +11015,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-towa.png",
+        "caption": {
+          "zh": "TOWA企業標誌",
+          "en": "TOWA logo",
+          "ja": "TOWAのロゴ"
+        },
+        "credit": "TOWA",
+        "license": "press",
+        "source": "https://www.towajapan.co.jp/en/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-towa.png",
+        "caption": {
+          "zh": "TOWA 半導體封裝設備 PMC2030-D",
+          "en": "TOWA PMC2030-D chip packaging equipment",
+          "ja": "TOWAの半導体封止装置PMC2030-D"
+        },
+        "credit": "TOWA",
+        "license": "press",
+        "source": "https://www.towajapan.co.jp/en/network/global/northamerica/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:tocalo": {
@@ -9726,7 +11113,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-tocalo.png",
+        "caption": {
+          "zh": "TOCALO 企業標誌",
+          "en": "TOCALO logo",
+          "ja": "トーカロのロゴ"
+        },
+        "credit": "TOCALO",
+        "license": "press",
+        "source": "https://www.tocalo.co.jp/english/index.html",
+        "logo": "light"
+      },
+      {
+        "file": "jp-tocalo.jpg",
+        "caption": {
+          "zh": "TOCALO 租用的錢德勒廠房",
+          "en": "TOCALO’s leased building in Chandler",
+          "ja": "トーカロがチャンドラーで賃借した建物"
+        },
+        "credit": "Greater Phoenix Economic Council",
+        "license": "press",
+        "source": "https://www.gpec.org/news/press-releases/tocalo-opens-semiconductor-facility-chandler/",
+        "ratio": "1200/630"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:pentagon": {
@@ -9789,7 +11201,20 @@
         "support": "https://www.azcommerce.com/news-events/news/2024/2/pentagon-technologies-to-build-semiconductor-equipment-cleaning-facility-in-mesa/"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-pentagon.png",
+        "caption": {
+          "zh": "Pentagon Technologies企業標誌",
+          "en": "Pentagon Technologies logo",
+          "ja": "Pentagon Technologiesのロゴ"
+        },
+        "credit": "Pentagon Technologies",
+        "license": "press",
+        "source": "https://pen-tec.com/",
+        "logo": "dark"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:pentagon-2": {
@@ -9845,7 +11270,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-pentagon.png",
+        "caption": {
+          "zh": "Pentagon Technologies企業標誌",
+          "en": "Pentagon Technologies logo",
+          "ja": "Pentagon Technologiesのロゴ"
+        },
+        "credit": "Pentagon Technologies",
+        "license": "press",
+        "source": "https://pen-tec.com/",
+        "logo": "dark"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:fm-roosevelt": {
@@ -9866,10 +11304,10 @@
     "city": "Phoenix",
     "address": "2104 W Roosevelt St, Building D, Phoenix, AZ 85009",
     "position": [
-      -112.104873,
-      33.457365
+      -112.104802,
+      33.458564
     ],
-    "precision": "city",
+    "precision": "address",
     "facilities": [
       {
         "id": "fm-roosevelt",
@@ -9902,17 +11340,46 @@
         "support": "https://www.phoenix.gov/content/dam/phoenix/waterservicessite/documents/2024_IPP_Annual_Report_Final.pdf#page=9"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-fm-roosevelt.png",
+        "caption": {
+          "zh": "FM Industries 企業標誌",
+          "en": "FM Industries logo",
+          "ja": "FM Industriesのロゴ"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-fm-roosevelt.jpg",
+        "caption": {
+          "zh": "FM Industries Roosevelt 據點外觀",
+          "en": "FM Industries Roosevelt facility",
+          "ja": "FM Industries Roosevelt拠点の外観"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/about/locations/"
+      }
+    ],
     "historyChecked": "2026-12-27",
     "review": {
       "date": "2026-12-27",
       "source": "https://www.phoenix.gov/content/dam/phoenix/waterservicessite/documents/2025_IPP_Annual_Report_Final.pdf#page=17",
       "note": {
-        "zh": "市府年報列 2104 號 D 棟，與公司據點頁標題的門牌不同。圖上只標示城市。",
-        "en": "The city lists Building D at 2104. The company directory heading gives a different street number, so the map shows only the city.",
-        "ja": "市の年報には2104番地のD棟と記載されています。企業の拠点一覧の見出しとは番地が異なるため、地図は都市のみの表示です。"
+        "zh": "市府連續兩年把這座廠列在 2104 號 D 棟。圖釘依 2104 號的地籍位置標示。",
+        "en": "Phoenix lists Building D at 2104 W Roosevelt St in two consecutive facility reports. The pin marks the parcel for 2104.",
+        "ja": "フェニックス市の施設一覧には2年連続で2104番地のD棟と記載されています。ピンは2104番地の区画を示します。"
       }
-    }
+    },
+    "sources": [
+      "https://www.phoenix.gov/content/dam/phoenix/waterservicessite/documents/2025_IPP_Annual_Report_Final.pdf#page=17",
+      "https://fmindustries.com/about/locations/",
+      "https://maps.phoenix.gov/pub/rest/services/Public/COUNTY_PARCELS/MapServer/0/query?where=APN%3D%27109-02-062%27&outFields=APN%2CADDRESS%2CCITY&outSR=4326&f=pjson"
+    ]
   },
   "jp:fm-magnolia": {
     "companyId": "fm-industries",
@@ -9968,7 +11435,31 @@
         "support": "https://www.phoenix.gov/content/dam/phoenix/waterservicessite/documents/2025_IPP_Annual_Report_Final.pdf"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-fm-roosevelt.png",
+        "caption": {
+          "zh": "FM Industries 企業標誌",
+          "en": "FM Industries logo",
+          "ja": "FM Industriesのロゴ"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-fm-magnolia.jpg",
+        "caption": {
+          "zh": "FM Industries Magnolia 據點外觀",
+          "en": "FM Industries Magnolia facility",
+          "ja": "FM Industries Magnolia拠点の外観"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/about/locations/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:fm-riverpoint": {
@@ -10043,7 +11534,31 @@
         "support": "https://www.ngk.co.jp/news/2025/20251031_5.html"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-fm-roosevelt.png",
+        "caption": {
+          "zh": "FM Industries 企業標誌",
+          "en": "FM Industries logo",
+          "ja": "FM Industriesのロゴ"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-fm-riverpoint.jpg",
+        "caption": {
+          "zh": "FM Industries Riverpoint 據點外觀",
+          "en": "FM Industries Riverpoint facility",
+          "ja": "FM Industries Riverpoint拠点の外観"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/about/locations/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:fm-broadway": {
@@ -10099,7 +11614,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-fm-roosevelt.png",
+        "caption": {
+          "zh": "FM Industries 企業標誌",
+          "en": "FM Industries logo",
+          "ja": "FM Industriesのロゴ"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-fm-broadway.jpg",
+        "caption": {
+          "zh": "FM Industries Broadway 據點外觀",
+          "en": "FM Industries Broadway facility",
+          "ja": "FM Industries Broadway拠点の外観"
+        },
+        "credit": "FM Industries",
+        "license": "press",
+        "source": "https://fmindustries.com/about/locations/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:teikoku": {
@@ -10148,7 +11687,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-teikoku.png",
+        "caption": {
+          "zh": "帝國貼膜系統標誌",
+          "en": "Teikoku Taping System logo",
+          "ja": "Teikoku Taping Systemのロゴ"
+        },
+        "credit": "Teikoku Taping System",
+        "license": "press",
+        "source": "https://www.teikoku-taping.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-teikoku.webp",
+        "caption": {
+          "zh": "鳳凰城美國辦公室入口",
+          "en": "Phoenix office entrance",
+          "ja": "フェニックス事務所の入口"
+        },
+        "credit": "Teikoku Taping System",
+        "license": "press",
+        "source": "https://www.teikoku-taping.com/company/tts-group/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:tesec": {
@@ -10204,7 +11767,32 @@
         "support": "https://www.tesec.co.jp/en/corporate/sales/"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-tesec.png",
+        "caption": {
+          "zh": "TESEC企業標誌",
+          "en": "TESEC logo",
+          "ja": "TESECのロゴ"
+        },
+        "credit": "TESEC",
+        "license": "press",
+        "source": "https://www.tesecinc.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-tesec.jpg",
+        "caption": {
+          "zh": "TESEC 亞利桑那辦公室",
+          "en": "TESEC Arizona office",
+          "ja": "テセックのアリゾナ事務所"
+        },
+        "credit": "TESEC",
+        "license": "press",
+        "source": "https://www.tesecinc.com/about/",
+        "ratio": "320/160"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:gigaphoton": {
@@ -10259,7 +11847,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-gigaphoton.png",
+        "caption": {
+          "zh": "Gigaphoton企業標誌",
+          "en": "Gigaphoton logo",
+          "ja": "Gigaphotonのロゴ"
+        },
+        "credit": "Gigaphoton",
+        "license": "press",
+        "source": "https://www.gigaphoton.com/en",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:cleanpart": {
@@ -10308,7 +11909,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-cleanpart.png",
+        "caption": {
+          "zh": "Cleanpart 所屬的三菱化學集團標誌",
+          "en": "Logo of Mitsubishi Chemical Group, parent of Cleanpart",
+          "ja": "Cleanpartが属する三菱ケミカルグループのロゴ"
+        },
+        "credit": "Mitsubishi Chemical Group",
+        "license": "press",
+        "source": "https://www.mcgc.com/english/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-cleanpart.jpg",
+        "caption": {
+          "zh": "三菱化學展示的 Cleanpart 零件清洗作業",
+          "en": "Cleanpart component cleaning shown by Mitsubishi Chemical",
+          "ja": "三菱ケミカルが紹介する Cleanpart の部品洗浄作業"
+        },
+        "credit": "Mitsubishi Chemical",
+        "license": "press",
+        "source": "https://www.cleanpart.com/Services-Products/Engineering/Quality-Management"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:renesas-tempe": {
@@ -10372,7 +11997,20 @@
         "support": "https://jobs.renesas.com/job/staff-package-design-engineer-in-tempe-arizona-united-states-jid-7104"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-renesas-tempe.png",
+        "caption": {
+          "zh": "瑞薩電子企業標誌",
+          "en": "Renesas logo",
+          "ja": "Renesasのロゴ"
+        },
+        "credit": "Renesas",
+        "license": "press",
+        "source": "https://www.renesas.com/en",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:renesas-chandler": {
@@ -10427,7 +12065,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-renesas-tempe.png",
+        "caption": {
+          "zh": "瑞薩電子企業標誌",
+          "en": "Renesas logo",
+          "ja": "Renesasのロゴ"
+        },
+        "credit": "Renesas",
+        "license": "press",
+        "source": "https://www.renesas.com/en",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:kurita": {
@@ -10490,7 +12141,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-kurita.png",
+        "caption": {
+          "zh": "栗田工業美國公司企業標誌",
+          "en": "Kurita America logo",
+          "ja": "Kurita Americaのロゴ"
+        },
+        "credit": "Kurita America",
+        "license": "press",
+        "source": "https://www.kuritaamerica.com/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:organo": {
@@ -10557,7 +12221,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-organo.png",
+        "caption": {
+          "zh": "奧加諾集團標誌",
+          "en": "Organo group logo",
+          "ja": "オルガノグループのロゴ"
+        },
+        "credit": "Organo Corporation",
+        "license": "press",
+        "source": "https://www.organo.co.jp/en/company/offices",
+        "logo": "light"
+      },
+      {
+        "file": "jp-organo-local.jpg",
+        "caption": {
+          "zh": "奧加諾美國公司鳳凰城辦公室入口",
+          "en": "Organo USA’s Phoenix office entrance",
+          "ja": "オルガノ米国法人のフェニックス事務所入口"
+        },
+        "credit": "Organo USA",
+        "license": "press",
+        "source": "https://organousa.com/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:nidec-sv-probe": {
@@ -10614,7 +12302,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-nidec-sv-probe.png",
+        "caption": {
+          "zh": "尼得科集團標誌",
+          "en": "Nidec group logo",
+          "ja": "ニデックグループのロゴ"
+        },
+        "credit": "Nidec",
+        "license": "press",
+        "source": "https://www.nidec.com/en/",
+        "logo": "light"
+      },
+      {
+        "file": "subject-nidec-tempe.webp",
+        "caption": {
+          "zh": "Nidec SV Probe 在 Tempe 的辦公室外觀",
+          "en": "Nidec SV Probe office in Tempe",
+          "ja": "Nidec SV Probe テンピ事業所の外観"
+        },
+        "credit": "Nidec",
+        "license": "press",
+        "source": "https://www.nidec.com/en/worldwide_new/sales/nidec_sv_probe_inc/",
+        "ratio": "270/206"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:azbil": {
@@ -10672,7 +12385,20 @@
         "support": "https://us.azbil.com/contact-us/"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-azbil.png",
+        "caption": {
+          "zh": "Azbil企業標誌",
+          "en": "Azbil logo",
+          "ja": "Azbilのロゴ"
+        },
+        "credit": "Azbil",
+        "license": "press",
+        "source": "https://www.azbil.com/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:smc": {
@@ -10737,7 +12463,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-smc.png",
+        "caption": {
+          "zh": "SMC企業標誌",
+          "en": "SMC Corporation logo",
+          "ja": "SMC Corporationのロゴ"
+        },
+        "credit": "SMC Corporation",
+        "license": "press",
+        "source": "https://www.smcworld.com/en-jp/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:mcam": {
@@ -10786,7 +12525,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-mcam.png",
+        "caption": {
+          "zh": "三菱化學先進材料美國官網使用的三菱化學美國公司標誌",
+          "en": "Mitsubishi Chemical America logo on the Advanced Materials company page",
+          "ja": "先進材料事業の米国公式ページに掲載された三菱ケミカルアメリカのロゴ"
+        },
+        "credit": "Mitsubishi Chemical America",
+        "license": "press",
+        "source": "https://us.mitsubishi-chemical.com/companies/mitsubishi-chemical-advanced-materials/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-mcam-local.jpg",
+        "caption": {
+          "zh": "三菱化學先進材料 Mesa 創新與技術中心入口",
+          "en": "Entrance to Mitsubishi Chemical Advanced Materials’ Innovation and Technology Center in Mesa",
+          "ja": "三菱ケミカルアドバンスドマテリアルズのメサ技術革新センター入口"
+        },
+        "credit": "Mitsubishi Chemical Advanced Materials",
+        "license": "press",
+        "source": "https://www.youtube.com/watch?v=W1S27V2ffpw"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:ibiden": {
@@ -10851,7 +12614,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-ibiden.png",
+        "caption": {
+          "zh": "揖斐電企業標誌",
+          "en": "IBIDEN logo",
+          "ja": "IBIDENのロゴ"
+        },
+        "credit": "IBIDEN",
+        "license": "press",
+        "source": "https://www.ibiden.com/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:shinko": {
@@ -10915,7 +12691,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-shinko.png",
+        "caption": {
+          "zh": "新光電氣企業標誌",
+          "en": "Shinko Electric logo",
+          "ja": "Shinko Electricのロゴ"
+        },
+        "credit": "Shinko Electric",
+        "license": "press",
+        "source": "https://www.shinko.co.jp/english/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:yamaichi": {
@@ -10972,7 +12761,31 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-yamaichi.png",
+        "caption": {
+          "zh": "山一電機標誌",
+          "en": "Yamaichi Electronics logo",
+          "ja": "Yamaichi Electronicsのロゴ"
+        },
+        "credit": "Yamaichi Electronics",
+        "license": "press",
+        "source": "https://yeu.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-yamaichi.png",
+        "caption": {
+          "zh": "山一電機 Chandler 據點外觀",
+          "en": "Yamaichi’s Chandler facility",
+          "ja": "山一電機チャンドラー拠点の外観"
+        },
+        "credit": "Yamaichi Electronics USA",
+        "license": "press",
+        "source": "https://yeu.com/yamaichi-electronics-arizona/"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:nx-mesa": {
@@ -11027,7 +12840,42 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-nx-mesa.png",
+        "caption": {
+          "zh": "日本通運企業標誌",
+          "en": "Nippon Express logo",
+          "ja": "日本通運のロゴ"
+        },
+        "credit": "Nippon Express",
+        "license": "press",
+        "source": "https://www.nipponexpress.com/press/2023/6-Jul-23-1/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-nx-mesa.jpg",
+        "caption": {
+          "zh": "梅薩半導體物流中心入口",
+          "en": "Mesa Logistics Center entrance",
+          "ja": "メサ物流センター入口"
+        },
+        "credit": "NX Group",
+        "license": "press",
+        "source": "https://www.nipponexpress.com/press/2023/6-Jul-23-1.html"
+      },
+      {
+        "file": "jp-nx-mesa-2.jpg",
+        "caption": {
+          "zh": "2023 · 梅薩開幕典禮",
+          "en": "2023 · Mesa opening ceremony",
+          "ja": "2023年 · メサ開所式"
+        },
+        "credit": "NX Group",
+        "license": "press",
+        "source": "https://www.nipponexpress.com/press/2023/6-Jul-23-1.html"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:nrs-casa": {
@@ -11090,7 +12938,32 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-nrs-phoenix.png",
+        "caption": {
+          "zh": "NRS Logios 所屬的 NRS 集團標誌",
+          "en": "NRS group logo for NRS Logios",
+          "ja": "NRS ロジオスが属する NRS グループのロゴ"
+        },
+        "credit": "NRS Corporation",
+        "license": "press",
+        "source": "https://www.nrsgr.com/",
+        "logo": "light"
+      },
+      {
+        "file": "jp-nrs-casa.jpg",
+        "caption": {
+          "zh": "Casa Grande 配送中心",
+          "en": "Casa Grande distribution center",
+          "ja": "カサグランデ物流施設"
+        },
+        "credit": "Haydon",
+        "license": "press",
+        "source": "https://haydon.com/nrs-logios-america-celebrates-grand-opening-of-high-tech-distribution-facility-in-casa-grande/",
+        "ratio": "1200/639"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:nrs-phoenix": {
@@ -11145,7 +13018,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-nrs-phoenix.png",
+        "caption": {
+          "zh": "NRS企業標誌",
+          "en": "NRS Corporation logo",
+          "ja": "NRS Corporationのロゴ"
+        },
+        "credit": "NRS Corporation",
+        "license": "press",
+        "source": "https://www.nrsgr.com/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:kwe": {
@@ -11202,7 +13088,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-jp-kwe.png",
+        "caption": {
+          "zh": "近鐵國際物流 KWE 企業標誌",
+          "en": "Kintetsu World Express logo",
+          "ja": "近鉄エクスプレスのロゴ"
+        },
+        "credit": "Kintetsu World Express",
+        "license": "press",
+        "source": "https://www.youtube.com/channel/UCV6nlQ4JSKSyhsuBc4p2Meg",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:muratec": {
@@ -11251,7 +13150,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-muratec.png",
+        "caption": {
+          "zh": "村田機械企業標誌",
+          "en": "Muratec logo",
+          "ja": "Muratecのロゴ"
+        },
+        "credit": "Muratec",
+        "license": "press",
+        "source": "https://www.muratec.com/",
+        "logo": "light"
+      }
+    ],
     "historyChecked": "2026-12-27"
   },
   "jp:shi-material": {
@@ -11308,7 +13220,20 @@
         "evidence": "official"
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "identity-shi-material.png",
+        "caption": {
+          "zh": "住友重機械 Material Solutions企業標誌",
+          "en": "SHI Material Solutions logo",
+          "ja": "SHI Material Solutionsのロゴ"
+        },
+        "credit": "SHI Material Solutions",
+        "license": "press",
+        "source": "https://shi-ms.com/en/",
+        "logo": "dark"
+      }
+    ],
     "historyChecked": "2026-12-27"
   }
 }
