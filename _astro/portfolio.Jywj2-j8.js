@@ -1,5 +1,5 @@
 (function mountPortfolio(){
-  const {locale,activeId,active,tools,paragraphs,uiLabels,dates,resume,experienceUrl,sectionNames,contact}=JSON.parse(document.getElementById('portfolio-data').textContent);
+  const {locale,activeId,active,tools,paragraphs,emphasis,uiLabels,dates,resume,experienceUrl,sectionNames,contact}=JSON.parse(document.getElementById('portfolio-data').textContent);
   const local = (zh, en, ja) => locale === 'ja' ? ja : locale === 'en' ? en : zh;
   const setLanguage = () => {
     if (document.documentElement.lang !== locale) document.documentElement.lang = locale;
@@ -41,6 +41,15 @@
         target = target.firstElementChild;
       }
       setText(target, translation);
+      const parts = emphasis?.[paragraphKey];
+      if (parts && !target.querySelector('strong')) {
+        target.replaceChildren(...parts.map((part, index) => {
+          if (index % 2 === 0) return part;
+          const strong = document.createElement('strong');
+          strong.textContent = part;
+          return strong;
+        }));
+      }
       if (paragraphKey === 'Having lived in Taiwan' && !target.querySelector('.apex-scholarship')) {
         target.style.whiteSpace = 'pre-line';
         const phrase = local('連續三年獲得獎學金', 'earned scholarships for three consecutive years', '3年連続で総額100万円の奨学金を受給');
