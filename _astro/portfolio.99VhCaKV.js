@@ -646,6 +646,13 @@
     related?.classList.add('apex-card-grid');
     mountCards(related, document.getElementById('related-projects'));
 
+    const header = main.querySelector('.framer-fiwg7f');
+    if (header && !header.querySelector('.project-status')) {
+      const status = document.createElement('p');
+      status.className = 'project-status framer-text framer-styles-preset-4mnsbq';
+      status.textContent = label('Open to work');
+      header.append(status);
+    }
     for (const link of main.querySelectorAll('.framer-895cer > a')) {
       link.setAttribute('href', experienceUrl);
       link.setAttribute('aria-label', label('Back to Experience'));
