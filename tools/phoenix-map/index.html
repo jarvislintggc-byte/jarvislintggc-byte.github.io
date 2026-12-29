@@ -10,9 +10,9 @@
 <link rel="stylesheet" href="./gallery.css?v=gallery-1">
 <link rel="stylesheet" href="./style.css?v=cards-5">
 <link rel="stylesheet" href="./language.css?v=atlas-2">
-<link rel="stylesheet" href="./mobile.css?v=list-2">
+<link rel="stylesheet" href="./mobile.css?v=mobile-1">
 <link rel="stylesheet" href="./insights.css?v=list-2">
-<link rel="stylesheet" href="./downtown.css?v=campus-start-1">
+<link rel="stylesheet" href="./downtown.css?v=mobile-1">
 <script defer src="/analytics.js"></script></head>
 <body>
 <a class="skip" href="#search">跳至據點搜尋</a>
@@ -38,7 +38,7 @@
 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M1.5 5h2M7 5h7.5M1.5 11H9m3.5 0h2"/><circle cx="5.25" cy="5" r="1.65"/><circle cx="10.75" cy="11" r="1.65"/></svg>
 <span>來源與地區</span><span id="refine-count" hidden></span></button>
 <button id="back-list" aria-label="返回清單" title="返回清單" hidden><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5-4 4 4 4M4 9h10a5 5 0 0 1 0 10h-3"/></svg></button><button id="panel-close" aria-label="收合資訊卡" title="收合資訊卡">×</button></div></div>
-<div class="explorer-tools">
+<div class="explorer-tools" id="filter-tools">
 <div class="sidebar-search"><div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜尋公司、校園或地址" aria-label="搜尋公司、校園或地址" autocomplete="off"></div><span id="count" aria-label="全部資料筆數">—</span></div>
 <div class="filters"><label>產業細分<select id="segment"><option value="all">所有產業</option></select></label><label>據點狀態<select id="status"><option value="all">所有狀態</option></select></label></div>
 <div class="filters" id="refine" hidden>
@@ -73,5 +73,5 @@
 <ul></ul>
 </dialog>
 </template>
-<script type="module" src="./boot.mjs?v=cards-6"></script>
+<script type="module" src="./boot.mjs?v=mobile-1"></script>
 </body></html>

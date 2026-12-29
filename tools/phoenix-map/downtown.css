@@ -10,10 +10,11 @@ body:not(.directory-only) .masthead::before{content:'';position:absolute;top:-36
 .inline-map.map-poster #desktop-app .map-region,.inline-map:has(canvas) #desktop-app .map-region,.inline-map.map-loading #desktop-app .map-region,.inline-map.map-failed #desktop-app .map-region{
   display:block;flex:none;position:relative;inset:auto;height:clamp(180px,28dvh,300px);border-radius:20px
 }
-.inline-map.map-poster .map-region{background:center / cover url("./streets/fab21-aerial.jpg")}
+.inline-map.map-poster #desktop-app .map-region{
+  height:clamp(108px,100dvh - 600px,21dvh);
+  background:center / cover url("./streets/fab21-aerial.jpg")
+}
 .inline-map.map-poster.downtown-start .map-region{background-image:url("./streets/fifth-sunset-aerial.jpg")}
-.inline-map .sidebar .results{min-height:76px}
-.inline-map main .sidebar{overflow-y:auto}
 .inline-map .map-region .map-message,.inline-map .map-region #tile-warning{max-width:calc(100% - 32px);bottom:8px;left:12px}
 .inline-map .map-region #map-error{left:50%;max-width:96%;width:96%;padding:8px}
 .inline-map .map-region #map-error h2{font-size:15px}
@@ -21,6 +22,6 @@ body:not(.directory-only) .masthead::before{content:'';position:absolute;top:-36
 .inline-map .map-region::after{content:'© OpenStreetMap contributors · USGS';position:absolute;right:6px;top:4px;color:#173e38;font-size:9px;background:#fff6e5bc;pointer-events:none}
 .inline-map.map-poster .map-region::before{content:'TSMC Arizona  ·  3D';position:absolute;left:10px;bottom:10px;border-radius:8px;padding:6px 9px;background:#173e38;color:white;font-size:11px;font-weight:600;pointer-events:none}
 .inline-map.map-poster.downtown-start .map-region::before{content:'Downtown Phoenix  ·  3D'}
-.inline-map:has(#refine:not([hidden]),#insights details[open]) .map-region {display:none!important}
+.inline-map:has(#detail[hidden]):is(.keyboard-open,:has(#refine:not([hidden]),#search:not(:placeholder-shown))) .map-region {display:none!important}
 
 

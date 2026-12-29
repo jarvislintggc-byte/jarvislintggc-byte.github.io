@@ -3,7 +3,7 @@ import {byId,latestMonth} from './catalog.mjs?v=supply-1';
 import {LAYERS,defaultFilters} from './model.mjs?v=sort-1';
 import {readMapUrl,writeMapUrl} from './url-state.mjs?v=cards-2';
 import {createPanel} from './panel.mjs?v=sort-1';
-import {bindFilters,renderFilters,createMobileSummary} from './filter-view.mjs?v=sort-1';
+import {bindFilters,renderFilters,createMobileSummary,syncFilterLayout,expandFilters} from './filter-view.mjs?v=mobile-1';
 import {createList} from './list-view.mjs?v=supply-1';
 import {showDetail,closeDetail} from './detail-view.mjs?v=cards-6';
 import {showPhotoLicenses} from './photos.mjs?v=cards-5';
@@ -15,6 +15,7 @@ export function createExplorer(state,scene){
   let returnId,summary;
 
   function syncLayout(){
+    syncFilterLayout(state);
     if(!document.body.classList.contains('directory-only')){
       summary?.root.remove();
       summary=null;
@@ -60,6 +61,7 @@ export function createExplorer(state,scene){
     if(!row)return;
     const fromList=$('detail').hidden;
     if(fromList)returnId=id;
+    if(document.body.classList.contains('directory-only'))expandFilters(false);
     list.clearPreview();
     open();
     syncEntry({push:push&&fromList});
