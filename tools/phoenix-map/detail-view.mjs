@@ -1,14 +1,26 @@
-import {renderPhotos,renderPhotoSources} from './photos.mjs?v=gallery-1';
+import {renderPhotos} from './photos.mjs?v=cards-5';
 import {renderHistory} from './history.mjs?v=history-1';
-import {renderCampus} from './campus.mjs?v=explorer-1';
-import {t,local} from './language.mjs?v=explorer-1';
-import {byId,companies,projects,coLocated} from './catalog.mjs?v=az-local-1';
+import {renderCampus} from './campus.mjs?v=card-1';
+import {t,local} from './language.mjs?v=sort-1';
+import {byId,companies,projects,coLocated} from './catalog.mjs?v=supply-1';
 import {groups,statuses,stagesFor} from './status.mjs?v=explorer-1';
-import {segmentLabel,hasPin} from './model.mjs?v=explorer-1';
-import {renderConnections} from './insights.mjs?v=locations-1';
-import {$,node,locationLabel,origins,districts,reveal} from './view-utils.mjs?v=locations-1';
+import {segmentLabel,hasPin} from './model.mjs?v=sort-1';
+import {renderRelatedSites} from './insights.mjs?v=cards-2';
+import {$,node,locationLabel,stageLabel,origins,districts,reveal} from './view-utils.mjs?v=sort-1';
 
-function renderContext(root,r){
+function renderHeading(root,row,company){
+  const heading=node('h2',row.name);
+  if(company?.homepage){
+    const link=node('a',row.name);
+    const title=local('開啟官網（另開分頁）','Official website (opens in a new tab)','公式サイト（新しいタブで開く）');
+    Object.assign(link,{href:company.homepage,title,target:'_blank',rel:'noopener noreferrer'});
+    link.setAttribute('aria-label',link.textContent+' · '+title);
+    heading.replaceChildren(link);
+  }
+  root.append(heading);
+}
+
+function renderContext(root,r,onSelect){
   const facts=node('div',undefined,'site-context');
   const notes=[];
   if(!hasPin(r)||r.historicAddress)notes.push(locationLabel(r));
@@ -23,54 +35,26 @@ function renderContext(root,r){
     review.append(document.createElement('br'),r.review.date+' · ',link);
     facts.append(review);
   }
-  if(r.historyChecked){
-    const verified=r.events.filter(e=>e.evidence==='official').length;
-    facts.append(node('p',local('歷程核對','History reviewed','沿革の確認日')+' · '+r.historyChecked));
-    if(verified!==r.events.length){
-      facts.append(node('p',local('一手資料可佐證 '+verified+'／'+r.events.length+' 則，其他事件另註來源。',
-        'Primary sources support '+verified+' of '+r.events.length+' entries. See the source labels below.',
-        '全'+r.events.length+'件のうち'+verified+'件は一次資料で確認。その他の出典は各項目に記載しています。')));
-    }
-    if(!r.review)facts.append(node('p',local('歷程僅反映記載當時的情況。','Events describe conditions at the time.','各記録は当時の状況を示しています。')));
-  }
+  renderRelatedSites(facts,r,{node,local,t,byId,companies,onSelect});
   if(facts.childElementCount)root.append(facts);
 }
 
 function renderBadges(root,row){
-  if(row.japanese)root.append(node('span',local('日商','Japanese company','日系企業'),'badge'));
-  if(row.segment)root.append(node('span',segmentLabel(row.segment),'badge'));
+  const badges=node('div',undefined,'site-badges');
+  if(row.segment)badges.append(node('span',segmentLabel(row.segment),'badge'));
   const {group,detail}=statuses[row.status]||{};
-  if(!group)root.append(node('span',detail||groups.other,'badge'));
+  if(!group)badges.append(node('span',detail||groups.other,'badge'));
   for(const key of stagesFor(row)){
     if(key==='other')continue;
-    const label=key===group?t(groups[key]):local('部分設施','Facilities','一部の施設')+' · '+t(groups[key]);
-    const badge=node('span',label,'badge stage');
+    const badge=node('span',stageLabel(row,key),'badge stage');
     badge.dataset.stage=key;
-    if(row.status==='open'&&key===group)badge.title=t(detail);
-    root.append(badge);
+    if(key===group&&detail){
+      if(row.status==='open')badge.title=t(detail);
+      else badge.append(' · '+t(detail));
+    }
+    badges.append(badge);
   }
-  if(group&&detail&&row.status!=='open')root.append(node('p',detail,'site-progress'));
-}
-
-function renderProjects(root,row){
-  if(!row.projects?.length)return;
-  const details=node('details',undefined,'campus-section');
-  details.open=true;
-  details.append(node('summary',local('各廠進度','Facility status','施設別の進捗')));
-  const dl=node('dl');
-  for(const {id} of row.projects){
-    const project=projects.get(id);
-    const group=statuses[project.status]?.group;
-    const dt=node('dt',t(project.label)+' · '+t(groups[group]||groups.other));
-    if(group)dt.dataset.stage=group;
-    const source=node('a',project.eventDate+' · '+local('資料來源','Source','出典')+' ↗');
-    Object.assign(source,{href:project.sources[0],target:'_blank',rel:'noopener noreferrer'});
-    const dd=node('dd');
-    dd.append(source);
-    dl.append(dt,dd);
-  }
-  details.append(dl);
-  root.append(details);
+  root.append(badges);
 }
 
 function renderOriginSources({checked,sources}){
@@ -84,10 +68,9 @@ function renderOriginSources({checked,sources}){
   return links;
 }
 
-function renderFacts(root,row){
+function renderFacts(root,row,company){
   const dl=node('dl',undefined,'site-facts');
   const add=(title,value)=>dl.append(node('dt',title),node('dd',value));
-  const company=companies.get(row.companyId);
   if(company){
     add(company.kind==='institution'?local('機構','Organization','機関'):local('企業或品牌','Company or brand','企業・ブランド'),company.name);
     const background=company.origins.map(o=>t(origins[o])).join(' / ')||t(origins.unknown);
@@ -110,18 +93,26 @@ export function showDetail(row,onSelect,{focus=false,translate=false}={}){
   const detail=$('detail'), root=$('detail-content');
   const expanded=translate?[...root.querySelectorAll('details')].map(d=>d.open):[];
   const top=translate?detail.scrollTop:0;
-  const photo=translate?Number(root.querySelector('.site-photos')?.dataset.index||0):0;
+  // The map can start on a reference photo without reordering the gallery.
+  const directory=document.body.classList.contains('directory-only');
+  // ACA moved from 7th Avenue to Collier Center in August 2026.
+  // https://www.azcommerce.com/about-us/contact-us/
+  if(!directory&&row.id==='gov:0')row={...row,address:'201 E Washington St, Suite 1800, Phoenix, AZ 85004'};
+  // YAHO's recruitment photo shows a different facade from 19601 N Black Canyon.
+  const gallery=!directory&&row.id==='co:yaho-system-technology'
+    ?{...row,photos:row.photos.filter(p=>p.file!=='az-co-yaho-system-technology.webp')}:row;
+  const reference=directory?0:Math.max(0,gallery.photos.findIndex(p=>p.mapCover));
+  const photo=translate?Number(root.querySelector('.site-photos')?.dataset.index||0):reference;
+  const company=companies.get(row.companyId);
   root.replaceChildren();
-  renderPhotos(root,row,node,local,photo);
+  renderHeading(root,row,company);
+  renderPhotos(root,gallery,node,local,photo);
   renderBadges(root,row);
   root.append(node('p',row.description,'description'));
-  renderContext(root,row);
-  renderConnections(root,row,{local,t,byId,companies,onSelect});
-  renderProjects(root,row);
-  if(row.campus)renderCampus(root,node,row.campus);
-  else if(row.events)renderHistory(root,node,row.events,local);
-  renderFacts(root,row);
-  renderPhotoSources(root,row,node,local);
+  renderCampus(root,row,{node,local,t,projects});
+  if(row.events)renderHistory(root,node,row.events,local);
+  renderContext(root,row,onSelect);
+  renderFacts(root,row,company);
   detail.hidden=$('back-list').hidden=false;
   root.querySelectorAll('details').forEach((d,i)=>{if(i<expanded.length)d.open=expanded[i];});
   detail.scrollTop=top;

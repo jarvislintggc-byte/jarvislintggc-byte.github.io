@@ -1,4 +1,4 @@
-import {local} from './language.mjs?v=explorer-1';
+import {local} from './language.mjs?v=sort-1';
 import {directoryOnly} from './device.mjs?v=atlas-2';
 
 document.body.classList.toggle('directory-only',directoryOnly());
@@ -10,7 +10,7 @@ function localLinks(){
 }
 localLinks();
 document.addEventListener('maplanguage',localLinks);
-import('./app.mjs?v=gallery-1').catch(error=>{
+import('./app.mjs?v=flight-3').catch(error=>{
   console.error('Directory unavailable',error);
   document.body.classList.add('directory-failed');
   document.dispatchEvent(new CustomEvent('phoenixmetric',{detail:{event:'directory_error'}}));

@@ -1,7 +1,7 @@
-import {t,local} from './language.mjs?v=explorer-1';
-import {getFilterOptions,segmentLabel,defaultFilters} from './model.mjs?v=explorer-1';
+import {t,local} from './language.mjs?v=sort-1';
+import {getFilterOptions,segmentLabel,defaultFilters} from './model.mjs?v=sort-1';
 import {allStatuses,groups} from './status.mjs?v=explorer-1';
-import {$,origins,districts} from './view-utils.mjs?v=locations-1';
+import {$,origins,districts} from './view-utils.mjs?v=sort-1';
 
 function options(id,values,current,label,all){
   const select=$(id);
@@ -14,15 +14,22 @@ function options(id,values,current,label,all){
 function expand(open){
   $('refine-toggle').setAttribute('aria-expanded',String(open));
   $('refine').hidden=!open;
-  const details=$('insights').querySelector('details');
+  const details=$('insights')?.querySelector('details');
   if(open&&details)details.open=false;
+}
+
+export function createMobileSummary(){
+  const root=document.createElement('div');
+  root.id='insights';
+  root.addEventListener('toggle',event=>{
+    if(event.target.open)expand(false);
+  },true);
+  $('refine').after(root);
+  return root;
 }
 
 export function bindFilters(state,change){
   $('refine-toggle').addEventListener('click',()=>expand($('refine').hidden));
-  $('insights').addEventListener('toggle',event=>{
-    if(event.target.open)expand(false);
-  },true);
   $('refine').addEventListener('keydown',e=>{
     if(e.key==='Escape'){
       expand(false);
@@ -38,7 +45,7 @@ export function bindFilters(state,change){
       change(next);
     });
   }
-  for(const id of ['segment','status','origin','city','district']){
+  for(const id of ['segment','status','origin','city','district','sort']){
     $(id).addEventListener('change',e=>{
       const next={[id]:e.target.value};
       if(id==='origin'&&state.filters.layer==='japan')next.layer='supply';
@@ -53,6 +60,8 @@ export function bindFilters(state,change){
 
 export function renderFilters({records,filters,counts}){
   if($('search').value!==filters.query)$('search').value=filters.query;
+  $('sort').value=filters.sort;
+  $('sort').title=$('sort').getAttribute('aria-label')+' · '+$('sort').selectedOptions[0].label;
   for(const el of document.querySelectorAll('[data-layer]')){
     el.setAttribute('aria-pressed',String(el.dataset.layer===filters.layer));
   }

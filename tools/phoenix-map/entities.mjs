@@ -1,5 +1,6 @@
 import originReviews from './origin-reviews.json' with {type:'json'};
-export {originReviews};
+import companyHomepages from './company-homepages.json' with {type:'json'};
+export {originReviews,companyHomepages};
 
 // Editorial metadata belongs to the organization. The site keys in data.json
 // remain the public URLs, including legacy cards devoted to a single proposal.
@@ -97,6 +98,7 @@ export function indexEntities(records){
       const name=Object.hasOwn(companyNames,companyId)?companyNames[companyId]:
         typeof site.name==='string'?text(site.name):site.name;
       company={id:companyId,name,kind,origins,originBasis:basis,originCode:originBasis,
+        homepage:Object.hasOwn(companyHomepages,companyId)?companyHomepages[companyId]:undefined,
         originReview:Object.hasOwn(originReviews,companyId)?originReviews[companyId]:undefined,
         siteIds:[],facilityIds:[],projectIds:[]};
       companies.set(companyId,company);

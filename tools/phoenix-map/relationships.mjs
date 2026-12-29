@@ -1,3 +1,5 @@
+import {compareSites} from './sorting.mjs?v=sort-2';
+
 // Only these named project relationships appear on both records. The citation
 // belongs to one endpoint's chronology. Keep its original URL and evidence level.
 const text=(zh,en,ja)=>({zh,en,ja});
@@ -96,5 +98,5 @@ export function relatedSites(row,byId,companies){
     const event=citation(target,siteEvents[id]??'listing');
     links.push({target,kind:target.projectId?'project':'site',event,note:event??target.description});
   }
-  return links;
+  return links.sort((a,b)=>compareSites(a.target,b.target));
 }

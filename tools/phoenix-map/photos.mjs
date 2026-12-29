@@ -22,30 +22,20 @@ function photoLabel({caption},local){
   return typeof caption==='string'?caption:local(caption.zh,caption.en,caption.ja);
 }
 
-export function renderPhotoSources(root,record,node,local){
-  if(!record.photos.length)return;
-  const section=node('section',undefined,'photo-sources');
-  const heading=node('h3',local('圖片來源','Image sources','画像の出典'));
-  const list=node('ol');
-  for(const shot of record.photos){
-    const item=node('li'),source=link(node,shot.credit+' ↗',photoSource(shot));
-    const title=photoLabel(shot,local);
-    source.setAttribute('aria-label',shot.credit+' · '+title);
-    item.append(node('span',title,'source-caption'),source);
-    if(shot.locator){
-      const label=shot.locator.boundary?local('地籍界線','Parcel boundary','地番境界'):local('門牌定位','Address point','住所の位置');
-      item.append(' · ',link(node,label+' ↗',shot.locator.source));
-    }
+export function showPhotoLicenses(dialog,records,node,local){
+  dialog.querySelector('button').setAttribute('aria-label',local('關閉','Close','閉じる'));
+  const list=dialog.querySelector('ul');
+  for(const record of records)for(const shot of record.photos){
     const terms=photoTerms(shot);
-    if(terms){
-      const rights=['PD','NAIP'].includes(shot.license)?local('公有領域','Public domain','パブリックドメイン'):shot.license;
-      const changes=shot.license==='NAIP'?local('區域擷取','Area extract','範囲抽出'):local('調整尺寸','Resized','サイズ変更');
-      item.append(' · ',link(node,rights,terms),' · '+changes);
-    }
+    if(!terms)continue;
+    const item=node('li');
+    const rights=['PD','NAIP'].includes(shot.license)?local('公有領域','Public domain','パブリックドメイン'):shot.license;
+    const changes=shot.license==='NAIP'?local('區域擷取','Area extract','範囲抽出'):local('調整尺寸','Resized','サイズ変更');
+    item.append(node('strong',record.name),' · '+photoLabel(shot,local),node('br'),
+      link(node,shot.credit,photoSource(shot)),' · ',link(node,rights,terms),' · '+changes);
     list.append(item);
   }
-  section.append(heading,list);
-  root.append(section);
+  dialog.showModal();
 }
 
 function markLocation(photo,locator){
@@ -72,16 +62,11 @@ function markLocation(photo,locator){
 }
 
 export function renderPhotos(root,record,node,local,start=0) {
-  const heading=node('h2',record.name);
-  root.append(heading);
   const files=record.photos.slice();
   if(!files.length)return;
-  const name=link(node,record.name,photoSource(files[0]));
-  heading.replaceChildren(name);
   const frame=node('figure',undefined,'site-photos');
   const photo=node('div',undefined,'photo-window');
   const media=node('div',undefined,'photo-media');
-  const caption=node('figcaption');
   const previous=node('button','‹'), next=node('button','›');
   const count=node('span',undefined,'photo-count');
   count.setAttribute('aria-live','polite');
@@ -89,11 +74,11 @@ export function renderPhotos(root,record,node,local,start=0) {
   previous.setAttribute('aria-label',local('上一張照片','Previous photo','前の写真'));
   next.setAttribute('aria-label',local('下一張照片','Next photo','次の写真'));
   photo.append(media,previous,count,next);
-  frame.append(photo,caption);
+  frame.append(photo);
   function show(index) {
     const i=(index+files.length)%files.length;
     frame.dataset.index=i;
-    const img=node('img'),{file,credit:author,ratio,logo,locator}=files[i];
+    const img=node('img'),{file,ratio,logo,locator}=files[i];
     if(logo)photo.dataset.logo=logo;
     else delete photo.dataset.logo;
     const [width,height]=ratio?.split('/') || [];
@@ -102,24 +87,16 @@ export function renderPhotos(root,record,node,local,start=0) {
     // Map coordinates are relative to the visible image, excluding the margins.
     if(locator)media.style.setProperty('--image-ratio',String(Number(width)/Number(height)));
     else media.style.removeProperty('--image-ratio');
-    const label=photoLabel(files[i],local);
-    img.alt=label;
+    img.alt=photoLabel(files[i],local);
     img.onerror=()=>{
       if(!photo.contains(img))return;
       files.splice(i,1);
       if(files.length)show(i%files.length);
-      else {frame.remove();heading.replaceChildren(name.textContent);}
+      else frame.remove();
     };
     media.replaceChildren(img);
     markLocation(media,locator);
     img.src='./photos/'+file;
-    caption.replaceChildren(node('span',label));
-    const credit=node('span',undefined,'photo-credit');
-    name.href=photoSource(files[i]);
-    name.title=local('圖片來源','Image source','画像の出典')+' · '+author;
-    name.setAttribute('aria-label',name.textContent+' · '+name.title);
-    credit.append(link(node,author,name.href));
-    caption.append(credit);
     count.textContent=(i+1)+' / '+files.length;
     previous.hidden=next.hidden=count.hidden=files.length<2;
     previous.onclick=()=>show(i-1);

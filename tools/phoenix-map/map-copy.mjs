@@ -245,6 +245,30 @@ export const copy = {
     "en": "Failed to load location data",
     "ja": "位置データの読み込みに失敗しました"
   },
+  "清單排序": {
+    "en": "Sort results",
+    "ja": "並び順"
+  },
+  "產業分組": {
+    "en": "Industry",
+    "ja": "業種別"
+  },
+  "名稱 A–Z": {
+    "en": "Name A–Z",
+    "ja": "社名 A–Z"
+  },
+  "距台積電": {
+    "en": "From TSMC",
+    "ja": "TSMCに近い順"
+  },
+  "晶圓製造": {
+    "en": "Wafer fabrication",
+    "ja": "ウェハー製造"
+  },
+  "封裝與測試": {
+    "en": "Packaging & testing",
+    "ja": "パッケージング・テスト"
+  },
   "製造與封裝": {
     "en": "Manufacturing & packaging",
     "ja": "製造・パッケージング"
@@ -253,29 +277,25 @@ export const copy = {
     "en": "Materials, chemicals & gases",
     "ja": "材料・薬品・ガス"
   },
-  "設備與製程支援": {
-    "en": "Equipment & process support",
-    "ja": "装置・プロセス支援"
+  "半導體設備": {
+    "en": "Semiconductor equipment",
+    "ja": "半導体製造装置"
   },
-  "特殊製造": {
-    "en": "Special manufacturing",
-    "ja": "特殊製造"
-  },
-  "零組件": {
-    "en": "Components",
-    "ja": "コンポーネント"
+  "零組件與特殊製造": {
+    "en": "Components & specialty manufacturing",
+    "ja": "部品・特殊製造"
   },
   "廠務與工程": {
     "en": "Facilities & engineering",
     "ja": "工場設備・エンジニアリング"
   },
-  "零組件、模組與通路": {
-    "en": "Components, modules & distribution",
-    "ja": "部品・モジュール・流通"
+  "電子通路與模組": {
+    "en": "Electronics distribution & modules",
+    "ja": "電子部品商社・モジュール"
   },
-  "特殊物流與危險品運輸": {
-    "en": "Special logistics and dangerous goods transportation",
-    "ja": "特殊物流・危険物輸送"
+  "專業物流": {
+    "en": "Specialized logistics",
+    "ja": "専門物流"
   },
   "其他產業": {
     "en": "Other industries",
@@ -312,14 +332,6 @@ export const copy = {
   "TSTEA 投資歷程整理": {
     "en": "TSTEA investment history summary",
     "ja": "TSTEA投資履歴まとめ"
-  },
-  "園區進度": {
-    "en": "Campus progress",
-    "ja": "キャンパスの進捗"
-  },
-  "各廠進度與量產目標": {
-    "en": "Fab progress and production targets",
-    "ja": "各工場の進捗と量産目標"
   },
   "道路、鐵路、水域與建築輪廓取自 OpenStreetMap；地形取自 USGS 3DEP。建築高度依可用標籤或估算，不含實景外牆貼圖。": {
     "en": "Roads, railways, bodies of water and building outlines come from OpenStreetMap. Terrain comes from USGS 3DEP. Building heights are based on available tags or estimates. Facades do not use photographic textures.",

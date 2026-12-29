@@ -192,3 +192,65 @@ html[lang=en] .directory-only .category-dock button[aria-pressed=true] { backgro
 @media (min-height:561px) {
   .directory-only .sidebar .results { min-height:min(124px, 17dvh); }
 }
+
+/* Compact summary above the result count. The list keeps its own scroll area. */
+#insights {
+  flex: none;
+  min-width: 0;
+  margin: 5px var(--inset, 24px) 0;
+  font-size: calc(11px + var(--menu-type-step, 2px));
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+#insights summary {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  color: var(--ink);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  min-height: 40px;
+  padding: 10px 2px;
+}
+#insights summary span {
+  float: right;
+  padding-inline-start: .6em;
+  color: var(--muted);
+  font-weight: 500;
+}
+#insights summary::after { content: ''; display: block; clear: both; }
+#insights summary::marker { color: #315e55; }
+#insights :focus-visible {
+  outline: 2px solid #245a52;
+  outline-offset: -2px;
+}
+.insight-body {
+  max-height: min(220px, 26dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 10px 12px 12px;
+  border-block: 1px solid var(--line);
+  background: #fff4;
+}
+.insight-body h3 { margin: 12px 0 3px; font-size: inherit; font-weight: 650; }
+.insight-body dl { margin: 0; }
+.insight-precision { display: flex; align-items: end; gap: 8px; }
+.insight-precision div { flex: 1 1 auto; }
+.insight-precision div + div { border-inline-start: 1px solid var(--line); padding-inline-start: 8px; }
+.insight-precision dt { color: var(--muted); }
+.insight-precision dd { font-size: 1.15em; }
+.insight-categories div {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: 3px 12px;
+  padding: 4px 0;
+}
+.insight-body dt { overflow-wrap: anywhere; }
+.insight-body dd { margin: 0; font-weight: 600; }
+.insight-categories div::after {
+  content: '';
+  grid-column: 1/-1;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #315e55 var(--share), #29484220 var(--share));
+}

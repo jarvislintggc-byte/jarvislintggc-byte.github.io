@@ -11,7 +11,7 @@
       "ja": "TSMC Arizona"
     },
     "layer": "supply",
-    "segment": "manufacturing_packaging",
+    "segment": "wafer_fabrication",
     "status": "operating",
     "city": "Phoenix",
     "address": "5088 W Innovation Circle, Phoenix, AZ 85083",
@@ -76,6 +76,7 @@
       },
       {
         "file": "co-tsmc.jpg",
+        "mapCover": true,
         "caption": "Fab 21 · 2023",
         "credit": "Hunter Trick (TrickHunter)",
         "license": "CC BY-SA 4.0",
@@ -412,6 +413,7 @@
       },
       {
         "file": "sunlit-phoenix.webp",
+        "mapCover": true,
         "caption": {
           "zh": "鳳凰城廠房",
           "en": "Phoenix facility",
@@ -744,6 +746,7 @@
       },
       {
         "file": "az-co-lcy-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Casa Grande · 李長榮電子材料用地。黃線為地號 503-48-1260 的範圍（2023 年航照）",
           "en": "Casa Grande · LCY Electronic Materials land. Yellow outline shows parcel 503-48-1260 (2023 aerial).",
@@ -981,6 +984,7 @@
       },
       {
         "file": "az-co-topco-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Casa Grande · 崇越服務基地用地。黃線為地號 503-48-0160 的範圍（2023 年航照）",
           "en": "Casa Grande · Topco service site. Yellow outline shows parcel 503-48-0160 (2023 aerial).",
@@ -1511,6 +1515,7 @@
       },
       {
         "file": "az-co-jing-he-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Casa Grande · 京和科技購地。黃線為地號 503-56-001B 的範圍（2023 年航照）",
           "en": "Casa Grande · Jing He Science land. Yellow outline shows parcel 503-56-001B (2023 aerial).",
@@ -1646,6 +1651,7 @@
       },
       {
         "file": "az-co-yaho-system-technology.webp",
+        "mapCover": true,
         "caption": {
           "zh": "垚鋐在鳳凰城的美國據點與入口招牌",
           "en": "YAHO’s Phoenix location and entrance sign",
@@ -1747,6 +1753,7 @@
       },
       {
         "file": "co-cica-huntek-site.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "矽科宏晟購置的鳳凰城廠辦外觀",
           "en": "Phoenix facility acquired by Cica-Huntek",
@@ -1778,7 +1785,7 @@
       "ja": "Gudeng"
     },
     "layer": "supply",
-    "segment": "components_modules_distribution",
+    "segment": "components",
     "status": "operating",
     "city": "Glendale",
     "address": "5260 W Phelps Rd, Glendale, AZ 85306",
@@ -1831,6 +1838,7 @@
       },
       {
         "file": "gudeng-glendale.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "Glendale 廠外招牌",
           "en": "Glendale facility signage",
@@ -1950,6 +1958,7 @@
       },
       {
         "file": "az-co-mega-union.webp",
+        "mapCover": true,
         "caption": {
           "zh": "兆聯美國子公司 MU Aqua 在鳳凰城的辦公室外觀",
           "en": "The Phoenix office of MU Aqua, Mega Union’s U.S. subsidiary",
@@ -2055,6 +2064,7 @@
       },
       {
         "file": "co-yankey-site.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "洋基美國公司登記營業地址的 G 棟外觀（鳳凰城）",
           "en": "Building G at Yankey Engineering USA’s registered business address in Phoenix",
@@ -2099,7 +2109,7 @@
       "ja": "ASE Technology"
     },
     "layer": "supply",
-    "segment": "manufacturing_packaging",
+    "segment": "packaging_testing",
     "status": "evaluating",
     "city": "",
     "region": "Arizona",
@@ -2187,7 +2197,7 @@
       "ja": "Allied Supreme"
     },
     "layer": "supply",
-    "segment": "components_modules_distribution",
+    "segment": "equipment_automation_process_support",
     "status": "operating",
     "city": "Queen Creek",
     "address": "19013 S 211th Pl, Queen Creek, AZ 85142",
@@ -2329,6 +2339,7 @@
       },
       {
         "file": "az-co-wan-hai-lines.webp",
+        "mapCover": true,
         "caption": {
           "zh": "萬海航運在 Scottsdale 購置的 Perimeter Center 辦公大樓（交易時的外觀）",
           "en": "Perimeter Center in Scottsdale, shown when Wan Hai Lines acquired the office building",
@@ -2361,7 +2372,7 @@
       "ja": "インテル Ocotillo"
     },
     "layer": "supply",
-    "segment": "manufacturing_packaging",
+    "segment": "wafer_fabrication",
     "status": "operating",
     "city": "Chandler",
     "address": "4500 S Dobson Rd, Chandler, AZ 85248",
@@ -2472,6 +2483,7 @@
       },
       {
         "file": "co-intel-ocotillo.jpg",
+        "mapCover": true,
         "caption": "Fab 12 / 22 / 32 · 2007",
         "credit": "neepster",
         "license": "CC BY-SA 2.0",
@@ -2495,7 +2507,7 @@
       "ja": "アムコア Peoria"
     },
     "layer": "supply",
-    "segment": "manufacturing_packaging",
+    "segment": "packaging_testing",
     "status": "construction",
     "city": "Peoria",
     "address": "9303 W Amkor Way, Peoria, AZ 85383",
@@ -6039,6 +6051,7 @@
       },
       {
         "file": "az-tw-hermes.webp",
+        "mapCover": true,
         "caption": {
           "zh": "漢民科技鳳凰城辦公室所在的 2453 West Parkside 廠辦外觀",
           "en": "2453 West Parkside, the building housing Hermes-Epitek’s Phoenix office",
@@ -6136,6 +6149,7 @@
       },
       {
         "file": "az-tw-propersys.webp",
+        "mapCover": true,
         "caption": {
           "zh": "鳳凰城鹿谷園區，前方掛有 PRS 招牌的 A1 棟為 Propersys 總部所在",
           "en": "Propersys headquarters in Deer Valley, Phoenix, in building A1 with the PRS sign in the foreground",
@@ -6214,6 +6228,7 @@
       },
       {
         "file": "az-tw-welmade.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Welmade 在鳳凰城鹿谷承租的廠辦大樓外觀",
           "en": "The building housing Welmade in Deer Valley, Phoenix",
@@ -6309,6 +6324,7 @@
       },
       {
         "file": "az-tw-panjit.webp",
+        "mapCover": true,
         "caption": {
           "zh": "坦佩 Hohokam 商務園區入口。強茂美洲辦公室位於右側標有 2450 的建築",
           "en": "Entrance to Hohokam Business Park in Tempe. PANJIT Americas is in the building marked 2450 on the right.",
@@ -6411,6 +6427,7 @@
       },
       {
         "file": "az-tw-wpg.webp",
+        "mapCover": true,
         "caption": {
           "zh": "大聯大在坦佩的辦公室所在大樓，999 E Playa del Norte Dr",
           "en": "The building housing WPG Americas in Tempe, 999 E Playa del Norte Dr",
@@ -6495,6 +6512,7 @@
       },
       {
         "file": "az-tw-nanya-pcb-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Nan Ya PCB · Tempe · 1761 E McNair Dr, Suite 101（2026 年航照，黃點為門牌位置）",
           "en": "Nan Ya PCB · Tempe · 1761 E McNair Dr, Suite 101 (2026 aerial, address marked in yellow)",
@@ -6587,6 +6605,7 @@
       },
       {
         "file": "az-tw-chroma-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Chroma ATE · Chandler · 2915 N Nevada St（2026 年航照，黃點為門牌位置）",
           "en": "Chroma ATE · Chandler · 2915 N Nevada St (2026 aerial, address marked in yellow)",
@@ -7531,7 +7550,7 @@
       "ja": "Brillian"
     },
     "layer": "supply",
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "operating",
     "city": "Phoenix",
     "address": "20801 N 19th Ave, Suite 2-3, Phoenix, AZ 85027",
@@ -7600,6 +7619,7 @@
       },
       {
         "file": "az-tw-brillian.webp",
+        "mapCover": true,
         "caption": {
           "zh": "華景電通鳳凰城辦公室入口的玻璃門",
           "en": "Glass entrance door at Brillian USA’s Phoenix office",
@@ -7681,6 +7701,7 @@
       },
       {
         "file": "az-tw-acme.webp",
+        "mapCover": true,
         "caption": {
           "zh": "宇辰系統美國聯絡處所在的 LeCota 辦公樓，鳳凰城東貝爾路 706 號",
           "en": "The LeCota office building at 706 E Bell Road, ACME Control System’s contact address in Phoenix",
@@ -7781,7 +7802,7 @@
       "ja": "Foxsemicon"
     },
     "layer": "supply",
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "registered_only",
     "city": "Phoenix",
     "address": "27607 N 18th Ave, Phoenix, AZ 85085",
@@ -8010,6 +8031,7 @@
       },
       {
         "file": "az-tw-wholetech-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Wholetech · Phoenix · 2868 W Deer Valley Dr（2026 年航照，黃點為門牌位置）",
           "en": "Wholetech · Phoenix · 2868 W Deer Valley Dr (2026 aerial, address marked in yellow)",
@@ -8096,6 +8118,7 @@
       },
       {
         "file": "az-tw-trusval.webp",
+        "mapCover": true,
         "caption": {
           "zh": "鳳凰城鹿谷園區前景第 5 棟。攝於 2025 年 4 月，信紘科技後來承租其中部分空間",
           "en": "Building 5 in the foreground at Deer Valley Business Campus, Phoenix, in April 2025, before Trusval’s lease",
@@ -8435,7 +8458,7 @@
       "ja": "Topco（Phoenix）"
     },
     "layer": "supply",
-    "segment": "materials_chemicals_gases",
+    "segment": "equipment_automation_process_support",
     "status": "facility",
     "city": "Phoenix",
     "address": "10429 S 51st St, Phoenix, AZ",
@@ -8595,6 +8618,7 @@
       },
       {
         "file": "az-tw-kanto-jv-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Casa Grande · 合資計畫原選址，計畫暫緩。黃線為地號 503-48-0170 的範圍（2023 年航照）",
           "en": "Casa Grande · Original site of the paused joint venture. Yellow outline shows parcel 503-48-0170 (2023 aerial).",
@@ -8843,6 +8867,7 @@
       },
       {
         "file": "az-tw-trusval-scottsdale.webp",
+        "mapCover": true,
         "caption": {
           "zh": "信紘科技美國總部所在的 Raintree Corporate Center I，斯科茨代爾",
           "en": "Raintree Corporate Center I, home to Trusval’s U.S. headquarters in Scottsdale",
@@ -8964,6 +8989,7 @@
       },
       {
         "file": "az-tw-propersys-project-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Phoenix · 和淞購地，未確認為新廠廠址。黃線為地號 210-07-180 的範圍（2026 年航照）",
           "en": "Phoenix · Land bought by Propersys, plant site unconfirmed. Yellow outline shows parcel 210-07-180 (2026 aerial).",
@@ -9098,6 +9124,7 @@
       },
       {
         "file": "jp-tokccaz.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "TOKCCAZ 辦公室所在的鳳凰城建築",
           "en": "Phoenix building housing the TOKCCAZ office",
@@ -9203,6 +9230,7 @@
       },
       {
         "file": "jp-jx-advanced-metals.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "JX 金屬梅薩廠外觀",
           "en": "JX Advanced Metals’ Mesa plant",
@@ -9299,6 +9327,7 @@
       },
       {
         "file": "jp-jx-chandler-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "JX 在 Chandler 的舊廠外觀與 JX Nippon Mining & Metals 招牌",
           "en": "JX’s Chandler facility and its former JX Nippon Mining & Metals signage",
@@ -9395,6 +9424,7 @@
       },
       {
         "file": "jp-sumco.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "SUMCO 鳳凰城廠主樓",
           "en": "Main building at SUMCO’s Phoenix plant",
@@ -9658,6 +9688,7 @@
       },
       {
         "file": "jp-tel-2-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "東京威力科創鳳凰城辦公室所在建物",
           "en": "Building housing Tokyo Electron’s Phoenix office",
@@ -9748,6 +9779,7 @@
       },
       {
         "file": "jp-sumitomo-chemical-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "住友化學鳳凰城據點入口與招牌",
           "en": "Entrance and signage at Sumitomo Chemical’s Phoenix facility",
@@ -9932,6 +9964,7 @@
       },
       {
         "file": "az-jp-matheson-phoenix-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Matheson · Phoenix · 1545 W Watkins St（2026 年航照，黃點為門牌位置）",
           "en": "Matheson · Phoenix · 1545 W Watkins St (2026 aerial, address marked in yellow)",
@@ -10028,6 +10061,7 @@
       },
       {
         "file": "az-jp-fujifilm-warehouse-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "FUJIFILM · Mesa · 7827 E Ray Rd（2026 年航照，黃點為門牌位置）",
           "en": "FUJIFILM · Mesa · 7827 E Ray Rd (2026 aerial, address marked in yellow)",
@@ -10472,6 +10506,7 @@
       },
       {
         "file": "jp-phoenix-welding.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "Phoenix Welding Supply 鳳凰城總部",
           "en": "Phoenix Welding Supply headquarters",
@@ -10560,6 +10595,7 @@
       },
       {
         "file": "jp-wacom-quartz.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "Wacom Quartz 鳳凰城廠房",
           "en": "Wacom Quartz plant in Phoenix",
@@ -10647,6 +10683,7 @@
       },
       {
         "file": "jp-screen-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "SCREEN 倉庫所在的 1725 E Germann Road 廠房",
           "en": "Warehouse building at 1725 E Germann Road, home to SCREEN",
@@ -10735,6 +10772,7 @@
       },
       {
         "file": "az-2453-parkside-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "SCREEN · Phoenix · 2453 W Parkside Ln, Suite 100（2026 年航照，黃點為門牌位置）",
           "en": "SCREEN · Phoenix · 2453 W Parkside Ln, Suite 100 (2026 aerial, address marked in yellow)",
@@ -10818,6 +10856,7 @@
       },
       {
         "file": "az-jp-disco.webp",
+        "mapCover": true,
         "caption": {
           "zh": "DISCO 錢德勒辦公室所在的 1445 S Spectrum Blvd 大樓（2021 年報告照片）",
           "en": "1445 S Spectrum Blvd, the building housing DISCO’s Chandler office, pictured in a 2021 report",
@@ -10907,6 +10946,7 @@
       },
       {
         "file": "az-jp-hitachi.webp",
+        "mapCover": true,
         "caption": {
           "zh": "日立先端科技辦公室所在的 Scottsdale Northsight 大樓入口",
           "en": "Entrance to Scottsdale Northsight, home to the Hitachi High-Tech office",
@@ -10996,6 +11036,7 @@
       },
       {
         "file": "az-jp-essai-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Essai · Chandler · 280 S 79th St（2026 年航照，黃點為門牌位置）",
           "en": "Essai · Chandler · 280 S 79th St (2026 aerial, address marked in yellow)",
@@ -11169,6 +11210,7 @@
       },
       {
         "file": "az-jp-essai-3-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Essai · Chandler · 4111 W Saturn Way（2026 年航照，黃點為門牌位置）",
           "en": "Essai · Chandler · 4111 W Saturn Way (2026 aerial, address marked in yellow)",
@@ -11252,6 +11294,7 @@
       },
       {
         "file": "jp-lasertec-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "Lasertec 辦公室所在的 Norterra West",
           "en": "Norterra West, home to Lasertec’s office",
@@ -11347,6 +11390,7 @@
       },
       {
         "file": "jp-accretech-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "東京精密鳳凰城辦公室所在的 Camelwest Plaza",
           "en": "Camelwest Plaza, home to ACCRETECH’s Phoenix office",
@@ -11427,6 +11471,7 @@
       },
       {
         "file": "az-jp-kokusai-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Glendale · 國際電氣所在的 7220 號 B 棟，黃點標在南排建物（2026 年航照）",
           "en": "Glendale · Kokusai Electric, 7220 N Glen Harbor Blvd. Yellow dot marks Building B in the south row (2026 aerial).",
@@ -11514,6 +11559,7 @@
       },
       {
         "file": "jp-kokusai-2-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "國際電氣鳳凰城據點所在的第 6 棟",
           "en": "Building 6 at Kokusai Electric’s Phoenix location",
@@ -11596,6 +11642,7 @@
       },
       {
         "file": "az-2453-parkside-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "EBARA · Phoenix · 2453 W Parkside Ln, Suite 180（2026 年航照，黃點為門牌位置）",
           "en": "EBARA · Phoenix · 2453 W Parkside Ln, Suite 180 (2026 aerial, address marked in yellow)",
@@ -11691,6 +11738,7 @@
       },
       {
         "file": "az-jp-horiba-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "HORIBA · Tempe · 1515 W University Dr, Suite 101（2026 年航照，黃點為門牌位置）",
           "en": "HORIBA · Tempe · 1515 W University Dr, Suite 101 (2026 aerial, address marked in yellow)",
@@ -11782,6 +11830,7 @@
       },
       {
         "file": "jp-daifuku-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "大福錢德勒據點所在的西 Detroit 街 7406 號",
           "en": "Daifuku’s Chandler location at 7406 W Detroit St",
@@ -11862,6 +11911,7 @@
       },
       {
         "file": "az-jp-towa.webp",
+        "mapCover": true,
         "caption": {
           "zh": "TOWA 所在的 Workuity Chandler 共享辦公大廳",
           "en": "Shared lobby at Workuity Chandler, TOWA’s listed address",
@@ -11888,7 +11938,7 @@
     },
     "layer": "supply",
     "japanese": true,
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "construction",
     "city": "Chandler",
     "address": "400 N 56th St, Chandler, AZ 85226",
@@ -11961,6 +12011,7 @@
       },
       {
         "file": "jp-tocalo.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "TOCALO 租用的錢德勒廠房",
           "en": "TOCALO’s leased building in Chandler",
@@ -12049,6 +12100,7 @@
       },
       {
         "file": "az-jp-pentagon.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Pentagon Technologies 梅薩清洗廠所在的 View 202 一號樓",
           "en": "View 202 Building 1, site of Pentagon Technologies’ Mesa cleaning facility",
@@ -12130,6 +12182,7 @@
       },
       {
         "file": "az-jp-pentagon-2.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Pentagon Technologies 錢德勒據點所在的 Workpliciti 大樓",
           "en": "The Workpliciti building at Pentagon Technologies’ Chandler address",
@@ -12156,7 +12209,7 @@
     },
     "layer": "supply",
     "japanese": true,
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "operating",
     "city": "Phoenix",
     "address": "2104 W Roosevelt St, Building D, Phoenix, AZ 85009",
@@ -12212,6 +12265,7 @@
       },
       {
         "file": "jp-fm-roosevelt.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "FM Industries Roosevelt 據點外觀",
           "en": "FM Industries Roosevelt facility",
@@ -12251,7 +12305,7 @@
     },
     "layer": "supply",
     "japanese": true,
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "operating",
     "city": "Phoenix",
     "address": "2635 E Magnolia St, Phoenix, AZ 85034",
@@ -12307,6 +12361,7 @@
       },
       {
         "file": "jp-fm-magnolia.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "FM Industries Magnolia 據點外觀",
           "en": "FM Industries Magnolia facility",
@@ -12332,7 +12387,7 @@
     },
     "layer": "supply",
     "japanese": true,
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "construction",
     "city": "Phoenix",
     "address": "4150 S Riverpoint Pkwy, Phoenix, AZ 85040",
@@ -12406,6 +12461,7 @@
       },
       {
         "file": "jp-fm-riverpoint.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "FM Industries Riverpoint 據點外觀",
           "en": "FM Industries Riverpoint facility",
@@ -12431,7 +12487,7 @@
     },
     "layer": "supply",
     "japanese": true,
-    "segment": "equipment_automation_process_support",
+    "segment": "components",
     "status": "operating",
     "city": "Tempe",
     "address": "1530 W Broadway Rd, Tempe, AZ 85282",
@@ -12486,6 +12542,7 @@
       },
       {
         "file": "jp-fm-broadway.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "FM Industries Broadway 據點外觀",
           "en": "FM Industries Broadway facility",
@@ -12559,6 +12616,7 @@
       },
       {
         "file": "jp-teikoku.webp",
+        "mapCover": true,
         "caption": {
           "zh": "鳳凰城美國辦公室入口",
           "en": "Phoenix office entrance",
@@ -12639,6 +12697,7 @@
       },
       {
         "file": "jp-tesec.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "TESEC 亞利桑那辦公室",
           "en": "TESEC Arizona office",
@@ -12719,6 +12778,7 @@
       },
       {
         "file": "az-jp-gigaphoton-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Gigaphoton · Phoenix · 20809 N 19th Ave, Suite 1（2026 年航照，黃點為門牌位置）",
           "en": "Gigaphoton · Phoenix · 20809 N 19th Ave, Suite 1 (2026 aerial, address marked in yellow)",
@@ -12800,6 +12860,7 @@
       },
       {
         "file": "az-jp-cleanpart-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Cleanpart · Phoenix · 3844 E University Dr, Suite 2（2026 年航照，黃點為門牌位置）",
           "en": "Cleanpart · Phoenix · 3844 E University Dr, Suite 2 (2026 aerial, address marked in yellow)",
@@ -12896,6 +12957,7 @@
       },
       {
         "file": "jp-renesas-tempe.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "瑞薩 Tempe 設計中心所在建物，2014 年資料照片",
           "en": "Building housing Renesas’s Tempe design center, pictured in a 2014 report",
@@ -12976,6 +13038,7 @@
       },
       {
         "file": "jp-renesas-chandler.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "瑞薩錢德勒辦公室所在的 San Tan Corporate Center II 大樓",
           "en": "San Tan Corporate Center II, home to Renesas’s Chandler office",
@@ -13064,6 +13127,7 @@
       },
       {
         "file": "az-jp-kurita.webp",
+        "mapCover": true,
         "caption": {
           "zh": "鳳凰城 · 栗田工程中心所在的 Pinnacle Peak II，前景兩棟為 23620 N 20th Dr（出租時拍攝）",
           "en": "Pinnacle Peak II, Phoenix. The two foreground buildings share Kurita’s address, 23620 N 20th Dr. Leasing photo.",
@@ -13156,6 +13220,7 @@
       },
       {
         "file": "jp-organo-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "奧加諾美國公司鳳凰城辦公室入口",
           "en": "Organo USA’s Phoenix office entrance",
@@ -13237,6 +13302,7 @@
       },
       {
         "file": "subject-nidec-tempe.webp",
+        "mapCover": true,
         "caption": {
           "zh": "Nidec SV Probe 在 Tempe 的辦公室外觀",
           "en": "Nidec SV Probe office in Tempe",
@@ -13320,6 +13386,7 @@
       },
       {
         "file": "az-jp-azbil.webp",
+        "mapCover": true,
         "caption": {
           "zh": "鳳凰城 Central Valley 工業園區空拍，畫面中央為 Azbil 所在的第 10 棟",
           "en": "Central Valley Industrial Park in Phoenix, with Azbil’s Building 10 near the center",
@@ -13410,6 +13477,7 @@
       },
       {
         "file": "az-jp-smc.webp",
+        "mapCover": true,
         "caption": {
           "zh": "SMC 鳳凰城分公司所在的 Koll Cotton Center 7 號樓",
           "en": "Building 7 at Koll Cotton Center, home to SMC’s Phoenix branch",
@@ -13484,6 +13552,7 @@
       },
       {
         "file": "jp-mcam-local.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "三菱化學先進材料 Mesa 創新與技術中心入口",
           "en": "Entrance to Mitsubishi Chemical Advanced Materials’ Innovation and Technology Center in Mesa",
@@ -13573,6 +13642,7 @@
       },
       {
         "file": "az-jp-ibiden.webp",
+        "mapCover": true,
         "caption": {
           "zh": "揖斐電錢德勒辦公室所在大樓入口",
           "en": "Entrance to the building housing IBIDEN’s Chandler office",
@@ -13662,6 +13732,7 @@
       },
       {
         "file": "az-jp-shinko.webp",
+        "mapCover": true,
         "caption": {
           "zh": "新光電氣坦佩辦公室所在的 Agave Corporate Center",
           "en": "Agave Corporate Center, home to Shinko’s Tempe office",
@@ -13744,6 +13815,7 @@
       },
       {
         "file": "jp-yamaichi.png",
+        "mapCover": true,
         "caption": {
           "zh": "山一電機 Chandler 據點外觀",
           "en": "Yamaichi’s Chandler facility",
@@ -13823,6 +13895,7 @@
       },
       {
         "file": "jp-nx-mesa.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "梅薩半導體物流中心入口",
           "en": "Mesa Logistics Center entrance",
@@ -13921,6 +13994,7 @@
       },
       {
         "file": "jp-nrs-casa.jpg",
+        "mapCover": true,
         "caption": {
           "zh": "Casa Grande 配送中心",
           "en": "Casa Grande distribution center",
@@ -14001,6 +14075,7 @@
       },
       {
         "file": "az-jp-nrs-phoenix.webp",
+        "mapCover": true,
         "caption": {
           "zh": "NRS 鳳凰城辦公室所在的 VIVO 大樓",
           "en": "The VIVO Building at NRS’s Phoenix office address",
@@ -14083,6 +14158,7 @@
       },
       {
         "file": "az-jp-kwe.webp",
+        "mapCover": true,
         "caption": {
           "zh": "近鐵國際物流登記地址的 Workuity Chandler 共享辦公空間",
           "en": "The Workuity Chandler coworking space at KWE’s listed address",
@@ -14157,6 +14233,7 @@
       },
       {
         "file": "az-jp-muratec.webp",
+        "mapCover": true,
         "caption": {
           "zh": "錢德勒 Frye Road 工業園區，左前方為村田機械所在的 C 棟",
           "en": "Frye Road Industrial Park in Chandler, with Muratec’s Building C in the left foreground",
@@ -14239,6 +14316,7 @@
       },
       {
         "file": "az-2453-parkside-map.webp",
+        "mapCover": true,
         "caption": {
           "zh": "SHI Material Solutions · Phoenix · 2453 W Parkside Ln, Suite 126（2026 年航照，黃點為門牌位置）",
           "en": "SHI Material Solutions · Phoenix · 2453 W Parkside Ln, Suite 126 (2026 aerial, address marked in yellow)",

@@ -1,17 +1,15 @@
 import {stagesFor,statusCounts} from './status.mjs?v=explorer-1';
-export const SEGMENTS = {
-  manufacturing_packaging:'製造與封裝', materials_chemicals_gases:'材料、化學品與氣體',
-  equipment_automation_process_support:'設備與製程支援', specialty_manufacturing:'特殊製造',
-  components:'零組件', fab_engineering_facilities:'廠務與工程',
-  components_modules_distribution:'零組件、模組與通路',specialized_logistics_hazmat:'特殊物流與危險品運輸'
-};
-export const segmentLabel=value=>SEGMENTS[value]||'其他產業';
+import {SEGMENTS,DEFAULT_SORT,sortMode,compareGroups,hasPin,createSiteOrder} from './sorting.mjs?v=sort-2';
+export {SEGMENTS,hasPin,campusDistanceKm} from './sorting.mjs?v=sort-2';
+// Legacy links selected both industries before the directory split them.
+const legacySegment='manufacturing_packaging';
+export const segmentLabel=value=>value===legacySegment?'製造與封裝':SEGMENTS[value]||'其他產業';
 export const LAYERS = {all:'全部據點',supply:'半導體',japan:'日商',commerce:'商業',institutions:'機構與校園'};
 export const ORIGINS = ['tw','jp','us','other','unknown'];
 export const DISTRICTS = ['dobson','west-north-phx'];
 export const COLORS = {supply:'#315e55',commerce:'#b77b31',institutions:'#517b99'};
 export function defaultFilters(){
-  return {query:'',layer:'all',origin:'all',city:'all',district:'all',segment:'all',status:'all',nearCampus:false};
+  return {query:'',layer:'all',origin:'all',city:'all',district:'all',segment:'all',status:'all',sort:DEFAULT_SORT,nearCampus:false};
 }
 const originsFor=row=>row.origins?.length ? row.origins : [row.japanese?'jp':'unknown'];
 export function validPosition(lat,lng) {
@@ -27,12 +25,6 @@ export function searchText(row){
     ...texts(row.description),row.aliases,originsFor(row).includes('jp')?'日商 日系 日本企業 日本半導體 Japanese Japan':'',
     ...facilities,...phases,...events].join(' '));
 }
-export function campusDistanceKm(origin, point) {
-  const rad = Math.PI / 180;
-  const halfAngle = delta => Math.sin(delta * rad / 2) ** 2;
-  const a = halfAngle(point[1]-origin[1]) + Math.cos(origin[1]*rad)*Math.cos(point[1]*rad)*halfAngle(point[0]-origin[0]);
-  return 12742 * Math.asin(Math.sqrt(Math.min(1, a)));
-}
 export function isCasaQuery(query){
   return ['casa grande','卡薩格蘭德'].includes(searchable(query));
 }
@@ -43,6 +35,7 @@ function matchesFilter(row,key,value){
   if(key==='layer'&&value==='japan')return row.layer==='supply'&&originsFor(row).includes('jp');
   if(key==='origin')return originsFor(row).includes(value);
   if(key==='status')return stagesFor(row).includes(value);
+  if(key==='segment'&&value===legacySegment)return [legacySegment,'wafer_fabrication','packaging_testing'].includes(row.segment);
   return row[key]===value;
 }
 
@@ -53,6 +46,7 @@ export function normalizeFilters(records,filters,changes=facets){
   const result=defaultFilters();
   result.query=filters.query??'';
   result.nearCampus=Boolean(filters.nearCampus);
+  result.sort=result.nearCampus?'distance':sortMode(filters.sort);
   const changed=key=>changes.includes(key);
   const priority=[...facets.filter(changed),...facets.filter(key=>!changed(key))];
   let scope=result.nearCampus?filterRecords(records,{nearCampus:true}):records;
@@ -72,26 +66,24 @@ export function normalizeFilters(records,filters,changes=facets){
 }
 
 export function getFilterOptions(records,filters={}){
-  const {layer,origin,city,district,nearCampus}=normalizeFilters(records,filters);
+  const {layer,origin,city,district,nearCampus,segment}=normalizeFilters(records,filters);
   // Each menu omits its own restriction. Search, segment and status never
   // hide alternatives in the higher-level menus.
   const choices=key=>filterRecords(records,{layer,origin,city,district,nearCampus,[key]:'all'});
   const values=key=>new Set(choices(key).map(row=>row[key]).filter(Boolean));
   const origins=new Set(choices('origin').flatMap(originsFor));
   const districts=values('district');
+  const segments=values('segment');
+  if(segment===legacySegment)segments.add(legacySegment);
   return {
-    segments:[...values('segment')],
+    segments:[...segments].sort(compareGroups),
     cities:[...values('city')].sort(),
     districts:DISTRICTS.filter(key=>districts.has(key)),
     origins:layer==='japan'?['jp']:ORIGINS.filter(key=>origins.has(key))
   };
 }
 
-export function hasPin(row){
-  return row.precision==='address' && !!row.position;
-}
-
-export function filterRecords(rows,filters={},index){
+export function filterRecords(rows,filters={},index,order){
   const {query='',layer='all',nearCampus=false}=filters;
   const q=searchable(query);
   const cityOnly=isCasaQuery(q);
@@ -107,17 +99,19 @@ export function filterRecords(rows,filters={},index){
     return code ? code.test(terms) : terms.includes(q);
   }
   const active=mapFilterKeys.filter(key=>filters[key]&&filters[key]!=='all'&&!(key==='origin'&&layer==='japan'));
-  const filtered=rows.filter(r=>active.every(key=>matchesFilter(r,key,filters[key]))&&matches(r));
-  if(layer==='japan')filtered.sort((a,b)=>Number(b.id.startsWith('jp:'))-Number(a.id.startsWith('jp:')));
-  if(!nearCampus)return filtered;
-  const campus=rows.find(r=>r.id==='co:tsmc');
-  if(!campus?.position)return [];
-  return filtered.filter(r=>hasPin(r) && r!==campus && (r.layer==='supply'||r.id.startsWith('asu:')))
-    .sort((a,b)=>campusDistanceKm(campus.position,a.position)-campusDistanceKm(campus.position,b.position));
+  let filtered=rows.filter(r=>active.every(key=>matchesFilter(r,key,filters[key]))&&matches(r));
+  if(nearCampus){
+    const campus=rows.find(r=>r.id==='co:tsmc');
+    if(!campus?.position)return [];
+    filtered=filtered.filter(r=>hasPin(r) && r!==campus && (r.layer==='supply'||r.id.startsWith('asu:')));
+  }
+  const mode=nearCampus?'distance':filters.sort;
+  return mode?(order??createSiteOrder(rows)).sort(filtered,mode):filtered;
 }
 export class ExplorerState {
-  constructor(records){
+  constructor(records,companies){
     this.records=records;
+    this.order=createSiteOrder(records,companies);
     this.index=new Map(records.map(r=>[r,searchText(r)]));
     this.filters=defaultFilters();
     this.selectedId=null;
@@ -129,7 +123,7 @@ export class ExplorerState {
     const changes=Object.keys(next).filter(k=>next[k]!==this.filters[k]);
     if(!this.candidates||changes.some(k=>k!=='status')){
       Object.assign(this.filters,normalizeFilters(this.records,{...this.filters,...next},changes));
-      this.candidates=filterRecords(this.records,{...this.filters,status:'all'},this.index);
+      this.candidates=filterRecords(this.records,{...this.filters,status:'all'},this.index,this.order);
       this.counts=statusCounts(this.candidates);
     }else if(Object.hasOwn(next,'status'))this.filters.status=next.status;
     if(!Object.hasOwn(this.counts,this.filters.status))this.filters.status='all';

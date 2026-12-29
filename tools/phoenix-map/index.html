@@ -8,10 +8,11 @@
 <meta name="description" content="探索大鳳凰城的半導體、商業與機構據點，在城市裡看見創新的位置。">
 <link rel="icon" href="/assets/brand/favicon.svg">
 <link rel="stylesheet" href="./gallery.css?v=gallery-1">
-<link rel="stylesheet" href="./style.css?v=gallery-1">
+<link rel="stylesheet" href="./style.css?v=cards-5">
 <link rel="stylesheet" href="./language.css?v=atlas-2">
-<link rel="stylesheet" href="./mobile.css?v=gallery-1">
-<link rel="stylesheet" href="./insights.css?v=explorer-1">
+<link rel="stylesheet" href="./mobile.css?v=list-2">
+<link rel="stylesheet" href="./insights.css?v=list-2">
+<link rel="stylesheet" href="./downtown.css?v=campus-start-1">
 <script defer src="/analytics.js"></script></head>
 <body>
 <a class="skip" href="#search">跳至據點搜尋</a>
@@ -26,7 +27,7 @@
 <section id="directory-error" class="error-panel" role="alert" hidden><h2>據點資料暫時無法載入</h2><p>請重試，或先閱讀地圖介紹。</p><button id="retry-directory">重新讀取資料</button> <a id="project-article" href="/zh/projects/arizona-innovation-map/">地圖介紹 ↗</a></section>
 <section class="map-region" aria-label="大鳳凰城互動地圖">
 <div id="map" aria-describedby="pan-hint" tabindex="0" role="region" aria-label="互動地圖，方向鍵移動，按加減縮放；所有據點也可從清單選擇"></div>
-<div class="pan-hint" id="pan-hint"><kbd>Ctrl</kbd> ＋ 滑鼠左鍵拖曳可移動地圖</div>
+<div id="pan-hint" hidden><kbd>Ctrl</kbd> ＋ 滑鼠左鍵拖曳可移動地圖</div>
 <div id="map-message" class="map-message" role="status">正在準備城市與據點…</div>
 <div id="tile-warning" hidden><span role="status">部分圖層暫時無法載入</span><button id="retry-tiles">重試</button></div>
 <div id="map-error" class="error-panel" hidden><span class="eyebrow">探索可以繼續</span><h2>地圖暫時無法載入</h2><p>你仍可搜尋據點、閱讀介紹與查看來源。</p><button id="retry">重新載入地圖</button></div>
@@ -45,13 +46,20 @@
   <label>城市<select id="city"></select></label>
   <label id="district-field">生活圈<select id="district"></select></label>
 </div>
-<div id="insights"></div>
-<div class="result-meta"><span id="result-label" aria-live="polite">讀取資料中</span><button id="clear-filters">清除篩選</button></div>
+<div class="result-meta">
+  <span id="result-label" aria-live="polite">讀取資料中</span>
+  <select id="sort" aria-label="清單排序">
+    <option value="industry">產業分組</option>
+    <option value="name">名稱 A–Z</option>
+    <option value="distance">距台積電</option>
+  </select>
+  <button id="clear-filters">清除篩選</button>
+</div>
 </div>
 <div id="list" class="results" role="group" aria-label="搜尋結果" aria-describedby="list-guide"></div>
 <span hidden id="list-guide">用上下方向鍵選擇據點，按 Enter 查看詳情</span>
 <section id="detail" class="detail" aria-label="據點詳細資料" hidden><div id="detail-content"></div></section>
-<footer class="sidebar-foot"><span id="data-date"></span></footer>
+<footer class="sidebar-foot"><span id="data-date"></span><button type="button" id="show-licenses" aria-haspopup="dialog"></button></footer>
 </aside>
 <section class="category-dock" id="categories" tabindex="-1" aria-label="城市據點分類"><div class="layers" role="group" aria-label="據點圖層"><button data-layer="all" aria-pressed="true">全部</button><button data-layer="supply" aria-pressed="false">半導體</button><button data-layer="japan" aria-pressed="false">日商</button><button data-layer="commerce" aria-pressed="false">商業</button><button data-layer="institutions" aria-pressed="false">機構</button></div></section>
 </main>
@@ -59,5 +67,11 @@
 <div class="data-attribution"><span>圖資來源 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · 地形 USGS、Mapzen · 市界與道路 U.S. Census（簡化） · 建築高度含估算 · Casa Grande 北移示意</a></span></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript>請啟用 JavaScript 以使用互動地圖。</noscript>
-<script type="module" src="./boot.mjs?v=gallery-1"></script>
+<template id="license-template">
+<dialog id="image-licenses" aria-labelledby="license-title">
+<form method="dialog"><h2 id="license-title"></h2><button type="submit" autofocus>×</button></form>
+<ul></ul>
+</dialog>
+</template>
+<script type="module" src="./boot.mjs?v=flight-3"></script>
 </body></html>

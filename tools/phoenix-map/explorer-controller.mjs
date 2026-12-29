@@ -1,18 +1,34 @@
-import {local,locale,t} from './language.mjs?v=explorer-1';
-import {byId,latestMonth} from './catalog.mjs?v=az-local-1';
-import {LAYERS,defaultFilters} from './model.mjs?v=explorer-1';
-import {readMapUrl,writeMapUrl} from './url-state.mjs?v=explorer-1';
-import {createPanel} from './panel.mjs?v=locations-1';
-import {bindFilters,renderFilters} from './filter-view.mjs?v=locations-1';
-import {createList} from './list-view.mjs?v=az-local-1';
-import {showDetail,closeDetail} from './detail-view.mjs?v=gallery-1';
-import {renderInsights} from './insights.mjs?v=locations-1';
-import {$,reveal} from './view-utils.mjs?v=locations-1';
+import {local,locale,t} from './language.mjs?v=sort-1';
+import {byId,latestMonth} from './catalog.mjs?v=supply-1';
+import {LAYERS,defaultFilters} from './model.mjs?v=sort-1';
+import {readMapUrl,writeMapUrl} from './url-state.mjs?v=cards-2';
+import {createPanel} from './panel.mjs?v=sort-1';
+import {bindFilters,renderFilters,createMobileSummary} from './filter-view.mjs?v=sort-1';
+import {createList} from './list-view.mjs?v=supply-1';
+import {showDetail,closeDetail} from './detail-view.mjs?v=cards-5';
+import {showPhotoLicenses} from './photos.mjs?v=cards-5';
+import {$,node,reveal} from './view-utils.mjs?v=sort-1';
 
 export function createExplorer(state,scene){
   const panel=createPanel(scene.resize);
   const list=createList({select,onPreview:scene.preview});
-  let returnId;
+  let returnId,summary;
+
+  function syncLayout(){
+    if(!document.body.classList.contains('directory-only')){
+      summary?.root.remove();
+      summary=null;
+      return;
+    }
+    if(summary)return;
+    const root=createMobileSummary();
+    summary={root};
+    import('./mobile-insights.mjs?v=cards-2').then(({renderInsights})=>{
+      if(summary?.root!==root)return;
+      summary.update=()=>renderInsights(root,state.visible,{local,t});
+      summary.update();
+    }).catch(()=>root.remove());
+  }
 
   // Keep shareable filters in the URL. Free text belongs only to this history
   // entry, so a refresh or WebGL retry can resume without publishing a search.
@@ -30,7 +46,7 @@ export function createExplorer(state,scene){
 
   function render(previousQuery){
     renderFilters(state);
-    renderInsights($('insights'),state.visible,{local,t});
+    summary?.update?.();
     list.render(state);
     scene.sync(previousQuery);
   }
@@ -111,7 +127,15 @@ export function createExplorer(state,scene){
     if(!site||returning)syncEntry({returning});
   }
 
-  function updateDate(){
+  $('show-licenses').addEventListener('click',event=>{
+    const dialog=$('license-template').content.querySelector('dialog').cloneNode(true);
+    dialog.querySelector('h2').textContent=event.currentTarget.textContent;
+    dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+    document.body.append(dialog);
+    showPhotoLicenses(dialog,byId.values(),node,local);
+  });
+  function updateFooter(){
+    $('show-licenses').textContent=local('影像授權','Photo licenses','写真ライセンス');
     const month=latestMonth?new Intl.DateTimeFormat(document.documentElement.lang,{
       year:'numeric',month:'long',timeZone:'UTC'
     }).format(new Date(latestMonth+'-01T00:00:00Z')):'';
@@ -119,7 +143,7 @@ export function createExplorer(state,scene){
   }
 
   document.addEventListener('maplanguage',()=>{
-    updateDate();
+    updateFooter();
     const scroll=$('list').scrollTop;
     render();
     $('list').scrollTop=scroll;
@@ -142,7 +166,8 @@ export function createExplorer(state,scene){
     }
   }));
   bindFilters(state,change);
-  updateDate();
+  updateFooter();
   restore();
-  return {select,open};
+  syncLayout();
+  return {select,open,syncLayout};
 }

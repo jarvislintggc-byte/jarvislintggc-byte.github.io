@@ -55,7 +55,7 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) clearRims(); });
   document.addEventListener('pointerout', event => { if (!event.relatedTarget) clearRims(); });
 
-import {copy} from './map-copy.mjs?v=explorer-1';
+import {copy} from './map-copy.mjs?v=sort-1';
 
 const control=document.getElementById('apex-dock-language');
 const expand=bindLanguageControl(control);

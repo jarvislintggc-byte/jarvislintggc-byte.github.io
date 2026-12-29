@@ -1,5 +1,6 @@
-import {local,t} from './language.mjs?v=explorer-1';
-import {hasPin} from './model.mjs?v=explorer-1';
+import {local,t} from './language.mjs?v=sort-1';
+import {hasPin} from './model.mjs?v=sort-1';
+import {groups,stageFor} from './status.mjs?v=explorer-1';
 
 export const $=id=>document.getElementById(id);
 export const measure=event=>document.dispatchEvent(new CustomEvent('phoenixmetric',{detail:{event}}));
@@ -20,6 +21,11 @@ export function reveal(element,offset){
     {duration:500,easing:'cubic-bezier(.22,1,.36,1)'}
   );
   animation.id='explorer-reveal';
+}
+
+export function stageLabel(row,key){
+  const label=t(groups[key]);
+  return key===stageFor(row)?label:local('部分設施','Facilities','一部の施設')+' · '+label;
 }
 
 export function locationLabel(row){

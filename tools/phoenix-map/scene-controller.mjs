@@ -1,14 +1,35 @@
 import {directoryOnly} from './device.mjs?v=atlas-2';
-import {t} from './language.mjs?v=explorer-1';
-import {byId} from './catalog.mjs?v=az-local-1';
-import {isCasaQuery} from './model.mjs?v=explorer-1';
-import {$,measure} from './view-utils.mjs?v=locations-1';
+import {t} from './language.mjs?v=sort-1';
+import {byId} from './catalog.mjs?v=supply-1';
+import {isCasaQuery} from './model.mjs?v=sort-1';
+import {$,measure} from './view-utils.mjs?v=sort-1';
 
 // The directory can run without a WebGL context, including while the renderer restarts.
 export function createSceneController(state,{onPick,onFailure,onModeChange}){
   let scene, listView, preview;
   let sceneGeneration=0,loadingScene=null,overlayFailed=false;
   const directoryMode=()=>document.body.classList.contains('directory-only');
+
+  // Phones keep a local still in the same map region until the first
+  // gesture. Reading a direct site link never initializes WebGL on mobile.
+  let touched=false;
+  const params=new URL(location.href).searchParams;
+  const directCard=params.has('site');
+  const downtown=params.get('street')==='downtown';
+  document.body.classList.toggle('downtown-start',downtown);
+  function syncMobile(){
+    const inline=directoryMode()&&innerHeight>=720&&!directCard;
+    document.body.classList.toggle('inline-map',inline);
+    document.body.classList.toggle('map-poster',inline&&!touched&&!state.selectedId);
+    return inline;
+  }
+  function activate(){
+    if(!directoryMode()||touched||!syncMobile())return;
+    touched=true;
+    void startScene();
+  }
+  $('map').addEventListener('pointerdown',activate);
+  $('map').addEventListener('keydown',activate);
 
   function stopScene(){
     sceneGeneration++;
@@ -38,23 +59,28 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
 
   async function startScene(){
     stopScene();
-    if(directoryMode())return;
+    const inline=syncMobile();
+    if(directoryMode()&&(!inline||!touched))return;
     const generation=sceneGeneration;
+    // Only an initial deep link should skip the flight. A company picked
+    // during the terrain download still gets the normal approach.
+    const initial=byId.get(state.selectedId)??(state.filters.query&&state.visible.length===1?state.visible[0]:null);
     document.body.classList.add('map-loading');
     $('map-message').textContent=t('正在準備城市與據點…');
     try{
-      const {PhoenixScene}=await import('./local-scene.mjs?v=az-local-1').catch(error=>{moduleFailed=true;throw error;});
+      const {PhoenixScene}=await import('./local-scene.mjs?v=flight-3').catch(error=>{moduleFailed=true;throw error;});
       if(generation!==sceneGeneration)return;
       const instance=loadingScene=new PhoenixScene($('map'),{
         onPick,onInteract:()=>document.body.classList.add('exploring'),
         onStatus:s=>{if(generation===sceneGeneration)onStatus(s);}
       });
-      await instance.init();
+      await instance.init(initial,{downtown,inline});
       if(generation!==sceneGeneration)return;
       // Replay the latest directory state, including changes during loading.
       scene=instance;loadingScene=null;
       scene.setRecords(state.visible);scene.select(state.selectedId);
-      if(state.selectedId){listView=scene.getView();scene.flyTo(byId.get(state.selectedId));}
+      if(state.selectedId){listView=scene.getView();scene.flyTo(byId.get(state.selectedId),initial?.id===state.selectedId);}
+      else if(state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0],initial?.id===state.visible[0].id);
       else if(isCasaQuery(state.filters.query))scene.showCasaGrande();
       if(preview)scene.preview(preview);
       $('map-message').textContent=t('拖曳旋轉 · 滾輪縮放 · 點選據點探索');
@@ -72,10 +98,11 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
   $('retry').addEventListener('click',()=>moduleFailed?location.reload():void startScene());
   $('retry-tiles').addEventListener('click',()=>{
     if(overlayFailed)location.reload();
-    else scene?.realCity.retryTiles();
+    else scene?.retryTiles();
   });
   addEventListener('resize',()=>{
-    if(directoryOnly()===directoryMode())return;
+    if(directoryOnly()===directoryMode()&&(!directoryMode()||
+       (innerHeight>=720&&!directCard)===document.body.classList.contains('inline-map')))return;
     document.body.classList.toggle('directory-only',directoryOnly());
     onModeChange();
     void startScene();
@@ -95,17 +122,19 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       scene.setRecords(state.visible);
       scene.select(state.selectedId);
       if(state.selectedId)return;
+      if(state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0]);
       const wasCasa=isCasaQuery(previousQuery), nowCasa=isCasaQuery(state.filters.query);
       if(nowCasa&&!wasCasa)scene.showCasaGrande();
       if(wasCasa&&!nowCasa&&scene.inCasaGrande)scene.home();
     },
     show(row){
-      if(!scene)return;
+      if(!scene){syncMobile();return;}
       listView??=scene.getView();
       scene.select(row.id);
       scene.flyTo(row);
     },
     leave(){
+      syncMobile();
       scene?.select(null);
       scene?.flyToView(listView);
       listView=null;
