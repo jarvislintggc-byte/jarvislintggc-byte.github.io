@@ -93,7 +93,6 @@ export function showDetail(row,onSelect,{focus=false,translate=false}={}){
   const detail=$('detail'), root=$('detail-content');
   const expanded=translate?[...root.querySelectorAll('details')].map(d=>d.open):[];
   const top=translate?detail.scrollTop:0;
-  // The map can start on a reference photo without reordering the gallery.
   const directory=document.body.classList.contains('directory-only');
   // ACA moved from 7th Avenue to Collier Center in August 2026.
   // https://www.azcommerce.com/about-us/contact-us/
@@ -101,8 +100,7 @@ export function showDetail(row,onSelect,{focus=false,translate=false}={}){
   // YAHO's recruitment photo shows a different facade from 19601 N Black Canyon.
   const gallery=!directory&&row.id==='co:yaho-system-technology'
     ?{...row,photos:row.photos.filter(p=>p.file!=='az-co-yaho-system-technology.webp')}:row;
-  const reference=directory?0:Math.max(0,gallery.photos.findIndex(p=>p.mapCover));
-  const photo=translate?Number(root.querySelector('.site-photos')?.dataset.index||0):reference;
+  const photo=translate?Number(root.querySelector('.site-photos')?.dataset.index||0):0;
   const company=companies.get(row.companyId);
   root.replaceChildren();
   renderHeading(root,row,company);

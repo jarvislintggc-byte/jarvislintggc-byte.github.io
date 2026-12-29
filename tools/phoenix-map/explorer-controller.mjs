@@ -5,7 +5,7 @@ import {readMapUrl,writeMapUrl} from './url-state.mjs?v=cards-2';
 import {createPanel} from './panel.mjs?v=sort-1';
 import {bindFilters,renderFilters,createMobileSummary} from './filter-view.mjs?v=sort-1';
 import {createList} from './list-view.mjs?v=supply-1';
-import {showDetail,closeDetail} from './detail-view.mjs?v=cards-5';
+import {showDetail,closeDetail} from './detail-view.mjs?v=cards-6';
 import {showPhotoLicenses} from './photos.mjs?v=cards-5';
 import {$,node,reveal} from './view-utils.mjs?v=sort-1';
 
