@@ -56,7 +56,7 @@ export function createExplorer(state,scene){
     if($('explorer-panel').hidden)panel.setOpen(true);
   }
 
-  function select(id,{push=true,focus=true}={}){
+  function select(id,{push=true,initial=false}={}){
     const row=state.select(id);
     if(!row)return;
     const fromList=$('detail').hidden;
@@ -66,8 +66,9 @@ export function createExplorer(state,scene){
     open();
     syncEntry({push:push&&fromList});
     document.body.classList.add('exploring');
-    scene.show(row);
-    showDetail(row,follow,{focus});
+    showDetail(row,follow,{focus:!initial});
+    // Initial URLs are handled by scene.start after the directory is ready.
+    if(!initial)scene.show(row);
   }
 
   // Following an evidence link may leave the current filter set. Keep the
@@ -121,7 +122,7 @@ export function createExplorer(state,scene){
     if(site&&!state.visible.includes(byId.get(site)))state.setFilters(filters);
     open();
     render(previous);
-    if(site)select(site,{push:false,focus:returning});
+    if(site)select(site,{push:false,initial:!returning});
     else if(returning){
       reveal($('list'),-16);
       list.focus(returnId);

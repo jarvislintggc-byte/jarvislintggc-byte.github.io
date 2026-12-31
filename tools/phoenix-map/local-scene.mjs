@@ -57,11 +57,9 @@ export class PhoenixScene {
     this.sky.material.uniforms.zenith.value.set('#9b7992');
     const fill=new THREE.DirectionalLight('#c2dedb',.68);fill.position.set(24,15,-30);scene.add(fill);
     this.geoAbort=new AbortController();
-    if(!inline){
-      const {supplyIndex}=await import('./supply-index.mjs?v=places-5');
-      if(this.destroyed)return;
-      this.supply=supplyIndex(records);
-    }
+    const {supplyIndex}=await import('./supply-index.mjs?v=places-5');
+    if(this.destroyed)return;
+    this.supply=supplyIndex(records);
     this.coverage=siteCoverage(records,this.supply?.byId);
     this.streets=createStreets(this.supply?.sites);
     scene.add(this.streets.group);
@@ -76,7 +74,7 @@ export class PhoenixScene {
     else await this.loadRegion();
     if(this.destroyed)return;
     if(fifth)this.setDowntown(true);
-    else if(inline)this.setCampus(true);
+    else if(inline&&!initial)this.setCampus(true);
     else{
       controls.update();
       if(!initial){
@@ -104,7 +102,8 @@ export class PhoenixScene {
     const start=()=>this.interrupt();controls.addEventListener('start',start);this.cleanup.push(()=>controls.removeEventListener('start',start));
     // Card and keyboard actions also end the orbit. Capture before a new
     // selection starts its own flight, and ignore passive pointer movement.
-    const stopOrbit=()=>{
+    const stopOrbit=event=>{
+      if(this.inline&&!this.container.contains(event.target))return;
       const flight=this.transition;
       if(flight?.showcase&&flight.lastFrame-flight.at>=flight.duration)this.cancelFlight();
     };
@@ -160,7 +159,7 @@ export class PhoenixScene {
   async loadRegion(){
     if(this.realCity)return;
     this.regionPromise??=buildRealCity({
-      desktop:!this.inline,supply:this.supply,signal:this.geoAbort.signal,
+      desktop:true,supply:this.supply,signal:this.geoAbort.signal,
       onTileError:count=>{if(!this.destroyed)this.onStatus({tileErrors:count});},
       onTile:()=>{if(this.destroyed)return;this.needsRender=this.renderer.shadowMap.needsUpdate=true;}
     }).then(city=>{
@@ -258,9 +257,9 @@ export class PhoenixScene {
     this.pixelRatio=scale;
     this.camera.aspect=this.width/this.height;
     const panel=document.getElementById('explorer-panel');
-    this.mapRight=this.width>760&&panel&&!panel.hidden?panel.offsetLeft:this.width;
+    this.mapRight=!this.inline&&this.width>760&&panel&&!panel.hidden?panel.offsetLeft:this.width;
     this.previewObstacles=null;
-    const offset=this.width>760&&panel&&!panel.hidden?panel.getBoundingClientRect().width*.5:0;
+    const offset=!this.inline&&this.width>760&&panel&&!panel.hidden?panel.getBoundingClientRect().width*.5:0;
     if(!this.reduced&&this.panelOffset!==undefined&&!!offset!==!!this.panelOffset){
       this.offsetChange={from:this.camera.view?.enabled?this.camera.view.offsetX:0,at:performance.now()};
     }
@@ -429,8 +428,8 @@ export class PhoenixScene {
       if (!point) continue;
       // Blend the regional pin into its close-up door or roof anchor.
       let [x,z]=point,height=.005;
-      const office=!this.inline&&siteViews[row.id];
-      if(!this.inline&&row.id==='co:intel-ocotillo'){
+      const office=siteViews[row.id];
+      if(row.id==='co:intel-ocotillo'){
         const mix=1-THREE.MathUtils.smoothstep(distance,1.35,3.5);
         x+=(intelOffice[0]-x)*mix;z+=(intelOffice[1]-z)*mix;height+=.058*mix;
       }else if(office){
@@ -573,13 +572,13 @@ export class PhoenixScene {
       return this.moveTo(new THREE.Vector3(x,this.ground(x,z)+aim,z),
         distance,{heading,pitch:pitch??(site.lot?48:span>.25?57:65)});
     }
-    if(!this.inline&&siteViews[row.id]&&hasPin(row)){
+    if(siteViews[row.id]&&hasPin(row)){
       const [site,dx,dz,span,heading,pitch]=siteViews[row.id];
       const x=sites[site].origin[0]+dx*.001,z=sites[site].origin[1]+dz*.001;
       const distance=span*THREE.MathUtils.clamp(this.height/Math.max(this.mapRight,1),.92,1.8);
       return this.moveTo(new THREE.Vector3(x,this.ground(x,z)+.006,z),distance,{heading,pitch});
     }
-    if(!this.inline&&row.id==='co:intel-ocotillo'&&hasPin(row)){
+    if(row.id==='co:intel-ocotillo'&&hasPin(row)){
       const [x,z]=intelOffice;
       const distance=THREE.MathUtils.clamp(this.height/Math.max(this.mapRight,1)*.302,.252,.55);
       return this.moveTo(new THREE.Vector3(x,this.ground(x,z)+.013,z),distance,{heading:2.08,pitch:78});
@@ -634,9 +633,9 @@ export class PhoenixScene {
   adaptCamera(distance,elapsed=0){
     const camera=this.camera,focus=this.controls.target;
     const nearestCampus=Math.min(this.realCity?.atSupply?0:Infinity,Math.hypot(focus.x-FAB[0],focus.z-FAB[1]),
-      this.inline?Infinity:Math.hypot(focus.x-sites.plaza.center[0],focus.z-sites.plaza.center[1]),
-      this.inline?Infinity:Math.hypot(focus.x-sites.essai.center[0],focus.z-sites.essai.center[1]),
-      this.inline?Infinity:Math.hypot(focus.x-INTEL_CENTER[0],focus.z-INTEL_CENTER[1]));
+      Math.hypot(focus.x-sites.plaza.center[0],focus.z-sites.plaza.center[1]),
+      Math.hypot(focus.x-sites.essai.center[0],focus.z-sites.essai.center[1]),
+      Math.hypot(focus.x-INTEL_CENTER[0],focus.z-INTEL_CENTER[1]));
     const desiredLight=(1-THREE.MathUtils.smoothstep(nearestCampus,.98,2.25))*
       (1-THREE.MathUtils.smoothstep(distance,2.65,4.6));
     // Detailed facades may arrive between frames. Keep that asynchronous

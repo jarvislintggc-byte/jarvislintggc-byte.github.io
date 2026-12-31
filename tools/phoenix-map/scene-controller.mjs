@@ -10,22 +10,20 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
   let sceneGeneration=0,loadingScene=null,overlayFailed=false;
   const directoryMode=()=>document.body.classList.contains('directory-only');
 
-  // Phones keep a local still in the same map region until the first
-  // gesture. Reading a direct site link never initializes WebGL on mobile.
-  let touched=false;
+  // A map gesture or a user selection starts a single shared mobile scene.
+  let activated=false;
   const params=new URL(location.href).searchParams;
-  const directCard=params.has('site');
   const downtown=params.get('street')==='downtown';
   document.body.classList.toggle('downtown-start',downtown);
   function syncMobile(){
-    const inline=directoryMode()&&innerHeight>=720&&!directCard;
+    const inline=directoryMode()&&(activated||(!state.selectedId&&innerHeight>=720));
     document.body.classList.toggle('inline-map',inline);
-    document.body.classList.toggle('map-poster',inline&&!touched);
+    document.body.classList.toggle('map-poster',inline&&!activated);
     return inline;
   }
   function activate(){
-    if(!directoryMode()||touched||!syncMobile())return;
-    touched=true;
+    if(!directoryMode()||activated)return;
+    activated=true;
     void startScene();
   }
   $('map').addEventListener('pointerdown',activate);
@@ -60,7 +58,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
   async function startScene(){
     stopScene();
     const inline=syncMobile();
-    if(directoryMode()&&(!inline||!touched))return;
+    if(directoryMode()&&!activated)return;
     const generation=sceneGeneration;
     // Only an initial deep link should skip the flight. A company picked
     // during the terrain download still gets the normal approach.
@@ -68,7 +66,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
     document.body.classList.add('map-loading');
     $('map-message').textContent=t('正在準備城市與據點…');
     try{
-      const {PhoenixScene}=await import('./local-scene.mjs?v=flight-3').catch(error=>{moduleFailed=true;throw error;});
+      const {PhoenixScene}=await import('./local-scene.mjs?v=tour-1').catch(error=>{moduleFailed=true;throw error;});
       if(generation!==sceneGeneration)return;
       const instance=loadingScene=new PhoenixScene($('map'),{
         onPick,onInteract:()=>document.body.classList.add('exploring'),
@@ -79,7 +77,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       // Replay the latest directory state, including changes during loading.
       scene=instance;loadingScene=null;
       scene.setRecords(state.visible);scene.select(state.selectedId);
-      if(state.selectedId){listView=scene.getView();scene.flyTo(byId.get(state.selectedId),initial?.id===state.selectedId);}
+      if(state.selectedId){listView=scene.getView();scene.flyTo(byId.get(state.selectedId),!inline&&initial?.id===state.selectedId);}
       else if(state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0],initial?.id===state.visible[0].id);
       else if(isCasaQuery(state.filters.query))scene.showCasaGrande();
       if(preview)scene.preview(preview);
@@ -101,8 +99,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
     else scene?.retryTiles();
   });
   addEventListener('resize',()=>{
-    if(directoryOnly()===directoryMode()&&(!directoryMode()||
-       (innerHeight>=720&&!directCard)===document.body.classList.contains('inline-map')))return;
+    if(directoryOnly()===directoryMode()){syncMobile();return;}
     document.body.classList.toggle('directory-only',directoryOnly());
     onModeChange();
     void startScene();
@@ -128,7 +125,12 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       if(wasCasa&&!nowCasa&&scene.inCasaGrande)scene.home();
     },
     show(row){
-      if(!scene){syncMobile();return;}
+      if(!scene){
+        if(row.precision!=='unknown')activate();
+        return;
+      }
+      // A filtered list hides the map. Measure the restored view before framing.
+      if(directoryMode())scene.resize();
       listView??=scene.getView();
       scene.select(row.id);
       scene.flyTo(row);

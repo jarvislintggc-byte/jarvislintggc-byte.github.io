@@ -10,8 +10,10 @@ body:not(.directory-only) .masthead::before{content:'';position:absolute;top:-36
 .inline-map.map-poster #desktop-app .map-region,.inline-map:has(canvas) #desktop-app .map-region,.inline-map.map-loading #desktop-app .map-region,.inline-map.map-failed #desktop-app .map-region{
   display:block;flex:none;position:relative;inset:auto;height:clamp(180px,28dvh,300px);border-radius:20px
 }
-.inline-map.map-poster #desktop-app .map-region{
+.inline-map:has(#detail[hidden]) #desktop-app .map-region{
   height:clamp(108px,100dvh - 600px,21dvh);
+}
+.inline-map.map-poster #desktop-app .map-region{
   background:center / cover url("./streets/fab21-aerial.jpg")
 }
 .inline-map.map-poster.downtown-start .map-region{background-image:url("./streets/fifth-sunset-aerial.jpg")}
@@ -24,4 +26,13 @@ body:not(.directory-only) .masthead::before{content:'';position:absolute;top:-36
 .inline-map.map-poster.downtown-start .map-region::before{content:'Downtown Phoenix  ·  3D'}
 .inline-map:has(#detail[hidden]):is(.keyboard-open,:has(#refine:not([hidden]),#search:not(:placeholder-shown))) .map-region {display:none!important}
 
-
+/* Short screens reserve the map for the selected record. */
+@media(max-height:719px){
+  .inline-map:has(#detail[hidden]) #desktop-app .map-region{display:none}
+  .inline-map #desktop-app main .map-region{height:28dvh}
+}
+@media(max-height:480px){
+  .inline-map:has(#detail:not([hidden])) :is(.access-announcement,.masthead){display:none}
+  .inline-map #desktop-app main .map-region{height:32dvh}
+  .inline-map .map-region #map-error :is(.eyebrow,p){display:none}
+}
