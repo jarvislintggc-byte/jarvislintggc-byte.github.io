@@ -78,7 +78,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       scene=instance;loadingScene=null;
       scene.setRecords(state.visible);scene.select(state.selectedId);
       if(state.selectedId){listView=scene.getView();scene.flyTo(byId.get(state.selectedId),!inline&&initial?.id===state.selectedId);}
-      else if(state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0],initial?.id===state.visible[0].id);
+      else if(!inline&&state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0],initial?.id===state.visible[0].id);
       else if(isCasaQuery(state.filters.query))scene.showCasaGrande();
       if(preview)scene.preview(preview);
       $('map-message').textContent=t('拖曳旋轉 · 滾輪縮放 · 點選據點探索');
@@ -119,7 +119,8 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       scene.setRecords(state.visible);
       scene.select(state.selectedId);
       if(state.selectedId)return;
-      if(state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0]);
+      // Mobile search hides the map. Reserve the approach and orbit for the tap.
+      if(!directoryMode()&&state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0]);
       const wasCasa=isCasaQuery(previousQuery), nowCasa=isCasaQuery(state.filters.query);
       if(nowCasa&&!wasCasa)scene.showCasaGrande();
       if(wasCasa&&!nowCasa&&scene.inCasaGrande)scene.home();
