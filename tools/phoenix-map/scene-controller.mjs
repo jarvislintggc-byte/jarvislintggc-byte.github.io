@@ -20,7 +20,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
   function syncMobile(){
     const inline=directoryMode()&&innerHeight>=720&&!directCard;
     document.body.classList.toggle('inline-map',inline);
-    document.body.classList.toggle('map-poster',inline&&!touched&&!state.selectedId);
+    document.body.classList.toggle('map-poster',inline&&!touched);
     return inline;
   }
   function activate(){
