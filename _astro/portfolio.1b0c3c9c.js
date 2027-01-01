@@ -418,16 +418,22 @@
     const close = action('×', local('關閉', 'Close', '閉じる'), () => dialog.close());
     close.className = 'apex-viewer-close';
     dialog.append(close, surface, controls);
-    let touchStart;
+    let touchStart, dragged = false;
+    surface.style.cursor = photos.length > 1 ? 'pointer' : 'default';
+    surface.addEventListener('click', () => {
+      if (!dragged && photos.length > 1) show(1);
+    });
     surface.addEventListener('pointerdown', event => {
+      dragged = !event.isPrimary;
       if (event.pointerType !== 'touch') return;
       touchStart = event.isPrimary ? { x: event.clientX, y: event.clientY } : null;
     });
-    surface.addEventListener('pointercancel', () => { touchStart = null; });
+    surface.addEventListener('pointercancel', () => { touchStart = null; dragged = true; });
     surface.addEventListener('pointerup', event => {
       if (!touchStart || event.pointerType !== 'touch') return;
       const dx = event.clientX - touchStart.x;
       const dy = event.clientY - touchStart.y;
+      dragged = Math.max(Math.abs(dx), Math.abs(dy)) > 8;
       touchStart = null;
       if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) show(dx < 0 ? 1 : -1);
     });
