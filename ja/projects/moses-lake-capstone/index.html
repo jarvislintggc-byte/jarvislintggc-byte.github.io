@@ -47,7 +47,7 @@
   <article class="apex-project-layout">
    <div class="project-cover apex-tilt-photo">
     <img src="/portfolio-assets/media/mobius-cover-40a04d7431dc.png" fetchpriority="high" decoding="async" alt="" style="object-fit:contain;background:#000">
-    <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="プロジェクトを見る · Möbius｜リターナブル容器の追跡" data-astro-cid-hieazwhm>
+    <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/?lang=en&amp;view=orbit" target="_blank" rel="noopener noreferrer" aria-label="プロジェクトを見る · Möbius｜リターナブル容器の追跡" data-astro-cid-hieazwhm>
   <span class="launch-hint" aria-hidden="true" data-astro-cid-hieazwhm><span data-astro-cid-hieazwhm>クリックしてみて</span></span>
  </a>
    </div>
@@ -62,7 +62,7 @@
    <p>アリゾナ州立大学（ASU）のサプライチェーン管理修士課程で、チームの仲間と取り組んだ Moses Lake Industries（MLI）の修了プロジェクトです。</p>
    
   </div>
-  <div class="apex-article-body apex-about-details"><h3 data-astro-cid-q5fravpf>回収までの期間と出荷条件</h3><p data-astro-cid-q5fravpf>MLI の顧客は世界各地にいます。ドラム缶は出荷から工場に戻るまでに数か月、長いときには半年以上かかります。地政学的な情勢も出荷条件に影響します。今回のプロジェクトでは、一部の市場で化学品用ドラム缶を製造後4.25年以内のものに限るという条件を設けました。</p><h3 data-astro-cid-q5fravpf>容器の不足と余剰</h3><p data-astro-cid-q5fravpf>空のドラム缶が出荷に間に合わないと、MLI は受注に応じるために新品を購入する必要がありました。出荷量は週ごと、四半期ごとに変動します。需要が落ちた時期に以前のドラム缶が次々に戻ると、余った容器が倉庫にたまり、資金や保管スペースに加えて管理の手間もかかります。</p><h3 data-astro-cid-q5fravpf>MLI からの相談</h3><p data-astro-cid-q5fravpf>ドラム缶には GPS 端末を取り付けられず、倉庫には RFID リーダーもありません。既存の記録だけで、ドラム缶が今どこにあり、いつ工場に戻るのか、何本用意すればよいのかを推定できないか。これが大学院でサプライチェーンを学ぶ私たちへの相談でした。</p><h3 data-astro-cid-q5fravpf>私たちの取り組み</h3><p data-astro-cid-q5fravpf>倉庫の入出荷記録はすべて手入力で、Excel の書式もばらばらでした。私たちは記録を整理し、Möbius を開発しました。ダッシュボードで各容器の推定状況や返却予定日を確認し、容器が不足するリスクを試算できます。ローカル版では、主要顧客の通常と異なる注文を AI で分析することもできます。</p></div>
+  <div class="apex-article-body apex-about-details"><h3 data-astro-cid-q5fravpf>回収までの期間と出荷条件</h3><p data-astro-cid-q5fravpf>MLI の顧客は世界各地にいます。ドラム缶は出荷から工場に戻るまでに数か月、長いときには半年以上かかります。地政学的な情勢も出荷条件に影響します。今回のプロジェクトでは、一部の市場で化学品用ドラム缶を製造後4.25年以内のものに限るという条件を設けました。</p><h3 data-astro-cid-q5fravpf>容器の不足と余剰</h3><p data-astro-cid-q5fravpf>空のドラム缶が出荷に間に合わないと、MLI は受注に応じるために新品を購入する必要がありました。出荷量は週ごと、四半期ごとに変動します。需要が落ちた時期に以前のドラム缶が次々に戻ると、余った容器が倉庫にたまり、資金や保管スペースに加えて管理の手間もかかります。</p><h3 data-astro-cid-q5fravpf>MLI からの相談</h3><p data-astro-cid-q5fravpf>ドラム缶には GPS 端末を取り付けられず、倉庫には RFID リーダーもありません。既存の記録だけで、ドラム缶が今どこにあり、いつ工場に戻るのか、何本用意すればよいのかを推定できないか。これが大学院でサプライチェーンを学ぶ私たちへの相談でした。</p><h3 data-astro-cid-q5fravpf>私たちの取り組み</h3><p data-astro-cid-q5fravpf>6枚の Excel シートを一つのデータセットにまとめました。Möbius V2 の概要、追跡、シナリオ分析、顧客分析は、すべて同じデータを参照します。欠損値は類似する顧客や製品の過去の分布からサンプリングして補い、各記録に出所を明記しています。</p></div>
  </section>
  <section class="reading-section">
   <h2>成果と学び</h2>
@@ -83,22 +83,22 @@
   <div class="folded-preview">
  <div class="apex-reveal is-folded">
   
-   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>GPSがなくても、出荷記録から返却日を推定できるか</h3><p data-astro-cid-q5fravpf>倉庫の Excel には出荷日と本数が記録されていましたが、輸送中の容器を個別にスキャンした履歴はありませんでした。そこで Python と pandas で日付の形式を統一し、製品番号から輸送ルートを照合しました。該当する番号がなければ顧客名で検索します。</p><p data-astro-cid-q5fravpf>ルートごとに往路、顧客先での保有、復路の所要日数を設定しました。出荷からの経過日数に応じて各段階の本数を集計し、推定した状態を顧客ごとの容器のシリアル番号に割り当てます。これで未返却の本数を見積もり、実際の返却日は倉庫の入荷記録で確認します。</p><p data-astro-cid-q5fravpf>画面の MLI-3895 は、2月10日から148日間のサイクルで計算すると、7月8日に戻る見込みです。7月10日の出荷に間に合っても、すでに製造から5.1年が経過しています。製造後4.25年以内という条件の注文では、使える本数から除外します。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>Möbius V2 で今日使える容器の本数を調べる</h3><p data-astro-cid-q5fravpf>2026年4月13日時点のモデルには、12,493本の容器があります。元の台帳にある2,345本に、シミュレーションで10,148本を加え、容器が一巡する様子を再現しました。実在庫の確定には棚卸しが必要です。</p><p data-astro-cid-q5fravpf>容器は往路の輸送、顧客先での保管、復路の輸送を経て工場に戻ります。追跡画面でシリアル番号を検索すると、各段階の推定日と再利用できる時期を確認できます。</p><p data-astro-cid-q5fravpf>全体の使用可能率は67.1%ですが、330ガロンの容器に絞ると195本のうち使えるのは65本です。規格指定の注文を受けたら、その規格の在庫と今後7日間の返却見込みを確認します。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="シリアル番号から返却予定日を確認" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+    <img src="/assets/responsive/mobius-v2-overview-en.webp" width="1136" height="813" alt="Möbius V2 の概要画面で容器の動き、週ごとの出荷数、規格別在庫を確認できます。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
-   <figcaption data-astro-cid-q5fravpf>MLI-3895 の返却予定日は7月8日。黄色の印はプロジェクトで設定した容器の年齢上限を超えたことを示します。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>モデル上の在庫は8,388本、社外にある容器は4,105本です。7日以内に返却予定の367本は後者に含まれます。</figcaption>
   </figure>
   </div>
- </div><h3 data-astro-cid-q5fravpf>モンテカルロ法で必要な最低本数を見積もる</h3><p data-astro-cid-q5fravpf>Python で各容器の状態を在庫、往路、顧客先、復路、洗浄・点検の5段階に分け、毎日更新します。往路と復路の所要日数はそれぞれ2〜5日から無作為に選び、顧客の保有日数は設定した平均値の周りで変動させます。返却後も洗浄と点検に1〜3日を要し、完了して初めて出荷可能な在庫に戻ります。</p><p data-astro-cid-q5fravpf>開始時はすべての容器が倉庫にあり、供給能力を過大に見積もりがちです。そこで最初の100日間は集計から外し、続く365日間で容器が不足した日数を数えました。必要本数の推定には二分探索を使い、毎回、候補範囲の中間の本数を試します。不足が年3日を超えたら本数を増やし、目標を満たせば減らして、必要な最低本数に近づけます。</p><h3 data-astro-cid-q5fravpf>不足の原因は大口注文か、回収の遅れか</h3><p data-astro-cid-q5fravpf>同じ100本の注文でも、ある顧客には通常の発注量で、別の顧客には異例の量かもしれません。そこで顧客と製品の組み合わせごとに、各注文量が平均を何標準偏差上回るかを計算し、Zスコアが2を超える注文に印を付けました。</p><p data-astro-cid-q5fravpf>ローカル版では、選択した顧客の注文履歴、異常値の記録、回収までの日数を AI で照合できます。まずは容器不足の直前に大口注文が集中していないかを調べます。出荷量が安定していても回収に時間がかかっていれば、顧客に空き容器の引き取り日を確認します。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+ </div><h3 data-astro-cid-q5fravpf>卒業研究でモンテカルロ法を使って必要本数を見積もった方法</h3><p data-astro-cid-q5fravpf>Python で各容器の状態を在庫、往路、顧客先、復路、洗浄・点検の5段階に分け、毎日更新します。往路と復路の所要日数はそれぞれ2〜5日から無作為に選び、顧客の保有日数は設定した平均値の周りで変動させます。返却後も洗浄と点検に1〜3日を要し、完了して初めて出荷可能な在庫に戻ります。</p><p data-astro-cid-q5fravpf>開始時はすべての容器が倉庫にあり、供給能力を過大に見積もりがちです。そこで最初の100日間は集計から外し、続く365日間で容器が不足した日数を数えました。必要本数の推定には二分探索を使い、毎回、候補範囲の中間の本数を試します。不足が年3日を超えたら本数を増やし、目標を満たせば減らして、必要な最低本数に近づけます。</p><h3 data-astro-cid-q5fravpf>どの顧客が出荷量を押し上げたのか</h3><p data-astro-cid-q5fravpf>顧客分析で1000Lの容器を選び、左側のランキングで首位の Customer Au をクリックします。半年間の出荷量に占める割合は18.6%です。右側のグラフを見ると、1月の512本から2月の320本に減ったことがわかります。</p><p data-astro-cid-q5fravpf>シナリオ分析では、需要の増加と輸送日数の延長を別々に試し、どちらが容器不足につながりやすいかを比較できます。試算を行っても履歴は変わりません。ローカル版では、AI アシスタントが4画面の分析結果を読み解く手助けをします。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="需要増や輸送の遅れをシミュレーション" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+    <img src="/assets/responsive/mobius-v2-customers-en.webp" width="1174" height="697" alt="Customer Au への半年間の出荷数は1,881本で、1000L容器全体の18.6%を占めます。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
-   <figcaption data-astro-cid-q5fravpf>上段は累計出荷量と指数加重移動平均（EWMA）による傾向、下段は製品別の日次出荷量です。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>顧客を選ぶと、月別の出荷量と構成比が切り替わります。シミュレーションで補ったデータを含みます。</figcaption>
   </figure>
   </div>
  </div><h3 data-astro-cid-q5fravpf>オンライン会議からビジネススクールでの成果発表まで</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
@@ -158,13 +158,13 @@
  <h1 data-astro-cid-6b726csw>Möbius｜リターナブル容器の追跡</h1><p class="sub" data-astro-cid-6b726csw>次の出荷に必要なドラム缶は足りるか？</p>
  <div class="lead" data-astro-cid-6b726csw>
   <img style="object-fit:contain" src="/portfolio-assets/media/mobius-cover-40a04d7431dc.png" alt="" fetchpriority="high" data-astro-cid-6b726csw>
-  <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="プロジェクトを見る · Möbius｜リターナブル容器の追跡" data-astro-cid-hieazwhm>
+  <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/?lang=en&amp;view=orbit" target="_blank" rel="noopener noreferrer" aria-label="プロジェクトを見る · Möbius｜リターナブル容器の追跡" data-astro-cid-hieazwhm>
   <span class="launch-hint" aria-hidden="true" data-astro-cid-hieazwhm><span data-astro-cid-hieazwhm>クリックしてみて</span></span>
  </a>
  </div>
  <div class="reading" data-astro-cid-6b726csw>
   <h2 data-astro-cid-6b726csw>プロジェクト概要</h2><p data-astro-cid-6b726csw>アリゾナ州立大学（ASU）のサプライチェーン管理修士課程で、チームの仲間と取り組んだ Moses Lake Industries（MLI）の修了プロジェクトです。</p>
-  <h3 data-astro-cid-q5fravpf>回収までの期間と出荷条件</h3><p data-astro-cid-q5fravpf>MLI の顧客は世界各地にいます。ドラム缶は出荷から工場に戻るまでに数か月、長いときには半年以上かかります。地政学的な情勢も出荷条件に影響します。今回のプロジェクトでは、一部の市場で化学品用ドラム缶を製造後4.25年以内のものに限るという条件を設けました。</p><h3 data-astro-cid-q5fravpf>容器の不足と余剰</h3><p data-astro-cid-q5fravpf>空のドラム缶が出荷に間に合わないと、MLI は受注に応じるために新品を購入する必要がありました。出荷量は週ごと、四半期ごとに変動します。需要が落ちた時期に以前のドラム缶が次々に戻ると、余った容器が倉庫にたまり、資金や保管スペースに加えて管理の手間もかかります。</p><h3 data-astro-cid-q5fravpf>MLI からの相談</h3><p data-astro-cid-q5fravpf>ドラム缶には GPS 端末を取り付けられず、倉庫には RFID リーダーもありません。既存の記録だけで、ドラム缶が今どこにあり、いつ工場に戻るのか、何本用意すればよいのかを推定できないか。これが大学院でサプライチェーンを学ぶ私たちへの相談でした。</p><h3 data-astro-cid-q5fravpf>私たちの取り組み</h3><p data-astro-cid-q5fravpf>倉庫の入出荷記録はすべて手入力で、Excel の書式もばらばらでした。私たちは記録を整理し、Möbius を開発しました。ダッシュボードで各容器の推定状況や返却予定日を確認し、容器が不足するリスクを試算できます。ローカル版では、主要顧客の通常と異なる注文を AI で分析することもできます。</p>
+  <h3 data-astro-cid-q5fravpf>回収までの期間と出荷条件</h3><p data-astro-cid-q5fravpf>MLI の顧客は世界各地にいます。ドラム缶は出荷から工場に戻るまでに数か月、長いときには半年以上かかります。地政学的な情勢も出荷条件に影響します。今回のプロジェクトでは、一部の市場で化学品用ドラム缶を製造後4.25年以内のものに限るという条件を設けました。</p><h3 data-astro-cid-q5fravpf>容器の不足と余剰</h3><p data-astro-cid-q5fravpf>空のドラム缶が出荷に間に合わないと、MLI は受注に応じるために新品を購入する必要がありました。出荷量は週ごと、四半期ごとに変動します。需要が落ちた時期に以前のドラム缶が次々に戻ると、余った容器が倉庫にたまり、資金や保管スペースに加えて管理の手間もかかります。</p><h3 data-astro-cid-q5fravpf>MLI からの相談</h3><p data-astro-cid-q5fravpf>ドラム缶には GPS 端末を取り付けられず、倉庫には RFID リーダーもありません。既存の記録だけで、ドラム缶が今どこにあり、いつ工場に戻るのか、何本用意すればよいのかを推定できないか。これが大学院でサプライチェーンを学ぶ私たちへの相談でした。</p><h3 data-astro-cid-q5fravpf>私たちの取り組み</h3><p data-astro-cid-q5fravpf>6枚の Excel シートを一つのデータセットにまとめました。Möbius V2 の概要、追跡、シナリオ分析、顧客分析は、すべて同じデータを参照します。欠損値は類似する顧客や製品の過去の分布からサンプリングして補い、各記録に出所を明記しています。</p>
   <h2 data-astro-cid-6b726csw>成果と学び</h2><p data-astro-cid-6b726csw>毎日100本を出荷する条件で、顧客がドラム缶を保有する期間が平均で1週間延びると、同じ出荷水準を維持するために必要な本数は推計で692本増えました。</p>
   <p data-astro-cid-q5fravpf>年間の99%以上の日に必要な本数を出荷できることを目標にしました。365日のうち、容器が不足してもよいのは最大3日です。顧客の平均保有期間が10日なら1,976本、17日なら2,668本が必要という結果になりました。いずれも各条件で5回ずつシミュレーションした結果の中央値です。</p><p data-astro-cid-q5fravpf>毎日100本を出荷し、返却が7日遅れると、平均で約700本が余分に顧客の手元に残ります。私なら、新品を発注する前に、どの顧客から何本を前倒しで回収できるか確認し、残る不足分をもとに購入本数を決めます。</p><h3 data-astro-cid-q5fravpf>大阪のエンジニアチームからの協業の打診</h3><p data-astro-cid-q5fravpf>Möbius のコードを GitHub で公開した後、大阪で9人のエンジニアを率いる方から直接メールが届きました。リポジトリを見てプロジェクトの構成を評価してくださり、長期的な協業の可能性について20〜30分ほど話したいとのお誘いでした。</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
@@ -176,22 +176,22 @@
   </figure>
   </div>
  </div>
-  <h3 data-astro-cid-q5fravpf>GPSがなくても、出荷記録から返却日を推定できるか</h3><p data-astro-cid-q5fravpf>倉庫の Excel には出荷日と本数が記録されていましたが、輸送中の容器を個別にスキャンした履歴はありませんでした。そこで Python と pandas で日付の形式を統一し、製品番号から輸送ルートを照合しました。該当する番号がなければ顧客名で検索します。</p><p data-astro-cid-q5fravpf>ルートごとに往路、顧客先での保有、復路の所要日数を設定しました。出荷からの経過日数に応じて各段階の本数を集計し、推定した状態を顧客ごとの容器のシリアル番号に割り当てます。これで未返却の本数を見積もり、実際の返却日は倉庫の入荷記録で確認します。</p><p data-astro-cid-q5fravpf>画面の MLI-3895 は、2月10日から148日間のサイクルで計算すると、7月8日に戻る見込みです。7月10日の出荷に間に合っても、すでに製造から5.1年が経過しています。製造後4.25年以内という条件の注文では、使える本数から除外します。</p><div data-astro-cid-q5fravpf>
+  <h3 data-astro-cid-q5fravpf>Möbius V2 で今日使える容器の本数を調べる</h3><p data-astro-cid-q5fravpf>2026年4月13日時点のモデルには、12,493本の容器があります。元の台帳にある2,345本に、シミュレーションで10,148本を加え、容器が一巡する様子を再現しました。実在庫の確定には棚卸しが必要です。</p><p data-astro-cid-q5fravpf>容器は往路の輸送、顧客先での保管、復路の輸送を経て工場に戻ります。追跡画面でシリアル番号を検索すると、各段階の推定日と再利用できる時期を確認できます。</p><p data-astro-cid-q5fravpf>全体の使用可能率は67.1%ですが、330ガロンの容器に絞ると195本のうち使えるのは65本です。規格指定の注文を受けたら、その規格の在庫と今後7日間の返却見込みを確認します。</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="シリアル番号から返却予定日を確認" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/mobius-v2-overview-en.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/mobius-v2-overview-en.webp" width="1136" height="813" alt="Möbius V2 の概要画面で容器の動き、週ごとの出荷数、規格別在庫を確認できます。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
-   <figcaption data-astro-cid-q5fravpf>MLI-3895 の返却予定日は7月8日。黄色の印はプロジェクトで設定した容器の年齢上限を超えたことを示します。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>モデル上の在庫は8,388本、社外にある容器は4,105本です。7日以内に返却予定の367本は後者に含まれます。</figcaption>
   </figure>
   </div>
- </div><h3 data-astro-cid-q5fravpf>モンテカルロ法で必要な最低本数を見積もる</h3><p data-astro-cid-q5fravpf>Python で各容器の状態を在庫、往路、顧客先、復路、洗浄・点検の5段階に分け、毎日更新します。往路と復路の所要日数はそれぞれ2〜5日から無作為に選び、顧客の保有日数は設定した平均値の周りで変動させます。返却後も洗浄と点検に1〜3日を要し、完了して初めて出荷可能な在庫に戻ります。</p><p data-astro-cid-q5fravpf>開始時はすべての容器が倉庫にあり、供給能力を過大に見積もりがちです。そこで最初の100日間は集計から外し、続く365日間で容器が不足した日数を数えました。必要本数の推定には二分探索を使い、毎回、候補範囲の中間の本数を試します。不足が年3日を超えたら本数を増やし、目標を満たせば減らして、必要な最低本数に近づけます。</p><h3 data-astro-cid-q5fravpf>不足の原因は大口注文か、回収の遅れか</h3><p data-astro-cid-q5fravpf>同じ100本の注文でも、ある顧客には通常の発注量で、別の顧客には異例の量かもしれません。そこで顧客と製品の組み合わせごとに、各注文量が平均を何標準偏差上回るかを計算し、Zスコアが2を超える注文に印を付けました。</p><p data-astro-cid-q5fravpf>ローカル版では、選択した顧客の注文履歴、異常値の記録、回収までの日数を AI で照合できます。まずは容器不足の直前に大口注文が集中していないかを調べます。出荷量が安定していても回収に時間がかかっていれば、顧客に空き容器の引き取り日を確認します。</p><div data-astro-cid-q5fravpf>
+ </div><h3 data-astro-cid-q5fravpf>卒業研究でモンテカルロ法を使って必要本数を見積もった方法</h3><p data-astro-cid-q5fravpf>Python で各容器の状態を在庫、往路、顧客先、復路、洗浄・点検の5段階に分け、毎日更新します。往路と復路の所要日数はそれぞれ2〜5日から無作為に選び、顧客の保有日数は設定した平均値の周りで変動させます。返却後も洗浄と点検に1〜3日を要し、完了して初めて出荷可能な在庫に戻ります。</p><p data-astro-cid-q5fravpf>開始時はすべての容器が倉庫にあり、供給能力を過大に見積もりがちです。そこで最初の100日間は集計から外し、続く365日間で容器が不足した日数を数えました。必要本数の推定には二分探索を使い、毎回、候補範囲の中間の本数を試します。不足が年3日を超えたら本数を増やし、目標を満たせば減らして、必要な最低本数に近づけます。</p><h3 data-astro-cid-q5fravpf>どの顧客が出荷量を押し上げたのか</h3><p data-astro-cid-q5fravpf>顧客分析で1000Lの容器を選び、左側のランキングで首位の Customer Au をクリックします。半年間の出荷量に占める割合は18.6%です。右側のグラフを見ると、1月の512本から2月の320本に減ったことがわかります。</p><p data-astro-cid-q5fravpf>シナリオ分析では、需要の増加と輸送日数の延長を別々に試し、どちらが容器不足につながりやすいかを比較できます。試算を行っても履歴は変わりません。ローカル版では、AI アシスタントが4画面の分析結果を読み解く手助けをします。</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="需要増や輸送の遅れをシミュレーション" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/mobius-v2-customers-en.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/mobius-v2-customers-en.webp" width="1174" height="697" alt="Customer Au への半年間の出荷数は1,881本で、1000L容器全体の18.6%を占めます。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
-   <figcaption data-astro-cid-q5fravpf>上段は累計出荷量と指数加重移動平均（EWMA）による傾向、下段は製品別の日次出荷量です。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>顧客を選ぶと、月別の出荷量と構成比が切り替わります。シミュレーションで補ったデータを含みます。</figcaption>
   </figure>
   </div>
  </div><h3 data-astro-cid-q5fravpf>オンライン会議からビジネススクールでの成果発表まで</h3><div data-astro-cid-q5fravpf>

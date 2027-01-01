@@ -47,7 +47,7 @@
   <article class="apex-project-layout">
    <div class="project-cover apex-tilt-photo">
     <img src="/portfolio-assets/media/mobius-cover-40a04d7431dc.png" fetchpriority="high" decoding="async" alt="" style="object-fit:contain;background:#000">
-    <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="查看專案 · Moses Lake Capstone 專案" data-astro-cid-hieazwhm>
+    <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/?lang=zh-Hant&amp;view=orbit" target="_blank" rel="noopener noreferrer" aria-label="查看專案 · Moses Lake Capstone 專案" data-astro-cid-hieazwhm>
   <span class="launch-hint" aria-hidden="true" data-astro-cid-hieazwhm><span data-astro-cid-hieazwhm>可以點我看看</span></span>
  </a>
    </div>
@@ -62,7 +62,7 @@
    <p>這是我在亞利桑那州立大學（ASU）攻讀供應鏈管理碩士時，和團隊一起為 Moses Lake Industries（MLI）做的畢業專題。</p>
    
   </div>
-  <div class="apex-article-body apex-about-details"><h3 data-astro-cid-q5fravpf>周轉與出貨限制</h3><p data-astro-cid-q5fravpf>MLI 的客戶遍布全球，桶子從出貨到回廠，短則幾個月，長則超過半年。地緣政治也會影響出貨條件。依專案設定，部分市場只接受桶齡不超過 4.25 年的化學桶。</p><h3 data-astro-cid-q5fravpf>缺桶與閒置</h3><p data-astro-cid-q5fravpf>空桶來不及回廠時，MLI 得買新桶才能接下訂單。但出貨量每週、每季都在變。需求一降，舊桶又陸續回來，大批桶子就閒置在倉庫，占用資金和空間，還得派人管理。</p><h3 data-astro-cid-q5fravpf>MLI 的需求</h3><p data-astro-cid-q5fravpf>桶子無法加裝 GPS，倉庫也沒有 RFID 讀取設備。MLI 問我們這群供應鏈研究生，能不能只靠現有紀錄，推估桶子在哪裡、何時回廠，以及該備多少桶？</p><h3 data-astro-cid-q5fravpf>我們的做法</h3><p data-astro-cid-q5fravpf>倉庫的進出貨紀錄全靠人工填寫，Excel 格式也不一致。我們整理這些紀錄，開發出 Möbius。透過互動儀表板，團隊能查看桶子的推估流向、查詢預計回廠日，並模擬缺桶風險。本機版還能用 AI 協助分析重點客戶的異常訂單。</p></div>
+  <div class="apex-article-body apex-about-details"><h3 data-astro-cid-q5fravpf>周轉與出貨限制</h3><p data-astro-cid-q5fravpf>MLI 的客戶遍布全球，桶子從出貨到回廠，短則幾個月，長則超過半年。地緣政治也會影響出貨條件。依專案設定，部分市場只接受桶齡不超過 4.25 年的化學桶。</p><h3 data-astro-cid-q5fravpf>缺桶與閒置</h3><p data-astro-cid-q5fravpf>空桶來不及回廠時，MLI 得買新桶才能接下訂單。但出貨量每週、每季都在變。需求一降，舊桶又陸續回來，大批桶子就閒置在倉庫，占用資金和空間，還得派人管理。</p><h3 data-astro-cid-q5fravpf>MLI 的需求</h3><p data-astro-cid-q5fravpf>桶子無法加裝 GPS，倉庫也沒有 RFID 讀取設備。MLI 問我們這群供應鏈研究生，能不能只靠現有紀錄，推估桶子在哪裡、何時回廠，以及該備多少桶？</p><h3 data-astro-cid-q5fravpf>我們的做法</h3><p data-astro-cid-q5fravpf>我們把六張 Excel 工作表整理成一份共用資料集。Möbius V2 的總覽、追蹤、情境和客戶分析都從這裡讀取資料。缺漏的紀錄會依相近客戶與產品的歷史分布抽樣補足，並標示來源。</p></div>
  </section>
  <section class="reading-section">
   <h2>成果與收穫</h2>
@@ -83,22 +83,22 @@
   <div class="folded-preview">
  <div class="apex-reveal is-folded">
   
-   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>沒有 GPS，怎麼從出貨紀錄推估回廠日？</h3><p data-astro-cid-q5fravpf>倉庫的 Excel 記了哪天出了幾桶，卻沒有每個桶沿途的掃描紀錄。我們用 Python 和 pandas 統一日期格式，依成品料號比對運輸路線。找不到對應料號時，就改用客戶名稱查找。</p><p data-astro-cid-q5fravpf>每條路線都有去程、客戶留桶和回程三段時間。程式依出貨至今的天數，把各批出貨量分到這三個階段，再將推估狀態分配給該客戶名下的容器序號。這樣就能估算還有多少桶在外，實際回廠日仍以倉庫收貨紀錄為準。</p><p data-astro-cid-q5fravpf>以畫面上的 MLI-3895 為例，從 2 月 10 日起算，走完 148 天的周轉週期，預計 7 月 8 日回廠。即使趕得上 7 月 10 日出貨，這個桶的桶齡已有 5.1 年。若訂單的上限是 4.25 年，備貨時就得把它扣掉。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+   <div class="apex-article-body" id="article-content" inert><h3 data-astro-cid-q5fravpf>Möbius V2 如何估計今天有多少桶可用？</h3><p data-astro-cid-q5fravpf>打開 2026 年 4 月 13 日的總覽，模型裡有 12,493 桶。其中 2,345 桶來自原始台帳，另外 10,148 桶由模擬補足。這組數字用來展示容器如何周轉，實際庫存仍需現場盤點。</p><p data-astro-cid-q5fravpf>從出貨到回廠，每個桶都會經過去程運輸、客戶持有和回程運輸。追蹤頁可以按序號查看這三段的推估日期，了解一個桶何時可能再投入使用。</p><p data-astro-cid-q5fravpf>整體有 67.1% 的桶可用，單看 330GAL，卻只有 195 桶中的 65 桶可用。接到指定規格的訂單時，我會先查這一列，再看未來七天有幾桶預計回廠。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="依序號查看預計歸還日" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+    <img src="/assets/responsive/mobius-v2-overview-zh.webp" width="1136" height="794" alt="Möbius V2 總覽列出三種規格的庫存、容器流向與每週出貨量。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
-   <figcaption data-astro-cid-q5fravpf>MLI-3895 預計 7 月 8 日回廠，黃色標記表示桶齡已超過專案設定的門檻。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>總覽估計有 8,388 桶在庫、4,105 桶在外流通。預計七天內回廠的 367 桶已計入在外流通。</figcaption>
   </figure>
   </div>
- </div><h3 data-astro-cid-q5fravpf>用蒙地卡羅模擬估算最低備桶量</h3><p data-astro-cid-q5fravpf>我們用 Python 把每個桶的周轉過程拆成五個階段，從在庫、送往客戶、客戶留用，到運回工廠和清洗檢查。模型每天更新一次狀態，去程和回程各隨機抽取 2 到 5 天，客戶留桶天數則在設定的平均值附近變動。回廠後還要花 1 到 3 天清洗檢查，才能重新計入可用庫存。</p><p data-astro-cid-q5fravpf>模擬剛開始時，所有桶都在倉庫，直接計算會高估可用量。我們先讓模型跑 100 天，再統計接下來 365 天有幾天庫存不足。接著用二分搜尋，每輪取備桶量上下限的中間值來測試。全年缺桶超過 3 天，下一輪就往上調。達標就往下試，逐步逼近所需的最低桶數。</p><h3 data-astro-cid-q5fravpf>缺桶是因為大單，還是回收變慢？</h3><p data-astro-cid-q5fravpf>同樣是訂 100 桶，對經常大批採購的客戶可能很平常，對小量訂貨的客戶卻可能是異常。我們按客戶和產品分組，算出每筆訂單的數量比平均值高出幾個標準差（Z 分數）。當 Z &gt; 2，系統就標記這筆訂單。</p><p data-astro-cid-q5fravpf>在本機版選定客戶後，系統會把該客戶的訂單歷史、異常紀錄和周轉天數交給 AI 比對。我可以先核對大單是否集中在缺桶前幾天。若出貨量平穩，回收時間卻拉長，就優先和客戶確認取回空桶的日期。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
+ </div><h3 data-astro-cid-q5fravpf>原始專題如何用蒙地卡羅模擬估算備桶量？</h3><p data-astro-cid-q5fravpf>我們用 Python 把每個桶的周轉過程拆成五個階段，從在庫、送往客戶、客戶留用，到運回工廠和清洗檢查。模型每天更新一次狀態，去程和回程各隨機抽取 2 到 5 天，客戶留桶天數則在設定的平均值附近變動。回廠後還要花 1 到 3 天清洗檢查，才能重新計入可用庫存。</p><p data-astro-cid-q5fravpf>模擬剛開始時，所有桶都在倉庫，直接計算會高估可用量。我們先讓模型跑 100 天，再統計接下來 365 天有幾天庫存不足。接著用二分搜尋，每輪取備桶量上下限的中間值來測試。全年缺桶超過 3 天，下一輪就往上調。達標就往下試，逐步逼近所需的最低桶數。</p><h3 data-astro-cid-q5fravpf>是哪個客戶帶動出貨量？</h3><p data-astro-cid-q5fravpf>在客戶分析頁選擇 1000L 周轉桶，再點左邊排行第一的 Customer Au，右邊就能看到這六個月的出貨量。這位客戶占同規格出貨量的 18.6%，其中 1 月出貨 512 桶，2 月降到 320 桶。</p><p data-astro-cid-q5fravpf>接著可以到情境頁，分別調高需求和延長運輸時間，比較哪個變動更容易造成缺桶。試算不會改寫歷史資料。本機版另有 AI 助理，可協助解讀四個頁面的結果。</p><div class="apex-article-gallery" data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
    <button type="button" class="apex-figure-photo" aria-haspopup="dialog" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="模擬需求增加或運輸延誤" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+    <img src="/assets/responsive/mobius-v2-customers-zh.webp" width="1174" height="697" alt="客戶分析頁顯示 Customer Au 在六個月內出貨 1,881 桶，占 1000L 出貨量的 18.6%。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </button>
-   <figcaption data-astro-cid-q5fravpf>上方以指數加權移動平均（EWMA）呈現出貨趨勢，下方按產品列出每日出貨量。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>點選客戶排行，右側同步顯示該客戶的月出貨量與占比。圖中包含模擬資料。</figcaption>
   </figure>
   </div>
  </div><h3 data-astro-cid-q5fravpf>從線上會議到商學院成果展</h3><div class="apex-article-gallery" data-astro-cid-q5fravpf>
@@ -158,13 +158,13 @@
  <h1 data-astro-cid-6b726csw>Moses Lake Capstone 專案</h1><p class="sub" data-astro-cid-6b726csw>AI數位孿生畢業專題帶來的海外合作機會</p>
  <div class="lead" data-astro-cid-6b726csw>
   <img style="object-fit:contain" src="/portfolio-assets/media/mobius-cover-40a04d7431dc.png" alt="" fetchpriority="high" data-astro-cid-6b726csw>
-  <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="查看專案 · Moses Lake Capstone 專案" data-astro-cid-hieazwhm>
+  <a class="project-launch" href="https://mobius-capstone-aim3nxv8wdviukvqvw32st.streamlit.app/?lang=zh-Hant&amp;view=orbit" target="_blank" rel="noopener noreferrer" aria-label="查看專案 · Moses Lake Capstone 專案" data-astro-cid-hieazwhm>
   <span class="launch-hint" aria-hidden="true" data-astro-cid-hieazwhm><span data-astro-cid-hieazwhm>可以點我看看</span></span>
  </a>
  </div>
  <div class="reading" data-astro-cid-6b726csw>
   <h2 data-astro-cid-6b726csw>專案介紹</h2><p data-astro-cid-6b726csw>這是我在亞利桑那州立大學（ASU）攻讀供應鏈管理碩士時，和團隊一起為 Moses Lake Industries（MLI）做的畢業專題。</p>
-  <h3 data-astro-cid-q5fravpf>周轉與出貨限制</h3><p data-astro-cid-q5fravpf>MLI 的客戶遍布全球，桶子從出貨到回廠，短則幾個月，長則超過半年。地緣政治也會影響出貨條件。依專案設定，部分市場只接受桶齡不超過 4.25 年的化學桶。</p><h3 data-astro-cid-q5fravpf>缺桶與閒置</h3><p data-astro-cid-q5fravpf>空桶來不及回廠時，MLI 得買新桶才能接下訂單。但出貨量每週、每季都在變。需求一降，舊桶又陸續回來，大批桶子就閒置在倉庫，占用資金和空間，還得派人管理。</p><h3 data-astro-cid-q5fravpf>MLI 的需求</h3><p data-astro-cid-q5fravpf>桶子無法加裝 GPS，倉庫也沒有 RFID 讀取設備。MLI 問我們這群供應鏈研究生，能不能只靠現有紀錄，推估桶子在哪裡、何時回廠，以及該備多少桶？</p><h3 data-astro-cid-q5fravpf>我們的做法</h3><p data-astro-cid-q5fravpf>倉庫的進出貨紀錄全靠人工填寫，Excel 格式也不一致。我們整理這些紀錄，開發出 Möbius。透過互動儀表板，團隊能查看桶子的推估流向、查詢預計回廠日，並模擬缺桶風險。本機版還能用 AI 協助分析重點客戶的異常訂單。</p>
+  <h3 data-astro-cid-q5fravpf>周轉與出貨限制</h3><p data-astro-cid-q5fravpf>MLI 的客戶遍布全球，桶子從出貨到回廠，短則幾個月，長則超過半年。地緣政治也會影響出貨條件。依專案設定，部分市場只接受桶齡不超過 4.25 年的化學桶。</p><h3 data-astro-cid-q5fravpf>缺桶與閒置</h3><p data-astro-cid-q5fravpf>空桶來不及回廠時，MLI 得買新桶才能接下訂單。但出貨量每週、每季都在變。需求一降，舊桶又陸續回來，大批桶子就閒置在倉庫，占用資金和空間，還得派人管理。</p><h3 data-astro-cid-q5fravpf>MLI 的需求</h3><p data-astro-cid-q5fravpf>桶子無法加裝 GPS，倉庫也沒有 RFID 讀取設備。MLI 問我們這群供應鏈研究生，能不能只靠現有紀錄，推估桶子在哪裡、何時回廠，以及該備多少桶？</p><h3 data-astro-cid-q5fravpf>我們的做法</h3><p data-astro-cid-q5fravpf>我們把六張 Excel 工作表整理成一份共用資料集。Möbius V2 的總覽、追蹤、情境和客戶分析都從這裡讀取資料。缺漏的紀錄會依相近客戶與產品的歷史分布抽樣補足，並標示來源。</p>
   <h2 data-astro-cid-6b726csw>成果與收穫</h2><p data-astro-cid-6b726csw>每天出貨 100 桶的情境下，客戶平均多留一週，模型估計就得多備 692 個桶，才能維持相同的出貨水準。</p>
   <p data-astro-cid-q5fravpf>我們設定的目標是全年至少 99% 的日子能足量出貨，換算成 365 天，最多容許 3 天缺桶。客戶平均留桶 10 天時，估計需要 1,976 個桶。延長到 17 天，就需要 2,668 個。兩組數字各取五次模擬的中位數。</p><p data-astro-cid-q5fravpf>為什麼只差一週，影響這麼大？每天送出 100 個桶，回收慢了 7 天，平均就會多約 700 個桶留在客戶端。遇到這種情況，我會先確認哪些客戶能提前還桶，再看剩下的缺口有多大，決定要買多少新桶。</p><h3 data-astro-cid-q5fravpf>日本大阪工程團隊的合作邀約</h3><p data-astro-cid-q5fravpf>我把 Möbius 的程式碼公開在 GitHub 後，日本大阪一支九人工程團隊的負責人主動來信。他看過程式庫，特別肯定我們規劃專案架構的方式，並邀我通話 20 到 30 分鐘，討論長期合作的可能性。</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
@@ -176,22 +176,22 @@
   </figure>
   </div>
  </div>
-  <h3 data-astro-cid-q5fravpf>沒有 GPS，怎麼從出貨紀錄推估回廠日？</h3><p data-astro-cid-q5fravpf>倉庫的 Excel 記了哪天出了幾桶，卻沒有每個桶沿途的掃描紀錄。我們用 Python 和 pandas 統一日期格式，依成品料號比對運輸路線。找不到對應料號時，就改用客戶名稱查找。</p><p data-astro-cid-q5fravpf>每條路線都有去程、客戶留桶和回程三段時間。程式依出貨至今的天數，把各批出貨量分到這三個階段，再將推估狀態分配給該客戶名下的容器序號。這樣就能估算還有多少桶在外，實際回廠日仍以倉庫收貨紀錄為準。</p><p data-astro-cid-q5fravpf>以畫面上的 MLI-3895 為例，從 2 月 10 日起算，走完 148 天的周轉週期，預計 7 月 8 日回廠。即使趕得上 7 月 10 日出貨，這個桶的桶齡已有 5.1 年。若訂單的上限是 4.25 年，備貨時就得把它扣掉。</p><div data-astro-cid-q5fravpf>
+  <h3 data-astro-cid-q5fravpf>Möbius V2 如何估計今天有多少桶可用？</h3><p data-astro-cid-q5fravpf>打開 2026 年 4 月 13 日的總覽，模型裡有 12,493 桶。其中 2,345 桶來自原始台帳，另外 10,148 桶由模擬補足。這組數字用來展示容器如何周轉，實際庫存仍需現場盤點。</p><p data-astro-cid-q5fravpf>從出貨到回廠，每個桶都會經過去程運輸、客戶持有和回程運輸。追蹤頁可以按序號查看這三段的推估日期，了解一個桶何時可能再投入使用。</p><p data-astro-cid-q5fravpf>整體有 67.1% 的桶可用，單看 330GAL，卻只有 195 桶中的 65 桶可用。接到指定規格的訂單時，我會先查這一列，再看未來七天有幾桶預計回廠。</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-serial-detail-1d88c7d0ee28-840.webp" width="840" height="419" alt="依序號查看預計歸還日" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/mobius-v2-overview-zh.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/mobius-v2-overview-zh.webp" width="1136" height="794" alt="Möbius V2 總覽列出三種規格的庫存、容器流向與每週出貨量。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
-   <figcaption data-astro-cid-q5fravpf>MLI-3895 預計 7 月 8 日回廠，黃色標記表示桶齡已超過專案設定的門檻。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>總覽估計有 8,388 桶在庫、4,105 桶在外流通。預計七天內回廠的 367 桶已計入在外流通。</figcaption>
   </figure>
   </div>
- </div><h3 data-astro-cid-q5fravpf>用蒙地卡羅模擬估算最低備桶量</h3><p data-astro-cid-q5fravpf>我們用 Python 把每個桶的周轉過程拆成五個階段，從在庫、送往客戶、客戶留用，到運回工廠和清洗檢查。模型每天更新一次狀態，去程和回程各隨機抽取 2 到 5 天，客戶留桶天數則在設定的平均值附近變動。回廠後還要花 1 到 3 天清洗檢查，才能重新計入可用庫存。</p><p data-astro-cid-q5fravpf>模擬剛開始時，所有桶都在倉庫，直接計算會高估可用量。我們先讓模型跑 100 天，再統計接下來 365 天有幾天庫存不足。接著用二分搜尋，每輪取備桶量上下限的中間值來測試。全年缺桶超過 3 天，下一輪就往上調。達標就往下試，逐步逼近所需的最低桶數。</p><h3 data-astro-cid-q5fravpf>缺桶是因為大單，還是回收變慢？</h3><p data-astro-cid-q5fravpf>同樣是訂 100 桶，對經常大批採購的客戶可能很平常，對小量訂貨的客戶卻可能是異常。我們按客戶和產品分組，算出每筆訂單的數量比平均值高出幾個標準差（Z 分數）。當 Z &gt; 2，系統就標記這筆訂單。</p><p data-astro-cid-q5fravpf>在本機版選定客戶後，系統會把該客戶的訂單歷史、異常紀錄和周轉天數交給 AI 比對。我可以先核對大單是否集中在缺桶前幾天。若出貨量平穩，回收時間卻拉長，就優先和客戶確認取回空桶的日期。</p><div data-astro-cid-q5fravpf>
+ </div><h3 data-astro-cid-q5fravpf>原始專題如何用蒙地卡羅模擬估算備桶量？</h3><p data-astro-cid-q5fravpf>我們用 Python 把每個桶的周轉過程拆成五個階段，從在庫、送往客戶、客戶留用，到運回工廠和清洗檢查。模型每天更新一次狀態，去程和回程各隨機抽取 2 到 5 天，客戶留桶天數則在設定的平均值附近變動。回廠後還要花 1 到 3 天清洗檢查，才能重新計入可用庫存。</p><p data-astro-cid-q5fravpf>模擬剛開始時，所有桶都在倉庫，直接計算會高估可用量。我們先讓模型跑 100 天，再統計接下來 365 天有幾天庫存不足。接著用二分搜尋，每輪取備桶量上下限的中間值來測試。全年缺桶超過 3 天，下一輪就往上調。達標就往下試，逐步逼近所需的最低桶數。</p><h3 data-astro-cid-q5fravpf>是哪個客戶帶動出貨量？</h3><p data-astro-cid-q5fravpf>在客戶分析頁選擇 1000L 周轉桶，再點左邊排行第一的 Customer Au，右邊就能看到這六個月的出貨量。這位客戶占同規格出貨量的 18.6%，其中 1 月出貨 512 桶，2 月降到 320 桶。</p><p data-astro-cid-q5fravpf>接著可以到情境頁，分別調高需求和延長運輸時間，比較哪個變動更容易造成缺桶。試算不會改寫歷史資料。本機版另有 AI 助理，可協助解讀四個頁面的結果。</p><div data-astro-cid-q5fravpf>
   <div class="photo-row" data-astro-cid-q5fravpf>
   <figure data-astro-cid-q5fravpf>
-   <a href="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
-    <img src="/assets/responsive/moses-lake-what-if-overview-d891eb198072-843.webp" width="843" height="575" alt="模擬需求增加或運輸延誤" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
+   <a href="/assets/responsive/mobius-v2-customers-zh.webp" data-gallery="article" data-astro-cid-q5fravpf="true">
+    <img src="/assets/responsive/mobius-v2-customers-zh.webp" width="1174" height="697" alt="客戶分析頁顯示 Customer Au 在六個月內出貨 1,881 桶，占 1000L 出貨量的 18.6%。" loading="lazy" decoding="async" data-astro-cid-q5fravpf>
    </a>
-   <figcaption data-astro-cid-q5fravpf>上方以指數加權移動平均（EWMA）呈現出貨趨勢，下方按產品列出每日出貨量。</figcaption>
+   <figcaption data-astro-cid-q5fravpf>點選客戶排行，右側同步顯示該客戶的月出貨量與占比。圖中包含模擬資料。</figcaption>
   </figure>
   </div>
  </div><h3 data-astro-cid-q5fravpf>從線上會議到商學院成果展</h3><div data-astro-cid-q5fravpf>
