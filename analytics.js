@@ -16,6 +16,7 @@
   window.gtag('config', 'G-DEMTM27END', {
     page_title: pageTitle,
     content_group: group,
+    ...(!isMap && portfolio ? {content_language: portfolio.locale} : {}),
     // Keep the map's deep link, query string and referrer out of page metadata.
     ...(isMap ? {page_location:'https://jarvislintggc-byte.github.io/tools/phoenix-map/', page_referrer:''} : {}),
     allow_google_signals: false,
@@ -48,6 +49,41 @@
     });
   }
 
+  // A journey is limited to one tab and ends after 30 minutes without a tracked
+  // interaction. No personal data, URL, persistent identifier or click history.
+  const journeyKey = 'portfolio.journey.v1';
+  let memory = {};
+  function journey(action) {
+    const now = Date.now();
+    let data = memory;
+    try { data = JSON.parse(sessionStorage.getItem(journeyKey)) || data; } catch {}
+    if (!Number.isFinite(data.at) || now < data.at || now - data.at >= 1800000) data = {};
+    const id = portfolio?.activeId;
+    const current = id && Object.hasOwn(articles, id) ? id : null;
+    const previous = data.last;
+    if (current) data.last = current;
+    const project = data.last && Object.hasOwn(articles, data.last) ? data.last : null;
+    const info = project ? {content_id:project, content_name:articles[project].title} : {content_id:'home', content_name:title};
+    if (current && previous && previous !== current && !data.explored) {
+      data.explored = true;
+      window.gtag('event','project_explorer',info);
+    }
+    if (action) {
+      window.gtag('event',action,{...info, placement:current ? '文章' : '首頁'});
+      if (project && !data.intent) {
+        data.intent = true;
+        window.gtag('event','portfolio_high_intent',info);
+      }
+    }
+    data.at = now;
+    memory = data;
+    try { sessionStorage.setItem(journeyKey, JSON.stringify(data)); } catch {}
+  }
+  if (portfolio && !isMap) {
+    journey();
+    window.addEventListener('pageshow', e => { if (e.persisted) journey(); });
+  }
+
   // Use readable names for new actions. A click is not proof of a completed download or message.
   const clicked = link => {
     const id = link.dataset.apexArticle;
@@ -67,7 +103,7 @@
       mapEvent('source_click');
     } else if (link.matches('#resume-options a[download]')) {
       const cv = {en:'CV_English','zh-Hant':'CV_中文',ja:'CV_日本語'}[link.lang];
-      if (cv) send(cv);
+      if (cv) journey(cv);
     } else if (link.matches('#apex-dock-language a[hreflang]')) {
       if (link.hreflang !== document.documentElement.lang) send('切換語言');
     } else if (link.matches('a[data-apex-article]')) {
@@ -76,9 +112,9 @@
       send('點選鳳凰城地圖');
     } else if (link.matches('.project-launch')) {
       send('點選作品外部連結');
-    } else if (link.protocol === 'mailto:') send('點選電子郵件');
-    else if (link.protocol === 'tel:') send('點選電話');
-    else if (/(^|\.)linkedin\.com$/i.test(link.hostname)) send('點選LinkedIn');
+    } else if (link.protocol === 'mailto:') journey('點選電子郵件');
+    else if (link.protocol === 'tel:') journey('點選電話');
+    else if (/(^|\.)linkedin\.com$/i.test(link.hostname)) journey('點選LinkedIn');
   }
   document.addEventListener('click',handleClick,true);
   document.addEventListener('auxclick',event=>{if(event.button===1)handleClick(event)},true);
@@ -92,6 +128,14 @@
   const emit = (name, params) => window.gtag('event', name, params);
   let article, photo, pageKey, frame, lastInput = performance.now();
   const clock = () => performance.now();
+  function checkReading(item, now) {
+    if (item.kind !== 'article' || item.deep || item.depth < 75) return;
+    const running = item.start == null ? 0 : Math.max(0, Math.min(now,lastInput+60000)-item.start);
+    if (item.reported + item.ms + running >= 30000) {
+      item.deep = true;
+      emit('article_deep_read', item.data);
+    }
+  }
 
   function pause(item, now) {
     if (!item || item.start == null) return;
@@ -101,10 +145,12 @@
   function flush(item) {
     if (!item) return;
     pause(item, clock());
+    checkReading(item, clock());
     const seconds = Math.floor(item.ms / 1000);
     if (seconds) {
       emit(item.kind + '_time', {...item.data, active_seconds: seconds});
       item.ms -= seconds * 1000;
+      if (item.kind === 'article') item.reported += seconds * 1000;
     }
   }
   function tick(item, visible, now) {
@@ -137,7 +183,7 @@
       flush(article);
       article = null;
       if (open) {
-        article = {key, data, kind:'article', ms:0, depth:0};
+        article = {key, data, kind:'article', ms:0, reported:0, depth:0};
         emit('article_open', data);
       }
     }
@@ -160,7 +206,7 @@
     const bottom = story ? Math.min(innerHeight, story.getBoundingClientRect().bottom) : innerHeight;
     const visible = !viewer && rect && rect.top < bottom && rect.bottom > Math.max(0,story?.getBoundingClientRect().top || 0);
     tick(article, visible, now);
-    if (article && visible) {
+    if (article && visible && !viewer) {
       let percent = (bottom - rect.top + 1) * 100 / rect.height;
       if (story) {
         // Each chapter is one part of the story, even when its text fits without scrolling.
@@ -175,6 +221,7 @@
           emit('article_depth_' + level, {...article.data, reading_percent:level});
         }
       }
+      checkReading(article, now);
     }
   }
   function schedule() {

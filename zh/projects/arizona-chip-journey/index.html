@@ -6,4 +6,8 @@
  const requested=query.get('article')
  const article=requested==='ecosystem-study'?'industry-learning':requested==='arizona-chip-journey'?'taiwan-chip-journey':requested
  if(["taiwan-chip-journey","arizona-innovation-map","verdeclean-tsmc-rfp-translation","industry-learning","moses-lake-capstone","yuki-personal-pc-studio","alt","mrs-angel","taiwan-devil-chicken","crispy-chicken-tomato-kokushikan","yan-jian-yu-cha","part-time-experiences","arizona-networking-memoir","milk-tea-supply-chain","black-smith-case-study","on-running","cosic-inventory-control","fleet-carbon-profitability","pelican-stores","tony-chocolonely"].includes(article)) target=target.split('/projects/')[0]+'/projects/'+article+'/'
- location.replace(target)</script><a href="/zh/projects/taiwan-chip-journey/">Jarvis Lin ↗</a>
+ const url=new URL(target,location.origin)
+ for(const [key,value] of query){
+   if(/^utm_(source|medium|campaign|content|term|id|source_platform|creative_format|marketing_tactic)$/.test(key))url.searchParams.set(key,value)
+ }
+ location.replace(url.pathname+url.search+url.hash)</script><a href="/zh/projects/taiwan-chip-journey/">Jarvis Lin ↗</a>

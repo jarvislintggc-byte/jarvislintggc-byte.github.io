@@ -16,7 +16,13 @@
  <script>
    const oldLanguage=new URLSearchParams(location.search).get('lang')
    const alt=[...document.querySelectorAll('link[hreflang]')].find(l=>l.hreflang===oldLanguage)
-   if(alt&&alt.hreflang!==document.documentElement.lang)location.replace(new URL(alt.href).pathname+location.hash)
+   if(alt&&alt.hreflang!==document.documentElement.lang){
+     const target=new URL(alt.href)
+     for(const [key,value] of new URLSearchParams(location.search)){
+       if(/^utm_(source|medium|campaign|content|term|id|source_platform|creative_format|marketing_tactic)$/.test(key))target.searchParams.set(key,value)
+     }
+     location.replace(target.pathname+target.search+location.hash)
+   }
  </script>
  <script defer src="/analytics.js"></script>
  <noscript>
