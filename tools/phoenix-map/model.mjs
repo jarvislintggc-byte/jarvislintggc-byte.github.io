@@ -17,13 +17,19 @@ export function validPosition(lat,lng) {
 }
 const searchable=value=>String(value||'').normalize('NFKC').toLowerCase().trim();
 const texts=value=>value&&typeof value==='object'?Object.values(value):[value];
+export const fabListLabels={zh:'廠務供應鏈',en:'Fab services suppliers',ja:'半導体工場設備の供給企業'};
+// The list title is a shortcut, not evidence of a contract with a particular fab.
+const fabQueries=new Set([...texts(fabListLabels),'美國廠務供應鏈','台積電美國廠務供應鏈'].map(searchable));
+export const isFabListQuery=query=>fabQueries.has(searchable(query));
 export function searchText(row){
   const events=(row.events||[]).filter(e=>e.evidence!=='unverified').flatMap(({date,zh,en,ja})=>[date==='listing'?'':date,zh,en,ja]);
   const facilities=(row.facilities||[]).flatMap(f=>texts(f.name));
   const phases=(row.campus?.phases.rows||[]).flatMap(p=>[...texts(p.label),...texts(p.value)]);
+  const supplier=row.fabSupplier;
+  const issuer=supplier?[supplier.stockCode,supplier.usCompany,supplier.established,...texts(fabListLabels)]:[];
   return searchable([row.id,...texts(row.name),row.city,row.district,row.region,...texts(row.address),
     ...texts(row.description),row.aliases,originsFor(row).includes('jp')?'日商 日系 日本企業 日本半導體 Japanese Japan':'',
-    ...facilities,...phases,...events].join(' '));
+    ...issuer,...facilities,...phases,...events].join(' '));
 }
 export function isCasaQuery(query){
   return ['casa grande','卡薩格蘭德'].includes(searchable(query));
@@ -86,12 +92,14 @@ export function getFilterOptions(records,filters={}){
 export function filterRecords(rows,filters={},index,order){
   const {query='',layer='all',nearCampus=false}=filters;
   const q=searchable(query);
+  const suppliersOnly=isFabListQuery(q);
   const cityOnly=isCasaQuery(q);
   // Match short company codes as words, not prefixes of names like Tokyo.
   const code = ['tok','tel','jx'].includes(q) ? new RegExp('\\b'+q+'\\b','i') : null;
   const fab = /^fab\s*(\d{1,4})$/.exec(q);
   const fabName = fab ? new RegExp('\\bfab\\s*'+fab[1]+'(?!\\d)','i') : null;
   function matches(row){
+    if(suppliersOnly)return !!row.fabSupplier;
     if(cityOnly)return row.city==='Casa Grande';
     if(!q)return true;
     const terms=index?.get(row)??searchText(row);

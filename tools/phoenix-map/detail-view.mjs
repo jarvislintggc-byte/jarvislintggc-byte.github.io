@@ -2,11 +2,11 @@ import {renderPhotos} from './photos.mjs?v=cards-5';
 import {renderHistory} from './history.mjs?v=history-1';
 import {renderCampus} from './campus.mjs?v=card-1';
 import {t,local} from './language.mjs?v=sort-1';
-import {byId,companies,projects,coLocated} from './catalog.mjs?v=supply-1';
+import {byId,companies,projects,coLocated} from './catalog.mjs?v=fab-1';
 import {groups,statuses,stagesFor} from './status.mjs?v=explorer-1';
-import {segmentLabel,hasPin} from './model.mjs?v=sort-1';
+import {segmentLabel,hasPin} from './model.mjs?v=fab-1';
 import {renderRelatedSites} from './insights.mjs?v=cards-2';
-import {$,node,locationLabel,stageLabel,origins,districts,reveal} from './view-utils.mjs?v=sort-1';
+import {$,node,locationLabel,stageLabel,origins,districts,reveal} from './view-utils.mjs?v=fab-1';
 
 function renderHeading(root,row,company){
   const heading=node('h2',row.name);
@@ -73,6 +73,12 @@ function renderFacts(root,row,company){
   const add=(title,value)=>dl.append(node('dt',title),node('dd',value));
   if(company){
     add(company.kind==='institution'?local('機構','Organization','機関'):local('企業或品牌','Company or brand','企業・ブランド'),company.name);
+    if(row.fabSupplier){
+      const {stockCode,usCompany,established}=row.fabSupplier;
+      add(local('台股代號','Taiwan stock code','台湾の銘柄コード'),stockCode);
+      add(local('美國子公司','US subsidiary','米国子会社'),usCompany);
+      add(local('美國公司設立年','US incorporation year','米国法人設立年'),String(established));
+    }
     const background=company.origins.map(o=>t(origins[o])).join(' / ')||t(origins.unknown);
     add(local('企業或機構背景','Origin','企業・機関の背景'),background);
     if(company.originBasis)dl.lastElementChild.append(node('small',company.originBasis,'origin-note'));

@@ -1,7 +1,7 @@
 import {project,displayZ} from './city-model.mjs?v=islands-5';
-import equipment from './supply-equipment.mjs?v=places-5';
+import equipment from './supply-equipment.mjs?v=fab-1';
 import materials from './supply-materials.mjs?v=places-5';
-import engineering from './supply-engineering.mjs?v=places-5';
+import engineering from './supply-engineering.mjs?v=fab-1';
 import components from './supply-components.mjs?v=places-5';
 import places from './places.mjs?v=places-5';
 

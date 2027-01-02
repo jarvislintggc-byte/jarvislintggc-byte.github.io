@@ -1,4 +1,4 @@
-import {mapFilterKeys,normalizeFilters} from './model.mjs?v=sort-1';
+import {fabListLabels,mapFilterKeys,normalizeFilters} from './model.mjs?v=fab-1';
 import {DEFAULT_SORT} from './sorting.mjs?v=sort-2';
 
 const publicKeys=[...mapFilterKeys,'sort'];
@@ -14,7 +14,13 @@ function selection(records,filters,selectedId){
 export function readMapUrl(url,records){
   const {searchParams}=new URL(url);
   const filters=Object.fromEntries(publicKeys.map(key=>[key,searchParams.get(key)]));
-  return selection(records,filters,searchParams.get('site'));
+  const result=selection(records,filters,searchParams.get('site'));
+  // A named list can seed the search box. A direct link to any other site wins.
+  if(searchParams.get('list')==='az-fab'&&(!result.site||records.find(r=>r.id===result.site)?.fabSupplier)){
+    const lang=searchParams.get('lang');
+    result.filters.query=fabListLabels[lang==='en'||lang==='ja'?lang:'zh'];
+  }
+  return result;
 }
 
 export function writeMapUrl(url,filters,selectedId,records){
@@ -23,6 +29,7 @@ export function writeMapUrl(url,filters,selectedId,records){
   const shared=selection(records,filters,selectedId);
   // Search text is local to the history entry, including on reload.
   for(const key of ['q','query','search'])params.delete(key);
+  if(params.get('list')!=='az-fab'||!Object.values(fabListLabels).includes(filters.query))params.delete('list');
   for(const key of publicKeys){
     const value=shared.filters[key];
     if(value===(key==='sort'?DEFAULT_SORT:'all'))params.delete(key);

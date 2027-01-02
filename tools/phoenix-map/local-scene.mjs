@@ -1,14 +1,14 @@
 import {t,local} from './language.mjs?v=sort-1';
 import * as THREE from './vendor/three.module.js';
 import {OrbitControls} from './vendor/addons/controls/OrbitControls.js';
-import {buildRealCity} from './real-city.mjs?v=places-5';
-import {createStreets,siteCoverage,FIFTH,fifthGround,onFifth} from './fifth-street.mjs?v=places-5';
+import {buildRealCity} from './real-city.mjs?v=fab-1';
+import {createStreets,siteCoverage,FIFTH,fifthGround,onFifth} from './fifth-street.mjs?v=fab-1';
 import {desertSky} from './downtown.mjs?v=street-3';
 import {project,placePins,displayZ,CASA_SHIFT} from './city-model.mjs?v=islands-5';
 import {CITIES,MOUNTAINS,AIRPORT} from './city-data.mjs';
-import {COLORS,hasPin} from './model.mjs?v=sort-1';
-import {coLocated,records} from './catalog.mjs?v=supply-1';
-import {locationLabel} from './view-utils.mjs?v=sort-1';
+import {COLORS,hasPin} from './model.mjs?v=fab-1';
+import {coLocated,records} from './catalog.mjs?v=fab-1';
+import {locationLabel} from './view-utils.mjs?v=fab-1';
 const casaGrande={id:'casa-grande',name:'卡薩格蘭德',en:'CASA GRANDE',position:[-111.75,32.885]};
 const cities=[...CITIES,casaGrande];
 import {createCityCamera,createFlight,advanceFlight,MODEL_VIEW} from './camera-motion.mjs?v=flight-3';
@@ -57,7 +57,7 @@ export class PhoenixScene {
     this.sky.material.uniforms.zenith.value.set('#9b7992');
     const fill=new THREE.DirectionalLight('#c2dedb',.68);fill.position.set(24,15,-30);scene.add(fill);
     this.geoAbort=new AbortController();
-    const {supplyIndex}=await import('./supply-index.mjs?v=places-5');
+    const {supplyIndex}=await import('./supply-index.mjs?v=fab-1');
     if(this.destroyed)return;
     this.supply=supplyIndex(records);
     this.coverage=siteCoverage(records,this.supply?.byId);
@@ -236,7 +236,7 @@ export class PhoenixScene {
     try{
       await city.loadTraffic();
       if(this.destroyed)return;
-      const {buildRealTraffic}=await import('./real-traffic.mjs?v=az-local-1');
+      const {buildRealTraffic}=await import('./real-traffic.mjs?v=fab-1');
       if(this.destroyed)return;
       this.infrastructure=buildRealTraffic(city);
       this.world.add(this.infrastructure.group);
@@ -548,6 +548,19 @@ export class PhoenixScene {
   showCasaGrande(){
     this.interrupt();
     this.moveTo(new THREE.Vector3(28,0,63-CASA_SHIFT),46,{heading:.12});
+  }
+  frameSuppliers(immediate=false){
+    const points=this.records.filter(hasPin).map(r=>project(r.position));
+    if(points.length<2)return;
+    const xs=points.map(p=>p[0]),zs=points.map(p=>p[1]);
+    const west=Math.min(...xs),north=Math.min(...zs);
+    const width=Math.max(...xs)-west,depth=Math.max(...zs)-north;
+    // Leave room for the panel, and move the target south to balance perspective.
+    const top=this.mode==='2d';
+    const span=Math.max(4,depth*(top?2.4:1.95),width*2.75*this.height/this.mapRight);
+    const target=new THREE.Vector3(west+width/2,0,north+depth*(top?.5:.59));
+    this.interrupt(false);
+    this.moveTo(target,span,{heading:0,pitch:42,immediate});
   }
   flyTo(row,instant=false){
     if(!instant&&this.transition?.siteId===row.id)return;

@@ -1,5 +1,5 @@
 import {local,t} from './language.mjs?v=sort-1';
-import {hasPin} from './model.mjs?v=sort-1';
+import {hasPin} from './model.mjs?v=fab-1';
 import {groups,stageFor} from './status.mjs?v=explorer-1';
 
 export const $=id=>document.getElementById(id);

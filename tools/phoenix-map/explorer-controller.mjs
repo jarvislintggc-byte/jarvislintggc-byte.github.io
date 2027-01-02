@@ -1,13 +1,13 @@
 import {local,locale,t} from './language.mjs?v=sort-1';
-import {byId,latestMonth} from './catalog.mjs?v=supply-1';
-import {LAYERS,defaultFilters} from './model.mjs?v=sort-1';
-import {readMapUrl,writeMapUrl} from './url-state.mjs?v=cards-2';
-import {createPanel} from './panel.mjs?v=sort-1';
-import {bindFilters,renderFilters,createMobileSummary,syncFilterLayout,expandFilters} from './filter-view.mjs?v=mobile-1';
-import {createList} from './list-view.mjs?v=supply-1';
-import {showDetail,closeDetail} from './detail-view.mjs?v=cards-6';
+import {byId,latestMonth} from './catalog.mjs?v=fab-1';
+import {LAYERS,defaultFilters,fabListLabels} from './model.mjs?v=fab-1';
+import {readMapUrl,writeMapUrl} from './url-state.mjs?v=fab-1';
+import {createPanel} from './panel.mjs?v=fab-1';
+import {bindFilters,renderFilters,createMobileSummary,syncFilterLayout,expandFilters} from './filter-view.mjs?v=fab-1';
+import {createList} from './list-view.mjs?v=fab-1';
+import {showDetail,closeDetail} from './detail-view.mjs?v=fab-1';
 import {showPhotoLicenses} from './photos.mjs?v=cards-5';
-import {$,node,reveal} from './view-utils.mjs?v=sort-1';
+import {$,node,reveal} from './view-utils.mjs?v=fab-1';
 
 export function createExplorer(state,scene){
   const panel=createPanel(scene.resize);
@@ -24,7 +24,7 @@ export function createExplorer(state,scene){
     if(summary)return;
     const root=createMobileSummary();
     summary={root};
-    import('./mobile-insights.mjs?v=cards-2').then(({renderInsights})=>{
+    import('./mobile-insights.mjs?v=fab-1').then(({renderInsights})=>{
       if(summary?.root!==root)return;
       summary.update=()=>renderInsights(root,state.visible,{local,t});
       summary.update();
@@ -118,7 +118,7 @@ export function createExplorer(state,scene){
     const previous=state.filters.query;
     const query=history.state?.phoenixQuery;
     if(state.selectedId)leave();
-    state.setFilters({...filters,query:typeof query==='string'?query:''});
+    state.setFilters({...filters,query:filters.query||(typeof query==='string'?query:'')});
     if(site&&!state.visible.includes(byId.get(site)))state.setFilters(filters);
     open();
     render(previous);
@@ -147,6 +147,10 @@ export function createExplorer(state,scene){
 
   document.addEventListener('maplanguage',()=>{
     updateFooter();
+    if(new URL(location.href).searchParams.get('list')==='az-fab'&&Object.values(fabListLabels).includes(state.filters.query)){
+      state.setFilters({query:local(fabListLabels.zh,fabListLabels.en,fabListLabels.ja)});
+      syncEntry();
+    }
     const scroll=$('list').scrollTop;
     render();
     $('list').scrollTop=scroll;

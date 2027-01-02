@@ -1,7 +1,7 @@
 import {t,local} from './language.mjs?v=sort-1';
-import {getFilterOptions,segmentLabel,defaultFilters} from './model.mjs?v=sort-1';
+import {getFilterOptions,segmentLabel,defaultFilters} from './model.mjs?v=fab-1';
 import {allStatuses,groups} from './status.mjs?v=explorer-1';
-import {$,origins,districts} from './view-utils.mjs?v=sort-1';
+import {$,origins,districts} from './view-utils.mjs?v=fab-1';
 
 function options(id,values,current,label,all){
   const select=$(id);

@@ -1061,6 +1061,11 @@
       "tw"
     ],
     "originBasis": "parent-tw",
+    "fabSupplier": {
+      "stockCode": "2404",
+      "usCompany": "United Integrated Services (USA) Corp.",
+      "established": 2020
+    },
     "name": {
       "zh": "UIS 漢唐",
       "en": "UIS",
@@ -1076,11 +1081,11 @@
       33.6993293
     ],
     "precision": "address",
-    "aliases": "United Integrated Services 漢唐集成",
+    "aliases": "United Integrated Services 漢唐集成 漢唐_2404 UIS (USA) Corp. UIS USA",
     "description": {
-      "zh": "漢唐美國公司參與台積電 Fab 21 廠務與無塵室工程，並在鹿谷規劃廠辦。",
-      "en": "UIS USA works on utilities and cleanrooms for Fab 21 and plans a Deer Valley facility.",
-      "ja": "漢唐米国法人はFab 21の設備・クリーンルーム工事を担い、Deer Valleyに事業所を計画。"
+      "zh": "漢唐承接整廠建設，整合無塵室、機電與廠務系統。美國團隊參與台積電 Fab 21 工程，並在鹿谷規劃廠辦。",
+      "en": "UIS integrates cleanrooms, mechanical and electrical systems, and utilities for new fabs. Its US team has worked on TSMC’s Fab 21 and plans a facility in Deer Valley.",
+      "ja": "漢唐は工場建設でクリーンルーム、機械・電気設備、用役設備を統合します。米国法人はTSMCのFab 21に参加し、ディアバレーに事業所を計画しています。"
     },
     "events": [
       {
@@ -1144,7 +1149,12 @@
       "https://www.uisusacorp.com/contact.html",
       "https://www.uisco.com.tw/left.htm",
       "https://www.ttv.com.tw/finance/view/0620261209003E64824BD2714A9D9F4D064347D376045AE4/588",
-      "https://www.uisusacorp.com/"
+      "https://www.uisusacorp.com/",
+      "https://www.uisusacorp.com/our-history.html",
+      "https://ktar.com/arizona-business/tsmc-suppliers-buy-land/5843571/",
+      "https://mops.twse.com.tw/mops/#/web/t05st01",
+      "https://blog.fugle.tw/post/earnings-call-2404-2026-06-11",
+      "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=7d8a23ac-9789-4172-aff0-12b7e7a09c68"
     ],
     "historyChecked": "2026-12-27"
   },
@@ -1154,6 +1164,11 @@
       "tw"
     ],
     "originBasis": "parent-tw",
+    "fabSupplier": {
+      "stockCode": "6196",
+      "usCompany": "Marketech International Corporation USA",
+      "established": 2018
+    },
     "name": {
       "zh": "Marketech 帆宣",
       "en": "Marketech",
@@ -1169,11 +1184,11 @@
       33.6955538
     ],
     "precision": "address",
-    "aliases": "Marketech International 帆宣系統科技 MICU",
+    "aliases": "Marketech International 帆宣系統科技 MICU 帆宣_6196",
     "description": {
-      "zh": "帆宣美國子公司 MICU 承攬高科技廠務工程。美國晶圓廠二、三期工程是分析師預期的營收成長來源。",
-      "en": "MICU builds high-tech factory systems. Analysts expect US fab phases two and three to contribute to revenue growth.",
-      "ja": "帆宣の米国子会社MICUは先端工場の設備工事を担当。アナリストは米国工場の第2・3期工事による増収を見込む。"
+      "zh": "帆宣美國子公司 MICU 在鳳凰城設有辦公室。帆宣的高科技廠務工程涵蓋無塵室、環境控制與製程氣體處理。",
+      "en": "Marketech’s US subsidiary, MICU, has an office in Phoenix. Its fab engineering work covers cleanrooms, environmental controls and process gas handling.",
+      "ja": "帆宣の米国子会社MICUはフェニックスに事務所を構えています。クリーンルーム、環境制御、プロセスガス処理などの工場設備を手掛けます。"
     },
     "events": [
       {
@@ -1235,7 +1250,12 @@
       "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?geometry=-112.0887718%2C33.6955538&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE%2CAPN&returnGeometry=false&f=pjson",
       "https://www.chinatimes.com/realtimenews/20260521002098-260410",
       "https://tw.stock.yahoo.com/news/%E5%B8%86%E5%AE%A3q1%E4%BA%AE%E7%9C%BC%E8%B2%A1%E5%A0%B1%E5%87%BA%E7%88%90-%E7%BE%8E%E5%9C%8B%E5%BB%A0%E5%B8%B6%E5%8B%95%E6%88%90%E9%95%B7-%E7%8D%B2%E5%88%A9%E4%B8%8A%E4%BF%AE-034922323.html",
-      "https://www.micb2b.com/"
+      "https://www.micb2b.com/",
+      "https://www.micb2b.com/www/upload/download/337/240611104716455e4.pdf#page=12",
+      "https://www.micb2b.com/en/about/introduction/",
+      "https://static.bizprofile.net/az/3/4/6/5/4/2/3465427.pdf",
+      "https://static.bizprofile.net/az/3/4/6/5/4/2/3465426.pdf",
+      "https://www.ttv.com.tw/finance/view/072026070932D921D90C35534D60BFEA9EC97CCB9BCD0AFD/587"
     ],
     "review": {
       "date": "2026-12-27",
@@ -1254,6 +1274,11 @@
       "tw"
     ],
     "originBasis": "supplier-tw",
+    "fabSupplier": {
+      "stockCode": "7703",
+      "usCompany": "Rayzher Technology USA Inc.",
+      "established": 2025
+    },
     "name": {
       "zh": "Rayzher 銳澤",
       "en": "Rayzher",
@@ -1265,14 +1290,14 @@
     "city": "Phoenix",
     "address": "2425 W Utopia Rd, Phoenix, AZ 85027",
     "position": [
-      -112.0954822,
-      33.6619562
+      -112.110805,
+      33.66068
     ],
     "precision": "address",
     "description": {
-      "zh": "銳澤承接美國晶圓廠的氣體二次配工程，將廠內供氣管線接到製程機台。",
-      "en": "Rayzher connects fab gas distribution lines to individual process tools in the US.",
-      "ja": "銳澤は米国の半導体工場でガス供給配管を個別の製造装置に接続する二次配管工事を担当。"
+      "zh": "銳澤屬於聖暉集團，透過鳳凰城據點承接美國晶圓廠的氣體二次配工程，將廠內供氣管線接到製程機台。",
+      "en": "Rayzher, part of the Acter Group, works from Phoenix to connect gas distribution lines to individual process tools in US fabs.",
+      "ja": "聖暉グループの銳澤はフェニックスを拠点に、米国の半導体工場でガス供給配管を製造装置につなぐ二次配管工事を担います。"
     },
     "events": [
       {
@@ -1340,9 +1365,27 @@
       "https://www.chinatimes.com/realtimenews/20260610001337-260410",
       "https://www.rayzher.com/?page_id=2439%2F",
       "https://www.rayzher.com/?page_id=3036",
-      "https://www.rayzher.com/"
+      "https://www.rayzher.com/",
+      "https://www.acter.com.tw/index.php/about/milestones",
+      "https://www.bizprofile.net/az/phoenix/rayzher-technology-usa-inc",
+      "https://www.rayzher.com.tw/wp-content/uploads/2026/03/%E9%8A%B3%E6%BE%A4114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14",
+      "https://www.linkedin.com/posts/arizona-commerce-authority_grand-opening-rayzher-technology-opens-its-activity-7359364394780143616-fcwK",
+      "https://news.cnyes.com/news/id/6102710",
+      "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=6ad20b6a-5d7a-4a56-90be-7b4c3879a1c2",
+      "https://money.udn.com/money/story/11074/9773777",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-15-011%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "aliases": "銳澤_7703 RayZher Technology USA INC 銳澤實業",
+    "review": {
+      "date": "2026-12-29",
+      "source": "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-15-011%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
+      "note": {
+        "zh": "圖釘標示 Utopia Road 2425 號的建物，位於鳳凰城市府地籍 209-15-011。",
+        "en": "The pin marks the building at 2425 W Utopia Road on Phoenix parcel 209-15-011.",
+        "ja": "ピンはフェニックス市の地番209-15-011にあるUtopia Road 2425番地の建物です。"
+      }
+    }
   },
   "co:ctci": {
     "companyId": "ctci",
@@ -1691,19 +1734,24 @@
       "tw"
     ],
     "originBasis": "parent-tw",
+    "fabSupplier": {
+      "stockCode": "6725",
+      "usCompany": "Cica-Huntek Chemical Technology USA Corp.",
+      "established": 2025
+    },
     "name": {
       "zh": "Cica-Huntek 矽科宏晟",
       "en": "Cica-Huntek",
       "ja": "Cica-Huntek"
     },
     "layer": "supply",
-    "segment": "equipment_automation_process_support",
+    "segment": "fab_engineering_facilities",
     "status": "opened",
     "city": "Phoenix",
     "address": "1654 W Knudsen Dr, Phoenix, AZ 85027",
     "position": [
-      -112.0952947,
-      33.6938414
+      -112.096925,
+      33.694272
     ],
     "precision": "address",
     "facilities": [
@@ -1712,13 +1760,22 @@
         "kind": "warehouse"
       }
     ],
-    "aliases": "台灣矽科宏晟",
+    "aliases": "台灣矽科宏晟 矽科宏晟_6725",
     "description": {
-      "zh": "矽科宏晟供應晶圓廠化學品輸送系統。北鳳凰城廠辦提供倉儲，並規劃增建無塵室。",
-      "en": "Cica-Huntek supplies fab chemical delivery systems. Its north Phoenix warehouse has plans for a cleanroom.",
-      "ja": "薬液供給設備を手がける同社はフェニックス北部の倉庫にクリーンルームを計画。"
+      "zh": "矽科宏晟設計晶圓廠化學品供應系統，承作機台二次配管。北鳳凰城廠辦支援裝機、調試與倉儲，並規劃增設無塵室。",
+      "en": "Cica-Huntek designs chemical delivery systems and connects them to fab tools. Its north Phoenix facility supports installation, commissioning and storage, with a cleanroom planned.",
+      "ja": "矽科宏晟は半導体工場の薬液供給設備を設計し、装置への二次配管を施工します。フェニックス北部の拠点は据え付け、試運転、保管を担い、クリーンルーム増設を計画しています。"
     },
     "events": [
+      {
+        "date": "2025-09-18",
+        "zh": "矽科宏晟的美國子公司 Cica-Huntek Chemical Technology USA Corp. 在亞利桑那州登記。母公司於同月注資。",
+        "en": "Cica-Huntek Chemical Technology USA Corp. registered in Arizona. Its Taiwanese parent funded the subsidiary that month.",
+        "ja": "Cica-Huntek Chemical Technology USA Corp.がアリゾナ州で法人登記し、同月に台湾の親会社が出資しました。",
+        "source": "https://www.bizprofile.net/az/phoenix/cica-huntek-chemical-technology",
+        "evidence": "partial",
+        "support": "https://www.cicahuntek.com.tw/storage/investArticle/202610071151053879115%20%E5%B9%B4%20%E7%AC%AC%E4%B8%80%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=18"
+      },
       {
         "date": "2026-05",
         "zh": "據當地媒體 5 月報導，美國子公司以 806 萬美元購入北鳳凰城一棟 25,880 平方英尺的工業建物。",
@@ -1769,9 +1826,26 @@
       "https://rebusinessonline.com/cica-huntek-chemical-technology-buys-25880-sf-industrial-building-in-phoenix/",
       "https://www.cicahuntek.com.tw/en/index",
       "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1654%20W%20Knudsen%20Drive%2C%20Phoenix%2C%20AZ&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
-      "https://www.cicahuntek.com.tw/en/"
+      "https://www.cicahuntek.com.tw/en/",
+      "https://www.cicahuntek.com.tw/about",
+      "https://www.bizprofile.net/az/phoenix/cica-huntek-chemical-technology",
+      "https://www.cicahuntek.com.tw/storage/investArticle/202610071151053879115%20%E5%B9%B4%20%E7%AC%AC%E4%B8%80%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=18",
+      "https://www.azcommerce.com/news-events/news/2026/7/cica-huntek-opening/",
+      "https://arizonadigitalfreepress.com/cushman-wakefield-brokers-8-06-million-phoenix-industrial-purchase-for-cica-huntek/",
+      "https://cicahuntek.com/news_detail?id=603&page=1",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-02-063%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
+      "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=(HseNo%3D%271654%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27KNUD%25%27)&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json"
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-29",
+    "review": {
+      "date": "2026-12-29",
+      "source": "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-02-063%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
+      "note": {
+        "zh": "圖釘位於 Knudsen Drive 1654 號廠辦。馬里科帕郡門牌位置落在鳳凰城市府地籍 209-02-063 內。",
+        "en": "The county address point for the facility at 1654 W Knudsen Drive falls within Phoenix parcel 209-02-063.",
+        "ja": "ピンはKnudsen Drive 1654番地の施設です。郡の住所座標はフェニックス市の地番209-02-063の範囲内にあります。"
+      }
+    }
   },
   "co:gudeng": {
     "companyId": "gudeng",
@@ -1865,6 +1939,11 @@
       "tw"
     ],
     "originBasis": "supplier-tw",
+    "fabSupplier": {
+      "stockCode": "6944",
+      "usCompany": "MUAQUA Engineering Inc.",
+      "established": 2024
+    },
     "name": {
       "zh": "Mega Union 兆聯實業",
       "en": "Mega Union",
@@ -1882,9 +1961,9 @@
     "precision": "address",
     "addressKind": "registered",
     "description": {
-      "zh": "兆聯透過美國子公司 MUAQUA Engineering 提供超純水與廢水回收工程服務。",
-      "en": "Mega Union provides ultrapure water and wastewater recovery services through MUAQUA Engineering.",
-      "ja": "兆聯は米国子会社を通じて超純水・排水回収設備を提供。"
+      "zh": "兆聯實業透過美國子公司 MUAQUA Engineering，為高科技廠房設計及建置超純水、廢水處理與回收再利用系統。",
+      "en": "Mega Union’s US subsidiary, MUAQUA Engineering, designs and builds ultrapure water, wastewater treatment and water recycling systems for high-tech plants.",
+      "ja": "兆聯実業の米国子会社MUAQUA Engineeringは、先端工場向けに超純水製造、排水処理、水再利用の各システムを設計・施工します。"
     },
     "events": [
       {
@@ -1981,7 +2060,12 @@
       "https://www.megaunion-tw.com/upload/2026_04_15/5_20260415175238h6igfaN9X0.pdf",
       "https://www.buildzoom.com/contractor/muaqua-engineering-inc-phoenix-az",
       "https://udn.com/news/story/7252/9593922",
-      "https://www.megaunion-tw.com/en/"
+      "https://www.megaunion-tw.com/en/",
+      "https://static.bizprofile.net/az/8/4/8/8/5/6/848856.pdf",
+      "https://www.importgenius.com/importers/muaqua-engineering-inc",
+      "https://mops.twse.com.tw/mops/#/web/t05st01",
+      "https://money.udn.com/money/story/5710/9593922",
+      "https://news.ustv.com.tw/companynews/239095"
     ],
     "review": {
       "date": "2026-12-27",
@@ -1992,7 +2076,8 @@
         "ja": "ピンは米国子会社 MUAQUA の登記上の営業住所です。別途購入したディアバレーの土地は地番 210-07-178 です。"
       }
     },
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "aliases": "兆聯實業_6944 MU Aqua"
   },
   "co:yankey": {
     "companyId": "yankey",
@@ -2000,6 +2085,11 @@
       "tw"
     ],
     "originBasis": "supplier-tw",
+    "fabSupplier": {
+      "stockCode": "6691",
+      "usCompany": "Yankey Engineering USA Inc.",
+      "established": 2025
+    },
     "name": {
       "zh": "Yankey Engineering 洋基工程",
       "en": "Yankey Engineering",
@@ -2017,9 +2107,9 @@
     "precision": "address",
     "addressKind": "registered",
     "description": {
-      "zh": "洋基工程在亞利桑那州拓展無塵室與機電工程業務。",
-      "en": "Yankey is expanding its cleanroom and building systems business in Arizona.",
-      "ja": "洋基工程は州内でクリーンルームと電気機械設備事業を拡大。"
+      "zh": "洋基工程在亞利桑那州拓展晶圓廠無塵室、機電與空調系統工程。",
+      "en": "Yankey is expanding its Arizona business in fab cleanrooms, mechanical and electrical systems, and heating, ventilation and air conditioning.",
+      "ja": "洋基工程はアリゾナ州で半導体工場のクリーンルーム、機械・電気設備、空調設備の工事を手掛けています。"
     },
     "events": [
       {
@@ -2041,9 +2131,9 @@
       },
       {
         "date": "2026-12-22",
-        "zh": "《經濟日報》報導，洋基已在亞利桑那州設點，並洽談拓展德州市場。",
-        "en": "Economic Daily News reported that Yankey had established an Arizona base and was pursuing work in Texas.",
-        "ja": "経済日報によると、アリゾナ州に拠点を設け、テキサス州での案件も協議中。",
+        "zh": "《經濟日報》報導，洋基工程已在亞利桑那州設立據點。",
+        "en": "Economic Daily News reported that Yankey had established a base in Arizona.",
+        "ja": "経済日報は、洋基工程がアリゾナ州に拠点を設けたと報じました。",
         "source": "https://money.udn.com/money/story/5612/9954220",
         "evidence": "partial",
         "support": "https://static.bizprofile.net/az/7/1/4/5/9/7/7145979.pdf#page=1"
@@ -2084,7 +2174,11 @@
       "https://www.yankey.com/english/about/about-us/",
       "https://www.yankey.com/english/investment/38/1-1E/",
       "https://tw.stock.yahoo.com/news/%E6%B4%8B%E5%9F%BA%E5%B7%A5%E7%A8%8B%E6%B5%B7%E5%A4%96%E5%B8%83%E5%B1%80-%E6%B3%B0-%E9%A6%AC%E4%BB%8A%E5%B9%B4%E5%8B%95%E8%83%BD%E6%8B%89%E5%8D%87-040600281.html",
-      "https://www.yankey.com/english/"
+      "https://www.yankey.com/english/",
+      "https://static.bizprofile.net/az/6/6/6/8/6/5/6668653.pdf#page=1",
+      "https://statementdog.com/analysis/6691/earnings-calls/391",
+      "https://www.yankey.com/chinese/investment/43/4-1/209/",
+      "https://static.bizprofile.net/az/7/1/4/5/9/7/7145979.pdf#page=1"
     ],
     "review": {
       "date": "2026-12-27",
@@ -2095,7 +2189,8 @@
         "ja": "2026年9月時点の州登記データに記載された営業・郵送先はG棟です。2025年12月の届出には旧住所の Pinnacle Peak Road が記載されています。"
       }
     },
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "aliases": "洋基_6691 HVAC"
   },
   "co:ase": {
     "companyId": "ase",
@@ -6074,6 +6169,11 @@
       "tw"
     ],
     "originBasis": "parent-tw",
+    "fabSupplier": {
+      "stockCode": "6826",
+      "usCompany": "Propersys Corporation",
+      "established": 2021
+    },
     "name": {
       "zh": "Taiwan Puritic 和淞科技",
       "en": "Taiwan Puritic",
@@ -6095,11 +6195,11 @@
         "kind": "office"
       }
     ],
-    "aliases": "Propersys Corporation",
+    "aliases": "Propersys Corporation 和淞_6826",
     "description": {
-      "zh": "Propersys 在鳳凰城的辦公室提供工程設計、採購、施工及特殊氣體系統整合服務。和淞的建廠預算公告未列出新廠地址。",
-      "en": "Propersys provides engineering, procurement, construction and specialty gas systems integration at its Phoenix office. Taiwan Puritic’s plant budget announcement did not specify the new plant’s address.",
-      "ja": "フェニックスのPropersys事務所は、設計・調達・施工と特殊ガスシステムの統合を手掛けています。和淞の新工場予算の公告には建設地の記載がありません。"
+      "zh": "和淞的美國子公司 Propersys 在鳳凰城設有總部，負責廠務設計、採購與施工，整合特殊氣體供應及監控系統。和淞另案核准的新廠預算未載明廠址。",
+      "en": "Based in Phoenix, Propersys designs, procures and builds fab utilities, including specialty gas delivery and monitoring systems. The separate plant budget did not identify a site.",
+      "ja": "和淞の米国子会社Propersysはフェニックスに本社を置き、工場設備の設計・調達・施工と特殊ガスの供給・監視システムの統合を担います。別途承認された工場予算には建設地の記載がありません。"
     },
     "events": [
       {
@@ -6163,7 +6263,13 @@
     ],
     "sources": [
       "https://propersyscorp.com/contact-us/",
-      "https://propersyscorp.com/services/professional-solutions/"
+      "https://propersyscorp.com/services/professional-solutions/",
+      "https://propersyscorp.com/about-us/",
+      "https://www.city-data.com/business-entities/AZ/PROPERSYS-CORPORATION-23195745-AZ.html",
+      "https://propersyscorp.com/services/projects-2/",
+      "https://pr.tsmc.com/static/campaign/2025March/tsmc_na/index.html",
+      "https://mops.twse.com.tw/mops/#/web/t05st01",
+      "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=55746f0f-0c3a-403a-847f-acfc79c7a353&c=MB00"
     ],
     "historyChecked": "2026-12-27"
   },
@@ -7949,12 +8055,299 @@
     ],
     "historyChecked": "2026-12-27"
   },
+  "tw:cyh": {
+    "companyId": "cyh",
+    "origins": [
+      "tw"
+    ],
+    "originBasis": "supplier-tw",
+    "fabSupplier": {
+      "stockCode": "7848",
+      "usCompany": "CYH Technology USA LLC",
+      "established": 2023
+    },
+    "facilities": [
+      {
+        "id": "cyh-phoenix",
+        "kind": "office"
+      }
+    ],
+    "name": {
+      "zh": "CYH 騏億鑫科技",
+      "en": "Chi Yi Hsin Technology (CYH)",
+      "ja": "騏億鑫科技（CYH）"
+    },
+    "aliases": "騏億鑫_7848 Chi Yi Hsin Technology Co., Ltd. CYH USA CYHUSA North Valley Industrial Park",
+    "layer": "supply",
+    "segment": "fab_engineering_facilities",
+    "status": "operating",
+    "city": "Phoenix",
+    "address": "350 E Pinnacle Peak Rd, Suite 140, Phoenix, AZ 85024",
+    "position": [
+      -112.070093,
+      33.697496
+    ],
+    "precision": "address",
+    "description": {
+      "zh": "騏億鑫在鳳凰城設有美國子公司，承作晶圓廠主系統與機台二次配工程，將製程冷卻水、特殊氣體與化學品管線接到設備。",
+      "en": "CYH’s Phoenix team builds fab utility systems and connects process tools to cooling water, specialty gas and chemical lines.",
+      "ja": "騏億鑫のフェニックス拠点は半導体工場の基幹設備を施工し、プロセス冷却水、特殊ガス、薬液の配管を製造装置に接続します。"
+    },
+    "events": [
+      {
+        "date": "2023-02-09",
+        "zh": "騏億鑫在亞利桑那州設立 CYH Technology USA LLC，當年取得美國晶圓廠製程冷卻水配管的人力支援訂單。",
+        "en": "CYH Technology USA LLC was formed in Arizona. That year, the company secured a US order to support process cooling water hook-up work.",
+        "ja": "アリゾナ州でCYH Technology USA LLCを設立。同年、米国の半導体工場でプロセス冷却水の二次配管に関わる人員支援を受注しました。",
+        "source": "https://www.chiyihsin.com/about/history",
+        "evidence": "partial",
+        "support": "https://www.bizprofile.net/az/phoenix/cyh-technology-usa-llc"
+      },
+      {
+        "date": "2024-07-26",
+        "zh": "亞利桑那州核發 B-1 一般商業工程承包執照，編號 ROC 353594。",
+        "en": "Arizona issued CYH a B-1 General Commercial Contractor license, ROC 353594.",
+        "ja": "アリゾナ州が一般商業建設業のB-1ライセンス（ROC 353594）を交付しました。",
+        "source": "https://www.chiyihsin.com/_files/ugd/df77e3_cbbacf2071394209b18608fb401a00fc.pdf#page=11",
+        "evidence": "official",
+        "support": "https://www.chiyihsin.com/about/history"
+      },
+      {
+        "date": "2025",
+        "zh": "騏億鑫在美國承租廠辦、擴編團隊，並取得客戶美國二廠的主系統工程訂單。",
+        "en": "CYH leased industrial and office space in the US, expanded its team and won a main utility systems order for a customer’s second US fab.",
+        "ja": "米国で工場・事務所を借りて人員を増やし、顧客の米国第2工場向け基幹設備工事を受注しました。",
+        "source": "https://www.chiyihsin.com/about/history",
+        "evidence": "official"
+      },
+      {
+        "date": "2026",
+        "zh": "公司取得美國晶圓廠的極紫外光微影（EUV）相關訂單及機台二次配工程訂單。",
+        "en": "CYH won orders for extreme ultraviolet lithography (EUV) work and tool hook-ups at a US fab.",
+        "ja": "米国の半導体工場で極端紫外線露光（EUV）関連の業務と装置の二次配管工事を受注しました。",
+        "source": "https://www.chiyihsin.com/about/history",
+        "evidence": "official"
+      },
+      {
+        "date": "listing",
+        "zh": "騏億鑫官網列出鳳凰城 Pinnacle Peak Road 的 140 室為美國子公司據點。",
+        "en": "CYH lists Suite 140 on Pinnacle Peak Road in Phoenix for its US subsidiary.",
+        "ja": "公式サイトは米国法人の所在地をフェニックスのPinnacle Peak Road、140号室としています。",
+        "source": "https://www.chiyihsin.com/contacts",
+        "evidence": "official",
+        "support": "https://www.hopewelldevelopment.com/wp-content/uploads/2023/10/NVIP_BRO_v11.pdf#page=3"
+      }
+    ],
+    "photos": [
+      {
+        "file": "identity-cyh.png",
+        "caption": {
+          "zh": "騏億鑫科技企業標誌",
+          "en": "Chi Yi Hsin Technology logo",
+          "ja": "騏億鑫科技のロゴ"
+        },
+        "credit": "Chi Yi Hsin Technology",
+        "license": "press",
+        "source": "https://www.chiyihsin.com/contacts",
+        "logo": "light"
+      },
+      {
+        "file": "az-tw-cyh.webp",
+        "mapCover": true,
+        "caption": {
+          "zh": "騏億鑫鳳凰城據點，Pinnacle Peak Road 140 室入口",
+          "en": "Entrance to CYH’s Phoenix office, Suite 140 on Pinnacle Peak Road",
+          "ja": "騏億鑫のフェニックス拠点、Pinnacle Peak Roadの140号室入口"
+        },
+        "credit": "Chi Yi Hsin Technology",
+        "license": "press",
+        "source": "https://www.chiyihsin.com/contacts",
+        "ratio": "960/420"
+      },
+      {
+        "file": "az-tw-cyh-map.webp",
+        "caption": {
+          "zh": "鳳凰城 North Valley Industrial Park，黃點標出騏億鑫所在的 E 棟（2026 年航照）",
+          "en": "Phoenix · North Valley Industrial Park. The yellow dot marks Building E, where CYH leases Suite 140 (2026 aerial).",
+          "ja": "フェニックスのNorth Valley Industrial Park。黄色の点は騏億鑫が入居するE棟（2026年の航空写真）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12475744.186,3988119.235,-12475379.186,3988370.959&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://www.hopewelldevelopment.com/wp-content/uploads/2023/10/NVIP_BRO_v11.pdf#page=3",
+          "point": [
+            434,
+            460
+          ]
+        }
+      }
+    ],
+    "sources": [
+      "https://www.chiyihsin.com/contacts",
+      "https://www.chiyihsin.com/about",
+      "https://www.chiyihsin.com/about/history",
+      "https://www.chiyihsin.com/service/pipeline",
+      "https://www.bizprofile.net/az/phoenix/cyh-technology-usa-llc",
+      "https://www.chiyihsin.com/_files/ugd/df77e3_cbbacf2071394209b18608fb401a00fc.pdf#page=11",
+      "https://www.hopewelldevelopment.com/wp-content/uploads/2023/10/NVIP_BRO_v11.pdf#page=3",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CCB_ADDR_SRCH/FeatureServer/0/query?where=ADDRESS1%20LIKE%20%27350%20E%20PINN%25%27&outFields=ADDRESS1&outSR=4326&f=json"
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "source": "https://www.chiyihsin.com/contacts",
+      "note": {
+        "zh": "圖釘標示 North Valley Industrial Park 的 E 棟，騏億鑫使用其中的 140 室。公司官網列 85027，州登記資料與園區配置圖均列 85024，地址採後者。",
+        "en": "The pin marks Building E at North Valley Industrial Park. CYH occupies Suite 140. The company lists ZIP 85027. The map uses 85024, the ZIP in the state filing record and the park brochure.",
+        "ja": "ピンはNorth Valley Industrial ParkのE棟を示し、入居先は140号室です。公式サイトの郵便番号は85027ですが、州の登記情報と園区の案内図に従い85024を採用しました。"
+      }
+    },
+    "historyChecked": "2026-12-29"
+  },
+  "tw:genii-ideas": {
+    "companyId": "genii-ideas",
+    "origins": [
+      "tw"
+    ],
+    "originBasis": "supplier-tw",
+    "fabSupplier": {
+      "stockCode": "7631",
+      "usCompany": "GENII IDEAS USA CORPORATION",
+      "established": 2025
+    },
+    "facilities": [
+      {
+        "id": "genii-ideas-phoenix",
+        "kind": "office"
+      }
+    ],
+    "name": {
+      "zh": "GENII IDEAS 聚賢研發",
+      "en": "GENII IDEAS",
+      "ja": "聚賢研發（GENII IDEAS）"
+    },
+    "aliases": "聚賢研發_7631 聚賢 Geniideas Genii Ideas USA Corp Gateway Corporate Park",
+    "layer": "supply",
+    "segment": "fab_engineering_facilities",
+    "status": "operating",
+    "city": "Phoenix",
+    "address": "2432 W Peoria Ave, Building 11, Suites 1206–1209, Phoenix, AZ 85029-4726",
+    "position": [
+      -112.111758,
+      33.584056
+    ],
+    "precision": "address",
+    "description": {
+      "zh": "聚賢研發的鳳凰城團隊支援晶圓廠裝機。工程人員負責多系統二次配，將特殊氣體等廠務管線接到製程機台。",
+      "en": "GENII IDEAS supports fab equipment installation from Phoenix. Its engineers connect process tools to specialty gas lines and other plant utilities.",
+      "ja": "聚賢研發のフェニックス拠点は半導体製造装置の据え付けを支援します。特殊ガスなど複数の供給系統を装置につなぐ二次配管を担当します。"
+    },
+    "events": [
+      {
+        "date": "2025-08",
+        "zh": "聚賢研發成立美國子公司 GENII IDEAS USA CORPORATION。",
+        "en": "GENII IDEAS established its US subsidiary, GENII IDEAS USA CORPORATION.",
+        "ja": "米国子会社GENII IDEAS USA CORPORATIONを設立しました。",
+        "source": "https://www.geniideas.com.tw/upload/2026_03_13/22_20260313071204dim1lyPw30.pdf#page=18",
+        "evidence": "official",
+        "support": "https://www.bizprofile.net/az/scottsdale/genii-ideas-usa-corporation"
+      },
+      {
+        "date": "2026-09",
+        "zh": "據 12 月法說會報導，亞利桑那州團隊於 9 月投入二次配工程，當時預計在 2027 年第一季完工。",
+        "en": "According to December investor briefing coverage, the Arizona team started a tool hook-up project in September. Completion was expected in the first quarter of 2027.",
+        "ja": "12月の決算説明会に関する報道によると、アリゾナ州のチームは9月に二次配管工事を開始し、2027年第1四半期の完工を見込んでいました。",
+        "source": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c9895479-bca9-4ad0-be88-e07f6ff634cd&c=MB00",
+        "evidence": "secondary"
+      },
+      {
+        "date": "listing",
+        "zh": "聚賢官網列出鳳凰城 West Peoria Avenue 的第 11 棟 1206 至 1209 室為美國據點。",
+        "en": "The company lists Building 11, Suites 1206–1209 on West Peoria Avenue in Phoenix as its US location.",
+        "ja": "公式サイトは米国拠点をフェニックスのWest Peoria Avenue、11棟1206～1209号室としています。",
+        "source": "https://www.geniideas.com.tw/tw/about/location",
+        "evidence": "official",
+        "support": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272432%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27PEORIA%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json"
+      }
+    ],
+    "photos": [
+      {
+        "file": "identity-genii-ideas.png",
+        "caption": {
+          "zh": "聚賢研發企業標誌",
+          "en": "GENII IDEAS logo",
+          "ja": "聚賢研發のロゴ"
+        },
+        "credit": "GENII IDEAS",
+        "license": "press",
+        "source": "https://www.geniideas.com.tw/tw/about/location",
+        "logo": "light"
+      },
+      {
+        "file": "az-tw-genii-ideas.webp",
+        "mapCover": true,
+        "caption": {
+          "zh": "聚賢研發官網所列鳳凰城美國據點的園區建築外觀",
+          "en": "Exterior at the Phoenix business park shown in the GENII IDEAS US location listing",
+          "ja": "聚賢研發が米国拠点として掲載するフェニックスの事業所地区の建物外観"
+        },
+        "credit": "GENII IDEAS",
+        "license": "press",
+        "source": "https://www.geniideas.com.tw/tw/about/location",
+        "ratio": "1380/919"
+      },
+      {
+        "file": "az-tw-genii-ideas-map.webp",
+        "caption": {
+          "zh": "鳳凰城 Gateway Corporate Park，黃點標出第 11 棟 1206 至 1209 室的位置（2026 年航照）",
+          "en": "Phoenix · Gateway Corporate Park. The yellow dot marks Suites 1206–1209 in Building 11 (2026 aerial).",
+          "ja": "フェニックスのGateway Corporate Park。黄色の点は11棟1206～1209号室の位置（2026年の航空写真）"
+        },
+        "credit": "Maricopa County Assessor",
+        "license": "press",
+        "source": "https://gis.mcassessor.maricopa.gov/arcgis/rest/services/Imagery/Aerials2026/MapServer/export?bbox=-12480309.812,3973003.753,-12480109.812,3973141.684&bboxSR=3857&imageSR=3857&size=1102,760&format=jpg&f=image",
+        "ratio": "1102/760",
+        "locator": {
+          "source": "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272432%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27PEORIA%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+          "point": [
+            430,
+            398
+          ]
+        }
+      }
+    ],
+    "sources": [
+      "https://www.geniideas.com.tw/tw/about/location",
+      "https://www.geniideas.com.tw/upload/2026_03_13/22_20260313071204dim1lyPw30.pdf#page=18",
+      "https://www.geniideas.com.tw/upload/2026_02_05/28_20260205020901v8kt3uEVw2.pdf#page=116",
+      "https://www.bizprofile.net/az/scottsdale/genii-ideas-usa-corporation",
+      "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c9895479-bca9-4ad0-be88-e07f6ff634cd&c=MB00",
+      "https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/Maricopa_County_Address_Points/FeatureServer/0/query?where=HseNo%3D%272432%27%20AND%20StDir%3D%27W%27%20AND%20UPPER(StName)%20LIKE%20%27PEORIA%25%27&outFields=AddressWithCityAndZip%2CUnitNo&outSR=4326&f=json",
+      "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27149-07-043%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson"
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "source": "https://www.geniideas.com.tw/tw/about/location",
+      "note": {
+        "zh": "園區內多棟建築共用 2432 號門牌。圖釘依馬里科帕郡 1206 至 1209 室的門牌座標，標示第 11 棟的辦公室位置。",
+        "en": "Several buildings share the 2432 street address. The pin uses the average of Maricopa County’s address points for Suites 1206–1209 in Building 11.",
+        "ja": "複数の建物が番地2432を共有しています。ピンはマリコパ郡が公表する11棟1206～1209号室の座標の平均位置を示します。"
+      }
+    },
+    "historyChecked": "2026-12-29"
+  },
   "tw:wholetech": {
     "companyId": "wholetech",
     "origins": [
       "tw"
     ],
     "originBasis": "directory-tw",
+    "fabSupplier": {
+      "stockCode": "3402",
+      "usCompany": "Wholetech System Hitech USA, Inc.",
+      "established": 2023
+    },
     "name": {
       "zh": "Wholetech 漢科系統科技",
       "en": "Wholetech",
@@ -7977,19 +8370,19 @@
       }
     ],
     "description": {
-      "zh": "公司列為美國辦公室，負責現地工程服務。",
-      "en": "The company is listed as a U.S. office responsible for on-site engineering services.",
-      "ja": "同社は、オンサイトエンジニアリングサービスを担当する米国事務所としてリストされています。"
+      "zh": "漢科在鳳凰城鹿谷設有美國辦公室，支援晶圓廠高純度氣體二次配管、特殊氣體供應系統的安裝與測試。",
+      "en": "Wholetech’s US office in Deer Valley supports high-purity gas hook-ups and the installation and testing of specialty gas supply systems for fabs.",
+      "ja": "漢科の米国事務所はフェニックスのディアバレーにあり、半導体工場の高純度ガスの二次配管と特殊ガス供給設備の据え付け・試験を支援します。"
     },
     "events": [
       {
         "date": "2023-02-02",
-        "zh": "漢科美國公司在亞利桑那州登記。",
-        "en": "Wholetech System Hitech USA registered in Arizona.",
-        "ja": "漢科の米国法人がアリゾナ州で登記されました。",
-        "source": "https://static.bizprofile.net/az/6/9/8/2/3/3/6982339.pdf#page=1",
+        "zh": "漢科在亞利桑那州設立美國子公司 Wholetech System Hitech USA, Inc.。",
+        "en": "Wholetech established Wholetech System Hitech USA, Inc. in Arizona.",
+        "ja": "漢科はアリゾナ州に米国子会社Wholetech System Hitech USA, Inc.を設立しました。",
+        "source": "https://www.wholetech.com.tw/wholetech/images/new_files/1742259048.pdf#page=30",
         "evidence": "official",
-        "support": "https://www.wholetech.com.tw/wholetech/images/new_files/1732755066.pdf#page=16"
+        "support": "https://static.bizprofile.net/az/6/9/8/2/3/3/6982339.pdf#page=1"
       },
       {
         "date": "2026-09-12",
@@ -8050,7 +8443,27 @@
         }
       }
     ],
-    "historyChecked": "2026-12-27"
+    "historyChecked": "2026-12-27",
+    "review": {
+      "date": "2026-12-29",
+      "source": "https://www.wholetech.com.tw/wholetech/views/i_s/major_shareholder.php?lang=tw",
+      "note": {
+        "zh": "漢科公布的 2026 年 4 月 20 日主要股東名單顯示，漢唐集成持有漢科 13.19% 股份。",
+        "en": "Wholetech’s April 20, 2026 shareholder list reports that United Integrated Services held a 13.19% stake in Wholetech.",
+        "ja": "漢科が公表した2026年4月20日付の主要株主一覧では、漢唐集成の持株比率は13.19%です。"
+      }
+    },
+    "aliases": "漢科_3402 Wholetech System Hitech USA Inc Wholetech System Hitech USA, Inc",
+    "sources": [
+      "https://www.wholetech.com.tw/wholetech/views/i_s/major_shareholder.php?lang=tw",
+      "https://www.wholetech.com.tw/wholetech/images/new_files/1763098037.pdf#page=31",
+      "https://www.wholetech.com.tw/wholetech/views/DP/DP.php?dp=6",
+      "https://www.wholetech.com.tw/wholetech/images/new_files/1742259048.pdf#page=30",
+      "https://static.bizprofile.net/az/6/9/8/2/3/3/6982339.pdf#page=1",
+      "https://www.importgenius.com/importers/wholetech-system-hitech-usa-inc",
+      "https://udn.com/news/story/7240/9886754",
+      "https://www.wholetech.com.tw/wholetech/views/about/about.php?lang=en"
+    ]
   },
   "tw:trusval": {
     "companyId": "trusval",
@@ -8058,6 +8471,11 @@
       "tw"
     ],
     "originBasis": "directory-tw",
+    "fabSupplier": {
+      "stockCode": "6667",
+      "usCompany": "Trusval Technology USA LLC",
+      "established": 2023
+    },
     "name": {
       "zh": "Trusval 信紘科技（Deer Valley）",
       "en": "Trusval (Deer Valley)",
@@ -8081,11 +8499,20 @@
       }
     ],
     "description": {
-      "zh": "信紘在鹿谷的工程服務與倉儲中心，與 Scottsdale 美國總部分工。",
-      "en": "Trusval’s Deer Valley engineering and warehouse center complements its Scottsdale headquarters.",
-      "ja": "信紘のDeer Valley技術サービス・倉庫拠点がScottsdale本社と連携。"
+      "zh": "信紘科技整合高科技廠務與製程支援系統。鳳凰城鹿谷團隊提供設備維護、水處理工程和倉儲服務，與 Scottsdale 的美國總部分工。",
+      "en": "Trusval integrates fab utilities and process support systems. The Deer Valley team handles maintenance, water treatment engineering and warehousing alongside the US headquarters in Scottsdale.",
+      "ja": "信紘科技は工場設備と製造プロセス支援システムを統合します。ディアバレーの拠点はスコッツデールの米国本社と連携し、設備保守、水処理工事、倉庫業務を担います。"
     },
     "events": [
+      {
+        "date": "2023",
+        "zh": "信紘科技設立美國子公司 Trusval Technology USA LLC，總部位於 Scottsdale，負責工程、專案管理與客戶支援。",
+        "en": "Trusval established Trusval Technology USA LLC with headquarters in Scottsdale for engineering, project management and customer support.",
+        "ja": "信紘科技は米国子会社Trusval Technology USA LLCを設立し、設計、プロジェクト管理、顧客支援を担当する本社をスコッツデールに置きました。",
+        "source": "https://www.azcommerce.com/news-events/news/2026/12/trusval-usa-phoenix-facility/",
+        "evidence": "official",
+        "support": "https://www.bizprofile.net/az/scottsdale/trusval-technology-usa-llc-2"
+      },
       {
         "date": "2026-05",
         "zh": "鹿谷服務及倉儲中心開始營運，提供設備維護與水處理工程服務。",
@@ -8134,9 +8561,10 @@
       "https://kidder.com/wp-content/uploads/team/Newsletter-Deer-Valley-2026-08.pdf#page=3",
       "https://maps.phoenix.gov/pub/rest/services/Public/CityParcels/MapServer/0/query?where=APN%3D%27209-09-994%27&outFields=APN%2CADDR%2CPREFIX%2CSTREET%2CSTREET_TYPE%2CZIP_CODE&outSR=4326&f=pjson",
       "https://www.azcommerce.com/news-events/news/2026/12/trusval-usa-phoenix-facility/",
-      "https://www.trusval.com.tw/en/contact_s4"
+      "https://www.trusval.com.tw/en/contact_s4",
+      "https://www.bizprofile.net/az/scottsdale/trusval-technology-usa-llc-2"
     ],
-    "historyChecked": "2026-12-27",
+    "historyChecked": "2026-12-29",
     "review": {
       "date": "2026-12-27",
       "source": "https://kidder.com/wp-content/uploads/team/Newsletter-Deer-Valley-2026-08.pdf#page=3",
@@ -8145,7 +8573,8 @@
         "en": "The pin marks the parcel for the 9,757 sq ft lease reported in Deer Valley. The state announcement does not confirm whether the 100,000 sq ft service and warehouse center shares this address.",
         "ja": "ピンはディアバレーの賃借物件（9,757平方フィート）がある区画です。州が発表した10万平方フィートのサービス・倉庫拠点と同じ住所かどうかは未確認です。"
       }
-    }
+    },
+    "aliases": "信紘科_6667"
   },
   "tw:jetwell": {
     "companyId": "jetwell",

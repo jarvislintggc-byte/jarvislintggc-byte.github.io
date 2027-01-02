@@ -1,9 +1,9 @@
 import {t,local} from './language.mjs?v=sort-1';
-import {byId} from './catalog.mjs?v=supply-1';
-import {segmentLabel,LAYERS,COLORS,hasPin} from './model.mjs?v=sort-1';
+import {byId} from './catalog.mjs?v=fab-1';
+import {segmentLabel,LAYERS,COLORS,hasPin} from './model.mjs?v=fab-1';
 import {groupSites} from './sorting.mjs?v=sort-2';
 import {stagesFor} from './status.mjs?v=explorer-1';
-import {$,node,locationLabel,stageLabel} from './view-utils.mjs?v=sort-1';
+import {$,node,locationLabel,stageLabel} from './view-utils.mjs?v=fab-1';
 
 function distanceLabel(row,km){
   if(!Number.isFinite(km))return '';
@@ -66,7 +66,7 @@ export function createList({select,onPreview}){
       const distance=byDistance?distanceLabel(r,state.order.distance(r)):'';
       const precision=locationLabel(r);
       const detail=grouped?stagesFor(r).filter(s=>s!=='other').map(s=>stageLabel(r,s)):[category];
-      const meta=[precision,distance,location,...detail].filter(Boolean);
+      const meta=[r.fabSupplier?.stockCode,precision,distance,location,...detail].filter(Boolean);
       content.append(node('small',meta.join(' · ')));
       b.setAttribute('aria-label',[local('查看 ','View ','詳細：')+t(r.name),grouped?category:'',...meta].filter(Boolean).join(' · '));
       b.tabIndex=r===visible[0]?0:-1;

@@ -3,8 +3,8 @@
 // far side of the Valley. Each neighbourhood owns just one moving buffer.
 import * as T from './vendor/three.module.js';
 import {project,displayZ} from './city-model.mjs?v=islands-5';
-import {hasPin} from './model.mjs?v=sort-1';
-import {roadWidth} from './real-city.mjs?v=places-5';
+import {hasPin} from './model.mjs?v=fab-1';
+import {roadWidth} from './real-city.mjs?v=fab-1';
 
 const {sin,cos,PI,sqrt,abs,min,max,pow,round,floor,hypot}=Math, tau=2*PI;
 const clamp=(x,a,b)=>max(a,min(b,x)), lerp=(x,y,t)=>x+(y-x)*t,mod=(a,n)=>((a%n)+n)%n;

@@ -2,6 +2,28 @@
 // Coordinates in metres east/south of each catalog pin. No tenant signage
 // inferred from a company leasing one suite in a larger building.
 export default [
+  {ids:['co:cica-huntek'],view:[-3.7,12,102],parking:[[25,-17,25,30]],buildings:['218451549'],style:'warehouse',height:10.5,heading:-0.16,
+    // 1654 W Knudsen, county address point on parcel 209-02-063. South façade.
+    approach:[-3.7,35.9,52,82],wall:0xc3cfd9,glass:0x435260,
+    front:{part:0,edge:7,ref:'photo',base:0x7a8086,trim:0x808893,floors:1,bay:8.8,pattern:'solid',
+      entry:'recess',offset:0.31,width:5.1,roof:'step',trees:'shade',detail:'none',
+      label:[-0.388,0.84,4.61,'#202832',0.89],form:'salmon',bays:'bbbbbbwwe',sign:'1654',bands:[[0.41,0.08,0x69747d],[0.76,0.09,0x6d7881],[0.9,0.07,0x74818f]]}},
+  {ids:['tw:cyh'],view:[0,0,202],buildings:[],style:'warehouse',height:12,heading:1.29,
+    // North Valley Industrial Park E. The 185 × 518 ft building is newer than the OSM tile.
+    // Full roof from the county image. Suite 140's east-facing entry is approximate.
+    outlines:[[[-28,-79],[28,-79],[28,79],[-28,79]]],
+    parking:[[33,-55,33,64],[45,-73,45,70],[-24,83,20,83]],
+    approach:[28,-66,47,80],wall:0xc5cdd5,glass:0x233344,
+    front:{part:0,edge:1,ref:'photo',base:0x808890,trim:0xf7f7f2,floors:1,bay:8.3,pattern:'solid',
+      entry:'blade',offset:0.42,width:8,roof:'step',trees:'desert',detail:'piers',
+      bays:'wwbbbbbbbbbbbbbbweb',bands:[[0.65,0.22,0x36577c],[0.88,0.5,0x616b74]]}},
+  {ids:['tw:genii-ideas'],view:[11,-6,96],buildings:['321399532'],style:'flex',height:5.4,heading:0.28,
+    // Gateway Corporate Park 11. Face the south bays around the county points for 1206–1209.
+    parking:[[-10,11,36,11],[-16,24,28,24],[0,-26,40,-26]],
+    approach:[0,4,28,83],wall:0xe3daca,glass:0x3d4546,
+    front:{part:0,edge:4,ref:'photo',base:0x706f6b,trim:0x166496,floors:1,bay:6.1,pattern:'store',
+      entry:'recess',offset:-0.205,width:4.6,roof:'flat',trees:'desert',detail:'stone',
+      bands:[[0.01,2.44,0x777977]]}},
   {ids:['co:ctci','gov:2'],view:[6,-7,135],parking:[[-57,-64,-57,34],[21,-60,21,-14],[21,-8,21,-2],[-42,52,52,52]],buildings:['918969923'],style:'office',height:10.7,heading:2.344,
     // 22601 N 19th, recessed curved glass in a two-storey concrete surround.
     approach:[1.3,2,42,84],wall:0xd7d4cc,glass:0x527d98,
@@ -32,8 +54,7 @@ export default [
     front:{part:0,edge:6,ref:'photo',base:0x283748,trim:0xe2e0d7,floors:1,bay:6.2,pattern:'solid',
       entry:'blade',offset:-0.137,width:11.8,roof:'flat',trees:'desert',detail:'none',
       label:[-0.125,0.746,4.91,'#f6f6f7',1.36],form:'fluted',bays:'bbwwbewwbbb',sign:'ORGANO',bands:[[0.41,0.22,0x35485e]]}},
-  {ids:['co:rayzher'],parking:[[-17,0,5,16],[-29,11,-20,18],[-13,22,-3,29]],view:[-1,0,88],buildings:['155739345'],position:[-112.110805,33.66068],style:'flex',height:7,heading:-0.456,
-    note:'Phoenix CityParcels APN 209-15-011, 2425 W Utopia. Desktop correction for street geocode.',
+  {ids:['co:rayzher'],parking:[[-17,0,5,16],[-29,11,-20,18],[-13,22,-3,29]],view:[-1,0,88],buildings:['155739345'],style:'flex',height:7,heading:-0.456,
     // Utopia opening photo shows full-height blue glazing beside buff split-face block with a smooth upper course. Southwest approach per corrected parcel.
     approach:[-9.88,11.13,41,81],wall:0xd4bd9e,glass:0x587690,
     front:{part:0,edge:4,ref:'photo',base:0xb29a7e,trim:0xd9c7ad,floors:1,bay:5.2,pattern:'store',

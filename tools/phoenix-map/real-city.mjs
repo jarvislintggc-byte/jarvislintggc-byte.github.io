@@ -248,7 +248,7 @@ export async function buildRealCity({desktop=false,supply,signal,onProgress=()=>
  buildingMat.polygonOffset=true;buildingMat.polygonOffsetFactor=-1;buildingMat.polygonOffsetUnits=-2;
  const landmarkMat=material('#ffffff');landmarkMat.vertexColors=true;
  const shellMat=supply&&material('#dfd6c6');
- const supplyDetails=supply&&(await import('./supply-index.mjs?v=places-5')).supplyLayer(
+ const supplyDetails=supply&&(await import('./supply-index.mjs?v=fab-1')).supplyLayer(
    supply,group,landmarkMat,(x,z)=>heightAt(unproject([x,z])),onTile);
  const queue=createTileQueue(onTileError);
  let buildingCount=0,recordedHeights=0,estimatedHeights=0;

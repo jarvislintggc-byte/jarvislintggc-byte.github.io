@@ -1,8 +1,8 @@
 import {directoryOnly} from './device.mjs?v=atlas-2';
 import {t} from './language.mjs?v=sort-1';
-import {byId} from './catalog.mjs?v=supply-1';
-import {isCasaQuery} from './model.mjs?v=sort-1';
-import {$,measure} from './view-utils.mjs?v=sort-1';
+import {byId} from './catalog.mjs?v=fab-1';
+import {isCasaQuery,isFabListQuery} from './model.mjs?v=fab-1';
+import {$,measure} from './view-utils.mjs?v=fab-1';
 
 // The directory can run without a WebGL context, including while the renderer restarts.
 export function createSceneController(state,{onPick,onFailure,onModeChange}){
@@ -77,6 +77,7 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       // Replay the latest directory state, including changes during loading.
       scene=instance;loadingScene=null;
       scene.setRecords(state.visible);scene.select(state.selectedId);
+      if(isFabListQuery(state.filters.query))scene.frameSuppliers(true);
       if(state.selectedId){listView=scene.getView();scene.flyTo(byId.get(state.selectedId),!inline&&initial?.id===state.selectedId);}
       else if(!inline&&state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0],initial?.id===state.visible[0].id);
       else if(isCasaQuery(state.filters.query))scene.showCasaGrande();
@@ -120,10 +121,15 @@ export function createSceneController(state,{onPick,onFailure,onModeChange}){
       scene.select(state.selectedId);
       if(state.selectedId)return;
       // Mobile search hides the map. Reserve the approach and orbit for the tap.
-      if(!directoryMode()&&state.visible.length===1&&state.filters.query)scene.flyTo(state.visible[0]);
+      if(state.visible.length===1&&state.filters.query){
+        if(!directoryMode())scene.flyTo(state.visible[0]);
+        return;
+      }
       const wasCasa=isCasaQuery(previousQuery), nowCasa=isCasaQuery(state.filters.query);
+      const wasFab=isFabListQuery(previousQuery), nowFab=isFabListQuery(state.filters.query);
       if(nowCasa&&!wasCasa)scene.showCasaGrande();
-      if(wasCasa&&!nowCasa&&scene.inCasaGrande)scene.home();
+      else if(nowFab&&!wasFab)scene.frameSuppliers();
+      else if((wasCasa&&!nowCasa&&scene.inCasaGrande)||(wasFab&&!nowFab))scene.home();
     },
     show(row){
       if(!scene){

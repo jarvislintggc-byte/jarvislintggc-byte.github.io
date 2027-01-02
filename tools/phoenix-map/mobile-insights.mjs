@@ -1,4 +1,4 @@
-import {LAYERS,hasPin,segmentLabel} from './model.mjs?v=sort-1';
+import {LAYERS,hasPin,segmentLabel} from './model.mjs?v=fab-1';
 import {groupKey,compareGroups} from './sorting.mjs?v=sort-2';
 
 // Each result contributes to one category and one precision level, even if

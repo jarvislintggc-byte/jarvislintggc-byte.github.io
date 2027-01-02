@@ -12,13 +12,6 @@ export default [
     front:{part:0,edge:4,ref:'photo',base:0x978778,trim:0xeeebe5,floors:1,bay:5.8,pattern:'solid',
       entry:'frame',offset:-0.394,width:7,roof:'flat',trees:'shade',detail:'none',
       form:'corner',bays:'ewbbwbb',bands:[[0.41,0.5,0xbd705b],[0.59,0.4,0xc17d68]]}},
-  {ids:['co:cica-huntek'],view:[-155,-36,390],parking:[[-103,-65,-103,-18]],buildings:['218451549'],style:'warehouse',height:10.5,heading:-0.16,
-    note:'1654 W Knudsen façade photo and broker location 33.6942, -112.0970, west of the catalog pin.',
-    // 1654. Upper left numerals, blue-gray reveals and salmon portal at right.
-    approach:[-155,-12,52,82],wall:0xc3cfd9,glass:0x435260,
-    front:{part:0,edge:7,ref:'photo',base:0x7a8086,trim:0x808893,floors:1,bay:8.8,pattern:'solid',
-      entry:'recess',offset:0.31,width:5.1,roof:'step',trees:'shade',detail:'none',
-      label:[-0.388,0.84,4.61,'#202832',0.89],form:'salmon',bays:'bbbbbbwwe',sign:'1654',bands:[[0.41,0.08,0x69747d],[0.76,0.09,0x6d7881],[0.9,0.07,0x74818f]]}},
   {ids:['jp:cleanpart'],view:[-28,-15,88],parking:[[28,-147,28,-98]],buildings:['218719346'],style:'plant',height:7.8,heading:-0.183,
     // Cleanpart occupies the left recess on University Drive. The center pier has two slots.
     approach:[-42.73,3.5,39,81],wall:0xf1f0ed,glass:0x303437,

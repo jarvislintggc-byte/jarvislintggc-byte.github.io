@@ -1,4 +1,4 @@
-import {$,reveal} from './view-utils.mjs?v=sort-1';
+import {$,reveal} from './view-utils.mjs?v=fab-1';
 import {t,local} from './language.mjs?v=sort-1';
 
 export function createPanel(onResize){
